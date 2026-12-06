@@ -1,0 +1,431 @@
+{
+  "classId": 1,
+  "title": "Future Tech Minds 1",
+  "subtitle": "Foundational Thinkers — Play, Look & Learn!",
+  "chapters": [
+    {
+      "id": 1,
+      "icon": "🖥️",
+      "title": "Let’s Meet The Computer",
+      "skill": "Natural vs. Man-Made, Machines & Pattern Copying",
+      "story": "<div class=\"eh-story\"><div class=\"eh-st-card eh-st-hero\"><img src=\"/assets/c1/hello-computer.webp\" alt=\"Friendly computer mascot\"><div><h4>Hello! I am a Computer.</h4><p style=\"margin:6px 0 0;line-height:1.5\">I am your smart friend! I am a <b>machine made by humans</b>, and I work with <b>Electricity</b>. I help you draw, learn new things, and play games.</p></div></div><div class=\"eh-st-card\"><h4>🌳 Natural Things (Made by Nature)</h4><p style=\"margin:0;color:var(--mu)\">Humans did not make these things — nature gave them to us!</p><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1/sun.webp\" alt=\"Sun\"><b>Sun</b></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/tree.webp\" alt=\"Trees\"><b>Trees</b></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/mountain.webp\" alt=\"Mountains\"><b>Mountains</b></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/fruits.webp\" alt=\"Fruits\"><b>Fruits</b></div></div></div><div class=\"eh-st-card\"><h4>🛠️ Man-Made Things (Made by Humans)</h4><p style=\"margin:0;color:var(--mu)\">People make these things using things from nature (like clay to make pots!).</p><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1/house.webp\" alt=\"House\"><b>House</b></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/clothes.webp\" alt=\"Clothes\"><b>Clothes</b></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/pencil-ex.webp\" alt=\"Pencil\"><b>Pencil</b></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/robot.webp\" alt=\"Robot\"><b>Robot</b></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/potter.webp\" alt=\"Clay Pots\"><b>Clay Pots</b><small>Made from clay!</small></div></div></div><div class=\"eh-st-card\"><h4>⚙️ Machines Help Us Every Day</h4><p style=\"margin:0;color:var(--mu)\">A machine makes work easy and keeps us less tired!</p><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1/kid-bicycle.webp\" alt=\"Bicycle\"><b>Bicycle</b><small>Short rides</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/green-bus.webp\" alt=\"Bus\"><b>Bus</b><small>Moves many people</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/sharpener.webp\" alt=\"Sharpener\"><b>Sharpener</b><small>Sharpens pencils</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/microwave.webp\" alt=\"Microwave\"><b>Microwave</b><small>Heats food</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/tractor.webp\" alt=\"Tractor\"><b>Tractor</b><small>Works on a farm</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/laptop.webp\" alt=\"Computer\"><b>Computer</b><small>Learn &amp; play</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/abacus.webp\" alt=\"Abacus\"><b>Abacus</b><small>Early bead counter</small></div></div></div><div class=\"eh-st-card\"><h4>🏫 Smart Computer Lab Habits</h4><div class=\"eh-st-grid\" style=\"grid-template-columns:repeat(auto-fit,minmax(200px,1fr))\"><div class=\"eh-st-mini\"><img src=\"/assets/c1/lab-family.webp\" alt=\"Safety with plugs\" style=\"width:110px;height:90px\"><b>Dry Hands &amp; Safe Wires</b><small>Keep hands dry and never touch loose wires.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1/lab-shoes.webp\" alt=\"Shoes outside lab\" style=\"width:110px;height:90px\"><b>Straight Line &amp; Shoes Outside</b><small>Walk quietly in line and leave shoes outside.</small></div></div></div></div>",
+      "questions": [
+        {
+          "n": "1",
+          "type": "tap-grid",
+          "badge": "⚡",
+          "cols": 3,
+          "q": "Boot Up! Tap all the items that need electricity to work.",
+          "cards": [
+            { "img": "/assets/c1/chair.webp", "label": "Chair", "ok": false },
+            { "img": "/assets/c1/lamp.webp", "label": "Desk Lamp", "ok": true },
+            { "img": "/assets/c1/fan.webp", "label": "Table Fan", "ok": true },
+            { "img": "/assets/c1/blender.webp", "label": "Blender", "ok": true },
+            { "img": "/assets/c1/bicycle.webp", "label": "Bicycle", "ok": false },
+            { "img": "/assets/c1/tv.webp", "label": "Television", "ok": true },
+            { "img": "/assets/c1/building.webp", "label": "Building", "ok": false },
+            { "img": "/assets/c1/toaster.webp", "label": "Toaster", "ok": true },
+            { "img": "/assets/c1/tap.webp", "label": "Water Tap", "ok": false }
+          ],
+          "okMsg": "⚡ Awesome! Lamp, Fan, Blender, TV, and Toaster all use electricity!",
+          "hints": [
+            "Which things plug into a wall socket to turn on?",
+            "Chairs, bicycles, buildings, and taps do not need electricity."
+          ],
+          "steps": [
+            { "t": "Look at each picture and ask: Does it have a plug or turn on with power?" },
+            { "t": "Electricity items (5): Desk Lamp, Table Fan, Blender, Television, and Toaster." },
+            { "t": "No electricity needed (4): Chair, Bicycle, Building, and Water Tap." }
+          ]
+        },
+        {
+          "n": "2",
+          "type": "sort-baskets",
+          "q": "Natural or Man-Made? Sort each picture into the right basket!",
+          "baskets": ["🌳 Natural", "🛠️ Man-Made"],
+          "items": [
+            { "img": "/assets/c1/matches.webp", "label": "Matchbox", "b": 1 },
+            { "img": "/assets/c1/moon.webp", "label": "Moon & Stars", "b": 0 },
+            { "img": "/assets/c1/pizza.webp", "label": "Pizza", "b": 1 },
+            { "img": "/assets/c1/juice.webp", "label": "Juice Box", "b": 1 },
+            { "img": "/assets/c1/chips.webp", "label": "Crisps", "b": 1 },
+            { "img": "/assets/c1/log.webp", "label": "Wooden Log", "b": 0 }
+          ],
+          "okMsg": "🌟 Super sorter! Moon & Wooden Log come from nature; the rest are made by humans!",
+          "hints": [
+            "Did humans make the moon or tree logs? No, nature made them!",
+            "Matchbox, pizza, juice box, and crisps packets are made by people."
+          ],
+          "steps": [
+            { "t": "Natural things: Moon & Stars (in the sky) and Wooden Log (from a tree)." },
+            { "t": "Man-Made things: Matchbox, Pizza, Juice Box, and Crisps." }
+          ]
+        },
+        {
+          "n": "3a",
+          "type": "pic-choice",
+          "q": "What Is A Machine? How do many children go to school?",
+          "options": [
+            { "img": "/assets/c1/schoolbus.webp", "label": "School Bus" },
+            { "img": "/assets/c1/washer.webp", "label": "Washing Machine" },
+            { "img": "/assets/c1/ceilingfan.webp", "label": "Ceiling Fan" }
+          ],
+          "a": 0,
+          "okMsg": "🚌 Beep beep! A School Bus carries children safely to school.",
+          "hints": [
+            "Look for the yellow vehicle with wheels!"
+          ],
+          "steps": [
+            { "t": "A School Bus is a machine that carries many students to school." }
+          ]
+        },
+        {
+          "n": "3b",
+          "type": "pic-choice",
+          "q": "What helps wash dirty clothes easily at home?",
+          "options": [
+            { "img": "/assets/c1/ceilingfan.webp", "label": "Ceiling Fan" },
+            { "img": "/assets/c1/washer.webp", "label": "Washing Machine" },
+            { "img": "/assets/c1/schoolbus.webp", "label": "School Bus" }
+          ],
+          "a": 1,
+          "okMsg": "🫧 Clean and fresh! A Washing Machine washes clothes quickly.",
+          "hints": [
+            "Look for the machine with a round door for clothes."
+          ],
+          "steps": [
+            { "t": "A Washing Machine spins with water and soap to wash clothes." }
+          ]
+        },
+        {
+          "n": "3c",
+          "type": "pic-choice",
+          "q": "What helps us feel cool in summer?",
+          "options": [
+            { "img": "/assets/c1/washer.webp", "label": "Washing Machine" },
+            { "img": "/assets/c1/schoolbus.webp", "label": "School Bus" },
+            { "img": "/assets/c1/ceilingfan.webp", "label": "Ceiling Fan" }
+          ],
+          "a": 2,
+          "okMsg": "💨 Whoosh! A Ceiling Fan spins around to keep us cool!",
+          "hints": [
+            "Which machine spins in the air on hot days?"
+          ],
+          "steps": [
+            { "t": "A Ceiling Fan blows cool air around the room in summer." }
+          ]
+        },
+        {
+          "n": "4",
+          "type": "first-letter",
+          "q": "First-Letter Mystery! Pick the first letter of each picture to find the secret word.",
+          "items": [
+            { "img": "/assets/c1/a-cup.webp", "word": "Cup", "l": "C", "choices": ["A", "C", "M", "T"] },
+            { "img": "/assets/c1/a-orange.webp", "word": "Orange", "l": "O", "choices": ["E", "O", "P", "R"] },
+            { "img": "/assets/c1/a-mango.webp", "word": "Mango", "l": "M", "choices": ["M", "N", "U", "C"] },
+            { "img": "/assets/c1/a-pen.webp", "word": "Pen", "l": "P", "choices": ["B", "E", "P", "T"] },
+            { "img": "/assets/c1/a-umbrella.webp", "word": "Umbrella", "l": "U", "choices": ["A", "O", "R", "U"] },
+            { "img": "/assets/c1/a-train.webp", "word": "Train", "l": "T", "choices": ["C", "P", "T", "M"] },
+            { "img": "/assets/c1/a-egg.webp", "word": "Egg", "l": "E", "choices": ["E", "O", "R", "U"] },
+            { "img": "/assets/c1/a-rabbit.webp", "word": "Rabbit", "l": "R", "choices": ["B", "C", "M", "R"] }
+          ],
+          "okMsg": "🎉 You decoded it: C-O-M-P-U-T-E-R!",
+          "hints": [
+            "Look at the starting letter of each word shown right under the picture!"
+          ],
+          "steps": [
+            { "t": "First letters: C (Cup), O (Orange), M (Mango), P (Pen), U (Umbrella), T (Train), E (Egg), R (Rabbit)." },
+            { "t": "Put them together: C O M P U T E R!" }
+          ]
+        },
+        {
+          "n": "5",
+          "type": "sort-baskets",
+          "q": "Machine Check! Sort each picture into Machine (✓) or Not a Machine (✗).",
+          "baskets": ["⚙️ Machine (✓)", "⚽ Not a Machine (✗)"],
+          "items": [
+            { "img": "/assets/c1/b-clock.webp", "label": "Clock", "b": 0 },
+            { "img": "/assets/c1/b-iron.webp", "label": "Clothes Iron", "b": 0 },
+            { "img": "/assets/c1/b-ball.webp", "label": "Beach Ball", "b": 1 },
+            { "img": "/assets/c1/b-skate.webp", "label": "Roller Skate", "b": 1 },
+            { "img": "/assets/c1/b-books.webp", "label": "Stack of Books", "b": 1 },
+            { "img": "/assets/c1/b-helicopter.webp", "label": "Helicopter", "b": 0 }
+          ],
+          "okMsg": "⚙️ Spot on! Clock, Clothes Iron, and Helicopter are machines!",
+          "hints": [
+            "Clock tells time, Iron presses clothes, Helicopter flies in the sky — those 3 are machines!",
+            "Beach Ball, Roller Skate, and Books are not machines."
+          ],
+          "steps": [
+            { "t": "Machines (✓): Clock, Clothes Iron, Helicopter." },
+            { "t": "Not machines (✗): Beach Ball, Roller Skate, Stack of Books." }
+          ]
+        },
+        {
+          "n": "6a",
+          "type": "scramble",
+          "q": "Jumbled Word 1: Tap the letter tiles to spell this helpful word!",
+          "clueImg": "/assets/c1/washer.webp",
+          "clueTxt": "Something that makes work easy!",
+          "word": "MACHINE",
+          "tiles": ["E", "A", "C", "I", "N", "M", "H"],
+          "okMsg": "⚙️ Yay! You spelled MACHINE!",
+          "hints": [
+            "Starts with M and ends with E: M A C _ _ _ E."
+          ],
+          "steps": [
+            { "t": "Unscramble E-A-C-I-N-M-H -> M A C H I N E." }
+          ]
+        },
+        {
+          "n": "6b",
+          "type": "scramble",
+          "q": "Jumbled Word 2: Tap the letter tiles to spell the word!",
+          "clueImg": "/assets/c1/tree.webp",
+          "clueTxt": "Things made by nature!",
+          "word": "NATURAL",
+          "tiles": ["A", "N", "T", "U", "L", "A", "R"],
+          "okMsg": "🌳 Awesome! You spelled NATURAL!",
+          "hints": [
+            "Starts with N A T _ _ _ _."
+          ],
+          "steps": [
+            { "t": "Unscramble A-N-T-U-L-A-R -> N A T U R A L." }
+          ]
+        },
+        {
+          "n": "6c",
+          "type": "scramble",
+          "q": "Jumbled Word 3: Tap the letter tiles to spell the word!",
+          "clueImg": "/assets/c1/potter.webp",
+          "clueTxt": "Who makes man-made things?",
+          "word": "HUMAN",
+          "tiles": ["N", "U", "H", "A", "M"],
+          "okMsg": "🙌 You got it: HUMAN!",
+          "hints": [
+            "Starts with H U _ _ _."
+          ],
+          "steps": [
+            { "t": "Unscramble N-U-H-A-M -> H U M A N." }
+          ]
+        },
+        {
+          "n": "6d",
+          "type": "scramble",
+          "q": "Jumbled Word 4: Tap the letter tiles to spell your smart friend’s name!",
+          "clueImg": "/assets/c1/hello-computer.webp",
+          "clueTxt": "Your new smart friend!",
+          "word": "COMPUTER",
+          "tiles": ["E", "O", "C", "P", "U", "M", "T", "R"],
+          "okMsg": "🖥️ Woohoo! C O M P U T E R!",
+          "hints": [
+            "Starts with C O M _ _ _ _ _."
+          ],
+          "steps": [
+            { "t": "Unscramble E-O-C-P-U-M-T-R -> C O M P U T E R." }
+          ]
+        },
+        {
+          "n": "6e",
+          "type": "scramble",
+          "q": "Jumbled Word 5: What power makes lamps, fans, and computers work?",
+          "clueImg": "/assets/c1/lamp.webp",
+          "clueTxt": "Power from sockets and wires!",
+          "word": "ELECTRICITY",
+          "tiles": ["I", "C", "Y", "T", "I", "R", "T", "L", "E", "E", "C"],
+          "okMsg": "⚡ Super speller! E L E C T R I C I T Y!",
+          "hints": [
+            "Starts with E L E C T R _ _ _ _ _."
+          ],
+          "steps": [
+            { "t": "Unscramble I-C-Y-T-I-R-T-L-E-E-C -> E L E C T R I C I T Y." }
+          ]
+        },
+        {
+          "n": "7",
+          "type": "tap-grid",
+          "badge": "🌳",
+          "cols": 3,
+          "q": "Made From Trees! Tap all 4 things made using wood or paper from trees.",
+          "cards": [
+            { "img": "/assets/c1/d-matchsticks.webp", "label": "Matchsticks", "ok": true },
+            { "img": "/assets/c1/toaster.webp", "label": "Metal Toaster", "ok": false },
+            { "img": "/assets/c1/d-books.webp", "label": "Books", "ok": true },
+            { "img": "/assets/c1/d-pencil.webp", "label": "Wooden Pencil", "ok": true },
+            { "img": "/assets/c1/b-ball.webp", "label": "Plastic Ball", "ok": false },
+            { "img": "/assets/c1/d-almirah.webp", "label": "Wooden Cupboard", "ok": true }
+          ],
+          "okMsg": "🌳 Yes! Matchsticks, Books, Pencils, and Wooden Cupboards come from trees!",
+          "hints": [
+            "Books are made from tree paper; matchsticks, pencils, and cupboards are made from wood!"
+          ],
+          "steps": [
+            { "t": "From trees: Matchsticks, Books (paper), Pencil (wood), and Cupboard (wood)." },
+            { "t": "Not from trees: Metal Toaster and Plastic Beach Ball." }
+          ]
+        },
+        {
+          "n": "8",
+          "type": "pic-choice",
+          "q": "Who is your new smart friend, and is it natural or man-made?",
+          "options": [
+            { "img": "/assets/c1/hello-computer.webp", "label": "Computer", "sub": "Man-Made Machine" },
+            { "img": "/assets/c1/tree.webp", "label": "Tree", "sub": "Natural Thing" },
+            { "img": "/assets/c1/sun.webp", "label": "Sun", "sub": "Natural Thing" }
+          ],
+          "a": 0,
+          "okMsg": "🤖 Correct! Your smart friend is the Computer, and it is Man-Made!",
+          "hints": [
+            "Look back at page 2: who said 'Hello! I am your smart friend'?"
+          ],
+          "steps": [
+            { "t": "Our smart friend is the Computer." },
+            { "t": "Humans built it, so it is a Man-Made machine!" }
+          ]
+        },
+        {
+          "n": "9a",
+          "type": "dot-copy",
+          "q": "Decode The Code (1/4): Copy this Envelope pattern on the blue dot grid!",
+          "cols": 7,
+          "rows": 5,
+          "target": [
+            [[0, 1], [6, 1]],
+            [[6, 1], [6, 3]],
+            [[6, 3], [0, 3]],
+            [[0, 3], [0, 1]],
+            [[0, 1], [3, 2]],
+            [[3, 2], [6, 1]]
+          ],
+          "okMsg": "✉️ Neat drawing! You copied the Envelope perfectly!",
+          "hints": [
+            "First draw the rectangle box between row 2 and row 4 (leaving top & bottom dot rows free).",
+            "Then connect the top corners down to the middle dot!"
+          ],
+          "steps": [
+            { "t": "Draw the outer box from row 2 to row 4 across all 7 dots." },
+            { "t": "Connect top-left and top-right corners to the center dot to make the V flap." }
+          ]
+        },
+        {
+          "n": "9b",
+          "type": "dot-copy",
+          "q": "Decode The Code (2/4): Copy this Staircase pattern on the blue dot grid!",
+          "cols": 7,
+          "rows": 5,
+          "target": [
+            [[1, 4], [5, 4]],
+            [[5, 4], [5, 0]],
+            [[5, 0], [4, 0]],
+            [[4, 0], [4, 1]],
+            [[4, 1], [3, 1]],
+            [[3, 1], [3, 2]],
+            [[3, 2], [2, 2]],
+            [[2, 2], [2, 3]],
+            [[2, 3], [1, 3]],
+            [[1, 3], [1, 4]]
+          ],
+          "okMsg": "🪜 Step by step! Great staircase!",
+          "hints": [
+            "Draw the bottom line and tall right wall up to the top, then climb down 4 steps!"
+          ],
+          "steps": [
+            { "t": "Draw the base and vertical right side up to the top row." },
+            { "t": "Step left 1 dot and down 1 dot four times to reach the bottom-left corner." }
+          ]
+        },
+        {
+          "n": "9c",
+          "type": "dot-copy",
+          "q": "Decode The Code (3/4): Copy this Happy Face pattern on the blue dot grid!",
+          "cols": 7,
+          "rows": 5,
+          "target": [
+            [[0, 0], [1, 0]], [[1, 0], [1, 1]], [[1, 1], [0, 1]], [[0, 1], [0, 0]],
+            [[5, 0], [6, 0]], [[6, 0], [6, 1]], [[6, 1], [5, 1]], [[5, 1], [5, 0]],
+            [[2, 2], [4, 2]], [[4, 2], [3, 3]], [[3, 3], [2, 2]],
+            [[0, 3], [2, 4]], [[2, 4], [4, 4]], [[4, 4], [6, 3]]
+          ],
+          "okMsg": "😊 What a cheerful smiley face!",
+          "hints": [
+            "Make 2 tiny square eyes in the top corners, an upside-down triangle nose in the middle, and a smile at the bottom!"
+          ],
+          "steps": [
+            { "t": "Draw the two 1×1 square eyes at top-left and top-right." },
+            { "t": "Draw the triangle nose in the center, then connect the bottom 4 dots into a smile." }
+          ]
+        },
+        {
+          "n": "9d",
+          "type": "dot-copy",
+          "q": "Decode The Code (4/4): Copy this Ribbon Flag pattern on the blue dot grid!",
+          "cols": 7,
+          "rows": 5,
+          "target": [
+            [[1, 0], [1, 4]],
+            [[1, 0], [6, 0]],
+            [[1, 1], [5, 1]],
+            [[1, 2], [6, 2]],
+            [[6, 0], [5, 1]],
+            [[5, 1], [6, 2]]
+          ],
+          "okMsg": "🚩 Fantastic! You completed all 4 dot patterns!",
+          "hints": [
+            "Draw the tall pole down column 2, add the 3 horizontal lines, then make the < notch on the right!"
+          ],
+          "steps": [
+            { "t": "Draw the vertical flagpole down the second column from top to bottom." },
+            { "t": "Add the top, middle, and bottom bars, then connect the V notch on the right." }
+          ]
+        },
+        {
+          "n": "10",
+          "type": "match-pairs",
+          "q": "Life Skills Match! Tap a Natural thing on the left, then tap what humans make from it on the right.",
+          "left": [
+            { "img": "/assets/c1/m-tomato.webp", "label": "Tomato", "a": 2 },
+            { "img": "/assets/c1/m-log.webp", "label": "Wooden Log", "a": 3 },
+            { "img": "/assets/c1/m-wheat.webp", "label": "Wheat", "a": 0 },
+            { "img": "/assets/c1/m-strawberry.webp", "label": "Strawberry", "a": 1 }
+          ],
+          "right": [
+            { "img": "/assets/c1/m-flour.webp", "label": "Flour" },
+            { "img": "/assets/c1/m-jam.webp", "label": "Jam" },
+            { "img": "/assets/c1/m-ketchup.webp", "label": "Ketchup" },
+            { "img": "/assets/c1/m-chair.webp", "label": "Wooden Chair" }
+          ],
+          "okMsg": "🍅🪵🌾🍓 Brilliant! Every man-made thing starts from something in nature!",
+          "hints": [
+            "Tomato makes Ketchup, Wooden Log makes Chair, Wheat makes Flour, and Strawberry makes Jam!"
+          ],
+          "steps": [
+            { "t": "1. Tomato -> Ketchup" },
+            { "t": "2. Wooden Log -> Wooden Chair" },
+            { "t": "3. Wheat -> Flour" },
+            { "t": "4. Strawberry -> Jam" }
+          ]
+        },
+        {
+          "n": "11",
+          "type": "sort-baskets",
+          "q": "Computer Lab Habits! Sort each habit into Smart Habit (👍) or Unsafe / Oops (👎).",
+          "baskets": ["👍 Smart Habit", "👎 Unsafe / Oops"],
+          "items": [
+            { "img": "/assets/c1/lab-shoes.webp", "label": "Take off shoes outside lab", "b": 0 },
+            { "img": "/assets/c1/lamp.webp", "label": "Touch plugs with wet hands", "b": 1 },
+            { "img": "/assets/c1/lab-kid.webp", "label": "Enter in a straight line", "b": 0 },
+            { "img": "/assets/c1/tv.webp", "label": "Pull loose or broken wires", "b": 1 }
+          ],
+          "okMsg": "⭐ Smart and safe! You are ready for the Computer Lab!",
+          "hints": [
+            "Keep hands dry, never pull loose wires, walk in a straight line, and remove shoes outside!"
+          ],
+          "steps": [
+            { "t": "Smart Habits (👍): Remove shoes outside the room & enter in a straight line." },
+            { "t": "Unsafe Habits (👎): Wet hands near plugs & pulling loose/damaged wires." }
+          ]
+        }
+      ]
+    }
+  ]
+}

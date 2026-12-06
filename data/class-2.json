@@ -1,0 +1,376 @@
+{
+  "classId": 2,
+  "title": "Future Tech Minds 2",
+  "subtitle": "Foundational Thinkers — The World Of Machines",
+  "chapters": [
+    {
+      "id": 1,
+      "icon": "⚙️",
+      "title": "The World Of Machines",
+      "skill": "How Machines Work, Types of Machines & Computer Care",
+      "story": "<div class=\"eh-story\"><div class=\"eh-st-card eh-st-hero\"><img src=\"/assets/c2/hero-machines.webp\" alt=\"Child with robot and computer\"><div><h4>Welcome to The World Of Machines!</h4><p style=\"margin:6px 0 0;line-height:1.5\">We use many machines every day to do work <b>quickly and easily</b>. Every machine is made by humans, has small parts, never gets tired, and cannot work on its own!</p></div></div><div class=\"eh-st-card\"><h4>🏠 Common Things About Machines</h4><div class=\"eh-st-grid\" style=\"grid-template-columns:130px 1fr;align-items:center\"><div class=\"eh-st-mini\"><img src=\"/assets/c2/girl-vacuum.webp\" alt=\"Girl using vacuum cleaner\" style=\"width:105px;height:105px\"><b>Machines Help Us</b></div><ul style=\"margin:0;padding-left:20px;line-height:1.7;font-size:15px\"><li>Machines are <b>not living things</b>.</li><li>They <b>cannot work by themselves</b>.</li><li>They help us do many kinds of work fast and <b>do not get tired</b>.</li><li>Every machine has many <b>small parts</b>.</li></ul></div></div><div class=\"eh-st-card\"><h4>🔋 How Do Machines Work?</h4><p style=\"margin:0;color:var(--mu)\">Different machines use different kinds of power to work:</p><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c2/boy-bicycle.webp\" alt=\"Bicycle\"><b>Human Power</b><small>Bicycle &amp; Rickshaw</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/rickshaw.webp\" alt=\"Rickshaw\"><b>Human Power</b><small>Pedaled by people</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/tv-remote.webp\" alt=\"TV Remote\"><b>Batteries</b><small>TV Remote</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/red-clock.webp\" alt=\"Clock\"><b>Batteries</b><small>Alarm Clock</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/yellow-car.webp\" alt=\"Car\"><b>Fuel</b><small>Car</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/motorbike.webp\" alt=\"Motor Bike\"><b>Fuel</b><small>Motor Bike</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/heater.webp\" alt=\"Heater\"><b>Electricity</b><small>Room Heater</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/fan-blue.webp\" alt=\"Fan\"><b>Electricity</b><small>Table Fan</small></div></div></div><div class=\"eh-st-card\"><h4>🛠️ Types Of Machines</h4><p style=\"margin:0;color:var(--mu)\"><b>Simple &amp; Hand Machines</b> have few parts. <b>Complex Machines</b> have many parts and use fuel or electricity!</p><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c2/scissors.webp\" alt=\"Scissors\"><b>Scissors</b><small>Simple machine</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/hammer.webp\" alt=\"Hammer\"><b>Hammer</b><small>Simple machine</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/bicycle-pump.webp\" alt=\"Bicycle Pump\"><b>Bicycle Pump</b><small>Hand machine</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/sharpener-red.webp\" alt=\"Pencil Sharpener\"><b>Sharpener</b><small>Hand machine</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/truck.webp\" alt=\"Truck\"><b>Truck</b><small>Complex machine</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/washer.webp\" alt=\"Washing Machine\"><b>Washing Machine</b><small>Complex machine</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/ship.webp\" alt=\"Ship\"><b>Ship</b><small>Complex machine</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/computer-desk.webp\" alt=\"Computer\"><b>Computer</b><small>Smart complex machine</small></div></div></div><div class=\"eh-st-card\"><h4>💻 Computer Says &amp; Altair 8800</h4><div class=\"eh-st-grid\" style=\"grid-template-columns:repeat(auto-fit,minmax(220px,1fr))\"><div class=\"eh-st-mini\"><img src=\"/assets/c2/comp-says.webp\" alt=\"Computer talking\" style=\"width:110px;height:96px\"><b>Smart Machine</b><small>Works with electricity, very fast, never tired, and follows your instructions!</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/altair-8800.webp\" alt=\"Altair 8800\" style=\"width:130px;height:96px\"><b>Let’s Discover: Altair 8800</b><small>MITS made one of the first personal computers, the Altair 8800, in 1974!</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/lab-kid-food.webp\" alt=\"Lab etiquette\" style=\"width:120px;height:96px\"><b>Smart Lab Habits</b><small>No food or drinks inside the computer lab, and never bang the keys!</small></div></div></div></div>",
+      "questions": [
+        {
+          "n": "1",
+          "type": "diagram-label",
+          "q": "Boot Up! Label the 6 parts of the bicycle. Tap a word below to place it in the blinking box!",
+          "diagramImg": "/assets/c2/bicycle-diagram.webp",
+          "aspect": "1710 / 925",
+          "words": ["Wheel", "Tyre", "Chain", "Pedal", "Handlebars", "Seat"],
+          "slots": [
+            { "x": 17.25, "y": 6.27, "w": 23.27, "h": 10.81, "a": "Chain" },
+            { "x": 45.18, "y": 6.22, "w": 23.33, "h": 10.70, "a": "Seat" },
+            { "x": 79.12, "y": 6.22, "w": 24.33, "h": 10.70, "a": "Handlebars" },
+            { "x": 13.07, "y": 91.08, "w": 23.22, "h": 10.70, "a": "Wheel" },
+            { "x": 45.96, "y": 91.08, "w": 23.27, "h": 10.70, "a": "Pedal" },
+            { "x": 82.51, "y": 91.08, "w": 23.27, "h": 10.70, "a": "Tyre" }
+          ],
+          "okMsg": "🚲 Pedal power! Every single bicycle part is labeled right!",
+          "hints": [
+            "Look at the arrows: bottom-middle points to Pedal, top-middle points to Seat, top-right points to Handlebars!",
+            "Top-left points to the rear Chain hub, bottom-left points inside to the spoke Wheel, and bottom-right points to the black rubber Tyre."
+          ],
+          "steps": [
+            { "t": "Top boxes (left to right): Chain, Seat, and Handlebars." },
+            { "t": "Bottom boxes (left to right): Wheel (spoke rim), Pedal (center), and Tyre (outer rubber)." }
+          ]
+        },
+        {
+          "n": "2",
+          "type": "pic-label",
+          "q": "Now It’s Your Turn! Name the machines your mother uses in the kitchen.",
+          "cards": [
+            { "img": "/assets/c2/juicer-color.webp", "a": "Juicer" },
+            { "img": "/assets/c2/microwave-color.webp", "a": "Microwave" },
+            { "img": "/assets/c2/toaster-color.webp", "a": "Toaster" }
+          ],
+          "words": ["Microwave", "Toaster", "Juicer"],
+          "okMsg": "🍊 Yummy! Juicer, Microwave, and Toaster help us in the kitchen!",
+          "hints": [
+            "Picture 1 squeezes oranges into juice; Picture 3 pops toasted bread!"
+          ],
+          "steps": [
+            { "t": "a. Juicer (makes fruit juice), b. Microwave (heats food), c. Toaster (toasts bread)." }
+          ]
+        },
+        {
+          "n": "3",
+          "type": "pic-label",
+          "q": "Name the machines your father uses at the office or at home.",
+          "cards": [
+            { "img": "/assets/c2/laptop-blue.webp", "a": "Laptop" },
+            { "img": "/assets/c2/calc-orange.webp", "a": "Calculator" },
+            { "img": "/assets/c2/stapler-red.webp", "a": "Stapler" }
+          ],
+          "words": ["Stapler", "Laptop", "Calculator"],
+          "okMsg": "💼 Great job! Laptop, Calculator, and Stapler are super helpful tools!",
+          "hints": [
+            "Picture 2 has number keys for adding; Picture 3 pins papers together."
+          ],
+          "steps": [
+            { "t": "a. Laptop, b. Calculator, c. Stapler." }
+          ]
+        },
+        {
+          "n": "4",
+          "type": "sort-baskets",
+          "q": "Types of Machines! Sort each picture into Simple/Hand Machine or Complex Machine.",
+          "baskets": ["🛠️ Simple / Hand Machine", "⚡ Complex Machine"],
+          "items": [
+            { "img": "/assets/c2/scissors.webp", "label": "Scissors", "b": 0 },
+            { "img": "/assets/c2/washer.webp", "label": "Washing Machine", "b": 1 },
+            { "img": "/assets/c2/hammer.webp", "label": "Hammer", "b": 0 },
+            { "img": "/assets/c2/ship.webp", "label": "Ship", "b": 1 },
+            { "img": "/assets/c2/sharpener-red.webp", "label": "Pencil Sharpener", "b": 0 },
+            { "img": "/assets/c2/computer-desk.webp", "label": "Computer", "b": 1 }
+          ],
+          "okMsg": "⚙️ Super sorter! Simple/hand tools have few parts; complex machines have many parts!",
+          "hints": [
+            "Scissors, Hammer, and Sharpener are worked by your hands with just a few parts.",
+            "Washing Machine, Ship, and Computer have lots of parts and use power."
+          ],
+          "steps": [
+            { "t": "Simple / Hand Machines: Scissors, Hammer, Pencil Sharpener." },
+            { "t": "Complex Machines: Washing Machine, Ship, Computer." }
+          ]
+        },
+        {
+          "n": "5",
+          "type": "tap-grid",
+          "badge": "✓",
+          "cols": 4,
+          "q": "Smart Tech Time! Tap the 6 machines whose jobs a computer can also do.",
+          "cards": [
+            { "img": "/assets/c2/ac-pink.webp", "label": "Air Conditioner", "ok": false },
+            { "img": "/assets/c2/calc-gray.webp", "label": "Calculator", "ok": true },
+            { "img": "/assets/c2/vac-bot.webp", "label": "Vacuum Cleaner", "ok": false },
+            { "img": "/assets/c2/kids-gaming.webp", "label": "Video Games", "ok": true },
+            { "img": "/assets/c2/music-sys.webp", "label": "Music System", "ok": true },
+            { "img": "/assets/c2/alarm-clock.webp", "label": "Alarm Clock", "ok": true },
+            { "img": "/assets/c2/typewriter.webp", "label": "Typewriter", "ok": true },
+            { "img": "/assets/c2/juicer-green.webp", "label": "Juicer", "ok": false },
+            { "img": "/assets/c2/screwdriver-green.webp", "label": "Screwdriver", "ok": false },
+            { "img": "/assets/c2/coffee-maker.webp", "label": "Coffee Maker", "ok": false },
+            { "img": "/assets/c2/kid-tv.webp", "label": "Watch Cartoons", "ok": true },
+            { "img": "/assets/c2/bicycle-orange.webp", "label": "Bicycle", "ok": false }
+          ],
+          "okMsg": "💻 Brilliant! A computer can calculate, play games & music, keep time, type, and play cartoons!",
+          "hints": [
+            "Can a computer make juice, brew coffee, cool your room, or tighten screws? No!",
+            "Pick Calculator, Video Games, Music System, Alarm Clock, Typewriter, and Watch Cartoons."
+          ],
+          "steps": [
+            { "t": "A computer can replace or do the work of 6 things here:" },
+            { "t": "1) Calculator (math), 2) Video Games, 3) Music System, 4) Alarm Clock (clock/timer), 5) Typewriter (typing), 6) Television (watching cartoons/movies)." }
+          ]
+        },
+        {
+          "n": "6",
+          "type": "tf-cards",
+          "q": "Show Your Learning! Tap ✓ True or ✗ False for each statement about your friend computer.",
+          "items": [
+            { "text": "Computer is a God made machine.", "a": false, "img": "/assets/c2/comp-says.webp" },
+            { "text": "Computer works with electricity.", "a": true },
+            { "text": "Computer can wash clothes for you.", "a": false, "img": "/assets/c2/washer.webp" },
+            { "text": "Computer needs your order to work.", "a": true },
+            { "text": "Computer works at slow speed.", "a": false },
+            { "text": "Computer gets tired.", "a": false },
+            { "text": "Computer needs food to work.", "a": false }
+          ],
+          "okMsg": "🌟 7 out of 7! You know everything about your smart friend computer!",
+          "hints": [
+            "Computers are made by humans, work very fast with electricity, never get tired, and don't eat food!",
+            "Only 2 statements here are True: #2 (works with electricity) and #4 (needs your order)."
+          ],
+          "steps": [
+            { "t": "False (✗): #1 Humans make computers; #3 Washing machines wash clothes; #5 Computers work very fast; #6 They never get tired; #7 They need electricity, not food." },
+            { "t": "True (✓): #2 Computer works with electricity, and #4 Computer needs your order to work." }
+          ]
+        },
+        {
+          "n": "7",
+          "type": "word-blanks",
+          "q": "Tap the right word in each box to make a meaningful sentence!",
+          "items": [
+            {
+              "parts": ["Machines are ", " things and they can not ", "."],
+              "blanks": [
+                { "opts": ["living", "non-living"], "a": 1 },
+                { "opts": ["breath", "calculate"], "a": 0 }
+              ]
+            },
+            {
+              "parts": ["Machines are made by ", " and works very ", "."],
+              "blanks": [
+                { "opts": ["God", "humans"], "a": 1 },
+                { "opts": ["slow", "fast"], "a": 1 }
+              ]
+            },
+            {
+              "parts": ["Machines make our work ", " and save our ", "."],
+              "blanks": [
+                { "opts": ["tough", "easy"], "a": 1 },
+                { "opts": ["time", "food"], "a": 0 }
+              ]
+            },
+            {
+              "parts": ["Computer works with ", " and need your ", "."],
+              "blanks": [
+                { "opts": ["fuel", "electricity"], "a": 1 },
+                { "opts": ["lunch box", "orders"], "a": 1 }
+              ]
+            }
+          ],
+          "okMsg": "📝 Fantastic! All four machine sentences make total sense!",
+          "hints": [
+            "In line 1, machines CAN help calculate, so they can NOT breathe ('breath') — and they are non-living!"
+          ],
+          "steps": [
+            { "t": "1. non-living, breath   |   2. humans, fast" },
+            { "t": "3. easy, time   |   4. electricity, orders" }
+          ]
+        },
+        {
+          "n": "8",
+          "type": "pic-classify",
+          "q": "How do these 8 machines work? Pick the right power source for each picture!",
+          "cards": [
+            { "img": "/assets/c2/kick-scooter.webp", "label": "Kick Scooter", "opts": ["Human Power", "Fuel", "Electricity"], "a": 0 },
+            { "img": "/assets/c2/boombox.webp", "label": "Music Boombox", "opts": ["Human Power", "Fuel", "Electricity"], "a": 2 },
+            { "img": "/assets/c2/smartphone.webp", "label": "Smartphone", "opts": ["Human Power", "Fuel", "Battery"], "a": 2 },
+            { "img": "/assets/c2/sports-car.webp", "label": "Sports Car", "opts": ["Human Power", "Fuel", "Electricity"], "a": 1 },
+            { "img": "/assets/c2/boy-rowboat.webp", "label": "Rowboat", "opts": ["Human Power", "Fuel", "Electricity"], "a": 0 },
+            { "img": "/assets/c2/smartwatch.webp", "label": "Smartwatch", "opts": ["Human Power", "Electricity", "Battery"], "a": 2 },
+            { "img": "/assets/c2/train-diesel.webp", "label": "Diesel Train", "opts": ["Human Power", "Fuel", "Electricity"], "a": 1 },
+            { "img": "/assets/c2/moped-red.webp", "label": "Scooter / Moped", "opts": ["Human Power", "Fuel", "Electricity"], "a": 1 }
+          ],
+          "okMsg": "⚡⛽🔋 Master of machines! You spotted every power source cleanly!",
+          "hints": [
+            "Kick Scooter & Rowboat need you to push or row (Human Power).",
+            "Smartphone & Smartwatch run on a Battery. Sports Car, Diesel Train (no overhead wire), and Moped burn Fuel!"
+          ],
+          "steps": [
+            { "t": "Human Power: Kick Scooter, Rowboat." },
+            { "t": "Battery: Smartphone, Smartwatch.   Electricity: Music Boombox." },
+            { "t": "Fuel: Sports Car, Diesel Train, Scooter / Moped." }
+          ]
+        },
+        {
+          "n": "9",
+          "type": "pic-choice",
+          "q": "Part D (1): What is a Computer?",
+          "options": [
+            { "img": "/assets/c2/computer-desk.webp", "label": "A Smart Machine", "sub": "Made by humans & runs on electricity" },
+            { "img": "/assets/c2/scissors.webp", "label": "A Hand Cutting Tool", "sub": "Cuts paper using your fingers" },
+            { "img": "/assets/c2/yellow-car.webp", "label": "A Petrol Car", "sub": "Travels on roads using fuel" }
+          ],
+          "a": 0,
+          "okMsg": "🖥️ Yes! A computer is a smart electronic machine that works fast when we tell it what to do!",
+          "hints": [
+            "Remember what 'Computer Says': I am a smart machine that works with electricity!"
+          ],
+          "steps": [
+            { "t": "A computer is a smart machine made by humans that runs on electricity and follows our instructions." }
+          ]
+        },
+        {
+          "n": "10",
+          "type": "pic-choice",
+          "q": "Part D (2): Who tells the Computer what to do?",
+          "options": [
+            { "img": "/assets/c2/kid-at-pc.webp", "label": "Humans / Users", "sub": "We give orders & instructions" },
+            { "img": "/assets/c2/tv-remote.webp", "label": "Tiny AA Batteries", "sub": "Used inside a TV remote" },
+            { "img": "/assets/c2/ls-solar.webp", "label": "Sunlight Only", "sub": "Used by solar panels" }
+          ],
+          "a": 0,
+          "okMsg": "🙋‍♂️ Right! Computers cannot think on their own — humans give them instructions!",
+          "hints": [
+            "Who clicks the mouse and types on the keyboard?"
+          ],
+          "steps": [
+            { "t": "Humans (users) tell the computer what to do by giving it instructions." }
+          ]
+        },
+        {
+          "n": "11",
+          "type": "crossword",
+          "q": "Decode The Code! Tap a picture clue or yellow box and type or tap the letters to complete the crossword.",
+          "cw": {
+            "rows": 13,
+            "cols": 14,
+            "clues": [
+              { "id": 1, "dir": "Down", "img": "/assets/c2/cw-train.webp", "cells": [[0,13],[1,13],[2,13],[3,13],[4,13]] },
+              { "id": 2, "dir": "Down", "img": "/assets/c2/cw-flower.webp", "cells": [[2,5],[3,5],[4,5],[5,5],[6,5],[7,5]] },
+              { "id": 3, "dir": "Across", "img": "/assets/c2/cw-banana.webp", "cells": [[2,8],[2,9],[2,10],[2,11],[2,12],[2,13]] },
+              { "id": 4, "dir": "Down", "img": "/assets/c2/cw-aeroplane.webp", "cells": [[2,9],[3,9],[4,9],[5,9],[6,9],[7,9],[8,9],[9,9],[10,9]] },
+              { "id": 5, "dir": "Down", "img": "/assets/c2/cw-apple.webp", "cells": [[2,11],[3,11],[4,11],[5,11],[6,11]] },
+              { "id": 6, "dir": "Across", "img": "/assets/c2/cw-scooter.webp", "cells": [[4,3],[4,4],[4,5],[4,6],[4,7],[4,8],[4,9]] },
+              { "id": 7, "dir": "Across", "img": "/assets/c2/cw-bottle.webp", "cells": [[6,0],[6,1],[6,2],[6,3],[6,4],[6,5]] },
+              { "id": 8, "dir": "Down", "img": "/assets/c2/cw-tree.webp", "cells": [[6,2],[7,2],[8,2],[9,2]] },
+              { "id": 9, "dir": "Across", "img": "/assets/c2/cw-mobile.webp", "cells": [[10,4],[10,5],[10,6],[10,7],[10,8],[10,9]] },
+              { "id": 10, "dir": "Down", "img": "/assets/c2/cw-box.webp", "cells": [[10,6],[11,6],[12,6]] }
+            ],
+            "cells": [
+              { "r": 0, "c": 13, "ch": "T", "given": true, "num": 1 },
+              { "r": 1, "c": 13, "ch": "R" },
+              { "r": 2, "c": 5, "ch": "F", "given": true, "num": 2 },
+              { "r": 2, "c": 8, "ch": "B", "given": true, "num": 3 },
+              { "r": 2, "c": 9, "ch": "A", "given": true, "num": 4 },
+              { "r": 2, "c": 10, "ch": "N" },
+              { "r": 2, "c": 11, "ch": "A", "given": true, "num": 5 },
+              { "r": 2, "c": 12, "ch": "N" },
+              { "r": 2, "c": 13, "ch": "A", "given": true },
+              { "r": 3, "c": 5, "ch": "L" },
+              { "r": 3, "c": 9, "ch": "E" },
+              { "r": 3, "c": 11, "ch": "P", "given": true },
+              { "r": 3, "c": 13, "ch": "I" },
+              { "r": 4, "c": 3, "ch": "S", "given": true, "num": 6 },
+              { "r": 4, "c": 4, "ch": "C" },
+              { "r": 4, "c": 5, "ch": "O", "given": true },
+              { "r": 4, "c": 6, "ch": "O" },
+              { "r": 4, "c": 7, "ch": "T", "given": true },
+              { "r": 4, "c": 8, "ch": "E" },
+              { "r": 4, "c": 9, "ch": "R", "given": true },
+              { "r": 4, "c": 11, "ch": "P" },
+              { "r": 4, "c": 13, "ch": "N", "given": true },
+              { "r": 5, "c": 5, "ch": "W" },
+              { "r": 5, "c": 9, "ch": "O", "given": true },
+              { "r": 5, "c": 11, "ch": "L" },
+              { "r": 6, "c": 0, "ch": "B", "given": true, "num": 7 },
+              { "r": 6, "c": 1, "ch": "O" },
+              { "r": 6, "c": 2, "ch": "T", "given": true, "num": 8 },
+              { "r": 6, "c": 3, "ch": "T", "given": true },
+              { "r": 6, "c": 4, "ch": "L" },
+              { "r": 6, "c": 5, "ch": "E", "given": true },
+              { "r": 6, "c": 9, "ch": "P" },
+              { "r": 6, "c": 11, "ch": "E", "given": true },
+              { "r": 7, "c": 2, "ch": "R" },
+              { "r": 7, "c": 5, "ch": "R", "given": true },
+              { "r": 7, "c": 9, "ch": "L", "given": true },
+              { "r": 8, "c": 2, "ch": "E", "given": true },
+              { "r": 8, "c": 9, "ch": "A" },
+              { "r": 9, "c": 2, "ch": "E" },
+              { "r": 9, "c": 9, "ch": "N", "given": true },
+              { "r": 10, "c": 4, "ch": "M", "given": true, "num": 9 },
+              { "r": 10, "c": 5, "ch": "O" },
+              { "r": 10, "c": 6, "ch": "B", "given": true, "num": 10 },
+              { "r": 10, "c": 7, "ch": "I" },
+              { "r": 10, "c": 8, "ch": "L", "given": true },
+              { "r": 10, "c": 9, "ch": "E", "given": true },
+              { "r": 11, "c": 6, "ch": "O" },
+              { "r": 12, "c": 6, "ch": "X", "given": true }
+            ]
+          },
+          "okMsg": "🧩 Woohoo! You cracked all 10 picture crossword words!",
+          "hints": [
+            "Tap any picture at the top (like Train ↓, Flower ↓, Banana →, Apple ↓, Box ↓) to jump straight to its missing letters!"
+          ],
+          "steps": [
+            { "t": "1↓ TRAIN, 2↓ FLOWER, 3→ BANANA, 4↓ AEROPLANE, 5↓ APPLE." },
+            { "t": "6→ SCOOTER, 7→ BOTTLE, 8↓ TREE, 9→ MOBILE, 10↓ BOX." }
+          ]
+        },
+        {
+          "n": "12",
+          "type": "tap-grid",
+          "badge": "🌱",
+          "cols": 3,
+          "q": "Subject Connect (Life Skills): Tap all 4 smart ways to save electricity and fuel!",
+          "cards": [
+            { "img": "/assets/c2/ls-bicycle.webp", "label": "Ride bicycle to school", "ok": true },
+            { "img": "/assets/c2/ls-switch.webp", "label": "Switch off unused lights", "ok": true },
+            { "img": "/assets/c2/ls-car.webp", "label": "Take a car nearby", "ok": false },
+            { "img": "/assets/c2/ls-solar.webp", "label": "Use solar energy", "ok": true },
+            { "img": "/assets/c2/ls-fan.webp", "label": "Run fans in winter", "ok": false },
+            { "img": "/assets/c2/ls-stairs.webp", "label": "Use stairs, avoid lift", "ok": true }
+          ],
+          "okMsg": "🌍 Earth Hero! Saving fuel & electricity helps keep our planet green and clean!",
+          "hints": [
+            "Which choices waste fuel or electricity unnecessarily? Cars for short market trips, and fans in winter!"
+          ],
+          "steps": [
+            { "t": "Save energy (4): Ride a bicycle, Switch off unused lights, Use solar energy, and Use stairs instead of the lift." }
+          ]
+        },
+        {
+          "n": "13",
+          "type": "tf-cards",
+          "q": "Computer Etiquettes! Tap ✓ Good Habit or ✗ Not Allowed for each lab rule.",
+          "items": [
+            { "text": "Throw snacks in the bin before entering the computer lab.", "a": true, "img": "/assets/c2/lab-kid-food.webp" },
+            { "text": "Bring juice bottles and chips right next to the keyboard.", "a": false },
+            { "text": "Press the keyboard keys gently while working.", "a": true, "img": "/assets/c2/lab-family-pc.webp" },
+            { "text": "Bang hard on the keyboard keys.", "a": false }
+          ],
+          "okMsg": "🏅 Smart Computer Citizen! You keep the computer lab clean and safe!",
+          "hints": [
+            "Food crumbs and spilled drinks damage computers, and banging keys breaks them!"
+          ],
+          "steps": [
+            { "t": "Good habits (✓): Leave food/drinks outside or in the bin, and press keys gently." }
+          ]
+        }
+      ]
+    }
+  ]
+}
