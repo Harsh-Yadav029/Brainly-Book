@@ -1,7 +1,7 @@
 // Future Tech Minds - Service Worker (v5)
 // Network-first for HTML/JSON (fresh deploys), cache-first for vendor JS & static assets
 
-const CACHE_NAME = 'ftm3-v9';
+const CACHE_NAME = 'ftm3-v12';
 
 const CORE_FILES = [
   '/',

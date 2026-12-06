@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -86,79 +86,78 @@ button{font-family:var(--d);cursor:pointer}
 :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 /* nav */
 nav{position:fixed;top:0;left:0;right:0;z-index:30;padding-top:env(safe-area-inset-top,0px);background:var(--card);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--bd)}
-nav div{max-width:1080px;margin:0 auto;height:52px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-nav b{font:700 18px var(--d)}nav a{color:var(--mu);text-decoration:none;font-size:14px}nav a:hover{color:var(--fg)}
-nav .links{display:flex;gap:26px}@media(max-width:640px){nav .links{display:none}}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:99px;font-weight:600;color:#2a1a00;background:linear-gradient(#ffd45a,var(--yel));box-shadow:0 4px 0 #b87800,0 12px 28px rgba(255,184,28,.4);transition:transform .15s,box-shadow .15s}
+nav .nav-in{max-width:1120px;margin:0 auto;height:56px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.nav-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--fg)}
+.nav-brand small{font:700 11px var(--b);letter-spacing:.04em;color:var(--mu);display:block;line-height:1}
+.nav-brand b{font:800 17px var(--d);line-height:1.1;display:block}
+.nav-dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--red),var(--yel));flex-shrink:0}
+.nav-act{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.thm-btn{height:36px;padding:0 12px;border-radius:99px;border:2px solid var(--bd);background:var(--bg);color:var(--fg);font:700 13px var(--d);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.thm-btn:hover{border-color:var(--blue)}
+@media(max-width:520px){nav .nav-in{padding:0 12px;gap:8px}.nav-brand small{display:none}.nav-brand b{font-size:15px}.thm-btn{padding:0 9px;font-size:12px;height:32px}.btn.sm{padding:6px 12px;font-size:13px}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:99px;font-weight:700;color:#2a1a00;background:linear-gradient(#ffd45a,var(--yel));box-shadow:0 4px 0 #b87800,0 12px 26px rgba(255,184,28,.35);transition:transform .22s cubic-bezier(.34,1.56,.64,1),box-shadow .16s}
 .btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #b87800}
-.btn.sm{padding:7px 16px;font-size:14px;box-shadow:0 2px 0 #b87800}.btn.lg{padding:0 34px;height:60px;font-size:20px}
-/* logo letters */
-.logo .l{display:inline-block;color:var(--c);-webkit-text-stroke:.07em #fff;paint-order:stroke fill;text-shadow:0 .04em 0 rgba(0,0,0,.18),0 .09em 0 rgba(0,0,0,.18),0 .13em .08em rgba(0,0,0,.28)}
-.logo{font:700 clamp(30px,5vw,54px)/.9 var(--d);margin:0 0 18px}
-/* hero */
-#hero{height:230vh;position:relative}
-.stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:calc(52px + 7vh)}
-.glow{position:absolute;left:50%;bottom:-20vh;width:90vmin;height:90vmin;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(66,169,234,.45),rgba(49,87,184,.12) 55%,transparent 70%);filter:blur(10px)}
-.hl{position:relative;z-index:2;padding:0 20px}
-h1{font-size:clamp(44px,9vw,104px);font-weight:700}
-.sub{margin:16px auto 26px;max-width:34rem;font-size:clamp(17px,2.2vw,22px);line-height:1.45;color:var(--mu)}
-.ctas{display:flex;gap:22px;justify-content:center;align-items:center;flex-wrap:wrap}
-.ctas a{color:var(--blue);font-weight:600;text-decoration:none}
-#hbot{position:absolute;bottom:-4vh;left:50%;width:min(52vh,420px);margin-left:calc(min(52vh,420px)/-2);will-change:transform;filter:drop-shadow(0 30px 30px rgba(11,18,64,.35))}
-#hbot svg{width:100%;height:auto;display:block;animation:bob 5s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-12px) rotate(1.2deg)}}
-#meet{position:absolute;top:30vh;left:0;right:0;opacity:0;z-index:2;padding:0 20px;pointer-events:none}
-#meet h2{font-size:clamp(34px,6.5vw,72px)}#meet p{color:var(--mu);font-size:clamp(16px,2vw,21px);margin:10px 0 0}
-.sq{position:absolute;border-radius:4px;animation:sq var(--t) ease-in-out infinite alternate;opacity:.55}
-@keyframes sq{to{transform:translate(var(--x),var(--y)) rotate(var(--r))}}
-/* skills sticky */
-#skills{height:440vh;position:relative;background:var(--bg2)}
-#skills .stick{padding:calc(52px + 4vh) 20px 0;justify-content:center}
-.sk{width:100%;max-width:1040px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;text-align:left}
-.media{position:relative;aspect-ratio:1/1;max-height:62vh;width:100%;border-radius:32px;overflow:hidden;background:var(--card);border:1px solid var(--bd);box-shadow:0 40px 80px -30px rgba(20,30,100,.35)}
-.media svg{position:absolute;inset:0;width:100%;height:100%;opacity:0;transform:scale(.94);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}
-.media svg.on{opacity:1;transform:none}
-.tx{position:relative;min-height:230px}
-.tx article{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;justify-content:center}
-.tx article.on{opacity:1;transform:none}
-.tx h2{font-size:clamp(34px,5vw,60px)}.tx p{font-size:clamp(17px,2vw,21px);line-height:1.5;color:var(--mu);margin:14px 0 0;max-width:26rem}
-.tx i{display:block;width:44px;height:8px;border-radius:9px;background:var(--c);margin-bottom:18px}
-.dots{position:absolute;right:20px;top:50%;display:flex;flex-direction:column;gap:10px;transform:translateY(-50%)}
-.dots b{width:8px;height:8px;border-radius:9px;background:var(--bd);transition:all .3s}.dots b.on{height:26px;background:var(--blue)}
-@media(max-width:760px){.sk{grid-template-columns:1fr;gap:16px;text-align:center}.media{max-height:38vh;aspect-ratio:auto;height:38vh}.tx{min-height:200px}.tx article{align-items:center}.tx p{margin-inline:auto}.dots{display:none}}
+.btn.sm{padding:8px 16px;font-size:14px;box-shadow:0 2px 0 #b87800}.btn.lg{padding:0 28px;height:56px;font-size:18px}
+.btn.sky{color:#fff;background:linear-gradient(#4db5f5,var(--blue));box-shadow:0 4px 0 #1e3a8a,0 12px 26px rgba(49,87,184,.28)}
+.btn.sky:active{box-shadow:0 1px 0 #1e3a8a}
+/* Living 3D Book Cover Hero */
+#hero{position:relative;min-height:100svh;padding:calc(68px + env(safe-area-inset-top,0px)) 18px 40px;display:flex;align-items:center;justify-content:center;overflow:hidden;
+background-image:radial-gradient(rgba(49,87,184,.12) 1.5px,transparent 1.5px);background-size:26px 26px}
+:root[data-theme="dark"] #hero{background-image:radial-gradient(rgba(126,156,255,.18) 1.5px,transparent 1.5px)}
+.glow{position:absolute;left:50%;top:48%;width:min(820px,95vw);height:min(820px,95vw);transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(66,169,234,.22),rgba(255,184,28,.12) 42%,transparent 70%);pointer-events:none}
+.sq{position:absolute;border-radius:5px;animation:sq var(--t) ease-in-out infinite alternate;opacity:.62;pointer-events:none}
+@keyframes sq{to{transform:translate3d(var(--x),var(--y),0) rotate(var(--r))}}
+.cover-scene{position:relative;z-index:2;width:100%;max-width:980px;perspective:1200px}
+.cover-card{position:relative;background:rgba(255,255,255,.94);color:#1d1d1f;border:2px solid rgba(49,87,184,.16);border-radius:36px;padding:clamp(22px,4vw,40px) clamp(18px,4vw,44px) clamp(26px,4vw,42px);text-align:center;box-shadow:0 30px 70px -24px rgba(17,29,74,.22),0 2px 0 rgba(255,255,255,.9) inset;transform-style:preserve-3d;transition:transform .28s cubic-bezier(.22,1,.36,1);will-change:transform}
+:root[data-theme="dark"] .cover-card{background:linear-gradient(165deg,rgba(22,32,92,.82),rgba(10,15,46,.92));color:var(--fg);border-color:rgba(126,156,255,.28);box-shadow:0 32px 80px -24px rgba(0,0,0,.65),0 1px 0 rgba(255,255,255,.08) inset}
+.cover-brand{font:700 clamp(14px,1.8vw,18px) var(--b);color:#2b2d42;letter-spacing:.02em;margin:0 auto 4px;max-width:440px;text-align:left;transform:translateZ(20px)}
+:root[data-theme="dark"] .cover-brand{color:var(--fg)}
+.cover-wm{display:block;width:min(440px,100%);height:auto;margin:0 auto;transform:translateZ(34px);filter:drop-shadow(0 10px 18px rgba(20,30,90,.12));user-select:none}
+:root[data-theme="dark"] .cover-wm,:root[data-theme="dark"] .cover-tag{filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
+.cover-bot-wrap{position:relative;width:min(285px,70%);margin:8px auto 4px;transform-style:preserve-3d;transform:translateZ(50px)}
+.cover-robot{display:block;width:74%;height:auto;margin:0 auto;animation:bob 4.8s ease-in-out infinite;filter:drop-shadow(0 18px 20px rgba(17,29,74,.2))}
+.cover-qmark{position:absolute;top:2%;right:2%;width:29%;height:auto;transform:translateZ(28px);animation:qbob 3.4s ease-in-out infinite;filter:drop-shadow(0 8px 14px rgba(184,120,0,.28))}
+@keyframes bob{50%{transform:translate3d(0,-10px,0) rotate(1.2deg)}}
+@keyframes qbob{50%{transform:translate3d(4px,-14px,28px) rotate(6deg) scale(1.06)}}
+.cover-tag{display:block;width:min(540px,100%);height:auto;margin:2px auto 18px;transform:translateZ(38px);filter:drop-shadow(0 8px 14px rgba(20,30,90,.1));user-select:none}
+.ctas{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;transform:translateZ(46px)}
+/* 3D Interactive Class 1-8 Bookshelf */
+#books{padding:clamp(44px,7vw,76px) 18px;background:var(--bg2);position:relative}
+.sec-wrap{max-width:1100px;margin:0 auto}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 30px}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;padding:5px 14px;border-radius:99px;background:rgba(49,87,184,.12);color:var(--blue);font:800 12px var(--d);letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}
+.sec-head h2{font-size:clamp(30px,5vw,48px)}.sec-head p{color:var(--mu);font-size:clamp(15px,2vw,18px);margin:10px 0 0;line-height:1.5}
+.shelf-groups{display:flex;flex-direction:column;gap:26px}
+.shelf-group{background:var(--card);border:2px solid var(--bd);border-radius:26px;padding:18px;box-shadow:0 18px 40px -24px rgba(20,30,100,.2)}
+.shelf-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:16px;border-bottom:2px dashed var(--bd)}
+.shelf-title{display:flex;align-items:center;gap:12px}
+.shelf-title img{width:46px;height:46px;object-fit:contain;border-radius:12px}
+.shelf-title h3{font-size:20px;margin:0}.shelf-title small{color:var(--mu);font:600 13px var(--b)}
+.shelf-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;perspective:900px}
+.bcard{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:20px 16px 18px;border-radius:22px;border:2px solid var(--bd);background:var(--bg);color:var(--fg);transform-style:preserve-3d;transition:transform .25s cubic-bezier(.34,1.56,.64,1),border-color .18s,box-shadow .22s;overflow:hidden;will-change:transform}
+.bcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:var(--spine,var(--blue))}
+.bcard::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.38),transparent 58%);opacity:0;transition:opacity .2s;pointer-events:none}
+.bcard:hover::after{opacity:1}
+.bcard.ok:hover{border-color:var(--spine,var(--blue));box-shadow:0 20px 36px -16px rgba(20,30,100,.28)}
+.bcard.soon{opacity:.72}
+.bcard-ico{width:96px;height:96px;object-fit:contain;transform:translateZ(26px);filter:drop-shadow(0 8px 12px rgba(0,0,0,.15));transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.bcard:hover .bcard-ico{transform:translateZ(38px) scale(1.06)}
+.bcard h4{font:800 20px var(--d);margin:0;transform:translateZ(18px)}
+.bcard small{font:600 13px var(--b);color:var(--mu);line-height:1.35;transform:translateZ(14px)}
+.bcard-foot{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:6px;transform:translateZ(20px)}
+.bcard-tag{padding:5px 14px;border-radius:99px;font:800 12px var(--d);background:var(--bd);color:var(--mu)}
+.bcard.ok .bcard-tag{background:var(--spine,var(--green));color:#fff}
+.bcard-toast{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:#14284b;color:#fff;padding:5px 12px;border-radius:99px;font:700 12px var(--d);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.bcard-toast.show{opacity:1}
 /* statement */
-#say{padding:26vh 20px;max-width:980px;margin:0 auto}
-#say p{font:700 clamp(30px,5.8vw,64px)/1.12 var(--d);margin:0;letter-spacing:-.02em}
-#say span{color:var(--mu);opacity:.3;transition:color .25s,opacity .25s}#say span.on{color:var(--fg);opacity:1}
+#say{padding:clamp(44px,8vw,90px) 20px;max-width:960px;margin:0 auto;text-align:center}
+#say p{font:700 clamp(26px,4.6vw,48px)/1.18 var(--d);margin:0;letter-spacing:-.02em}
+#say span{color:var(--mu);opacity:.32;transition:color .25s,opacity .25s}#say span.on{color:var(--fg);opacity:1}
 /* cta */
-#cta{background:var(--navy);color:#fff;text-align:center;padding:16vh 20px;position:relative;overflow:hidden}
-#cta h2{font-size:clamp(38px,7vw,84px)}#cta p{color:#b9c3ff;font-size:clamp(17px,2vw,21px);margin:14px 0 30px}
-footer{padding:26px 20px;text-align:center;color:var(--mu);font-size:13px;background:var(--bg)}
-/* game */
-#play{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 0,#4aa8ee,#3157b8 55%,#0b1240);color:#fff;display:flex;flex-direction:column;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));
-clip-path:circle(0% at 50% 85%);visibility:hidden;transition:clip-path .8s cubic-bezier(.7,0,.2,1),visibility 0s .8s;overflow:auto}
-#play.on{clip-path:circle(150% at 50% 85%);visibility:visible;transition:clip-path .8s cubic-bezier(.7,0,.2,1)}
-.top{width:100%;max-width:760px;display:flex;align-items:center;gap:14px}
-.top button{width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:22px}
-.prog{flex:1;height:14px;border-radius:9px;background:rgba(255,255,255,.2);overflow:hidden}.prog b{display:block;height:100%;width:0;background:var(--yel);border-radius:9px;transition:width .5s}
-#stars{font:700 22px var(--d);min-width:64px;text-align:right}
-.stage{flex:1;width:100%;max-width:760px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
-.pr{display:flex;align-items:center;gap:14px}
-#gbot{width:clamp(90px,17vh,150px)}#gbot svg{width:100%;display:block}#gbot.hop svg{animation:hop .6s}#gbot.no svg{animation:shake .5s}
-@keyframes hop{40%{transform:translateY(-26px) rotate(-6deg)}70%{transform:translateY(0) rotate(5deg)}}
+#cta{background:var(--navy);color:#fff;text-align:center;padding:clamp(54px,9vw,96px) 20px;position:relative;overflow:hidden}
+#cta h2{font-size:clamp(34px,6vw,64px)}#cta p{color:#b9c3ff;font-size:clamp(16px,2vw,20px);margin:12px auto 26px;max-width:520px}
+footer{padding:24px 20px;text-align:center;color:var(--mu);font-size:13px;background:var(--bg)}
 @keyframes shake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}
-.say{background:#fff;color:#14183a;border-radius:22px;padding:14px 20px;font:600 clamp(18px,3.2vw,26px)/1.25 var(--d);position:relative;max-width:420px;text-align:left}
-.say::before{content:"";position:absolute;left:-10px;top:50%;margin-top:-10px;border:10px solid transparent;border-left:0;border-right-color:#fff}
-.seq{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;background:rgba(255,255,255,.14);border-radius:28px;padding:16px;min-height:96px;align-items:center}
-.seq>*{width:clamp(48px,11vw,68px);height:clamp(48px,11vw,68px);animation:pop .4s backwards}
-.seq .q{border:4px dashed rgba(255,255,255,.7);border-radius:18px;display:grid;place-items:center;font:700 32px var(--d)}
-@keyframes pop{from{transform:scale(0)}}
-.opts{display:flex;gap:16px;justify-content:center}
-.opts button{width:clamp(78px,22vw,112px);height:clamp(78px,22vw,112px);border:0;border-radius:26px;background:#fff;box-shadow:0 6px 0 rgba(0,0,0,.25);display:grid;place-items:center;padding:14px;transition:transform .12s}
-.opts button:hover{transform:translateY(-4px)}.opts button:active{transform:translateY(4px)}.opts button.bad{animation:shake .4s;background:#ffe3e3}.opts button.ok{background:#d8ffe3;transform:scale(1.1)}
-.opts svg,.seq svg{width:100%;height:100%}
-.fin{display:none;flex-direction:column;align-items:center;gap:14px}.fin h2{font-size:clamp(36px,8vw,64px)}.fin .big{font-size:56px;letter-spacing:6px}
-.fin .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.fin .g{background:rgba(255,255,255,.2);color:#fff;box-shadow:none}
 .cf{position:fixed;width:10px;height:14px;z-index:60;pointer-events:none;animation:fall 1.4s ease-in forwards}
 @keyframes fall{to{transform:translate(var(--x),105vh) rotate(720deg);opacity:0}}
 /* Class 1-8 E-Book Hub */
@@ -403,160 +402,157 @@ button.eh-pill{cursor:pointer}button.eh-pill:hover{border-color:var(--blue)}
 </style>
 </head>
 <body>
-<nav><div><b>Future Tech Minds</b><span class="links"><a href="#skills">Skills</a><a href="#say">Why it works</a></span><button class="btn sm" data-play type="button">Start Learning</button></div></nav>
+<nav><div class="nav-in">
+  <a class="nav-brand" href="#hero"><span class="nav-dot" aria-hidden="true"></span><span><small>Brainwave’s</small><b>Future Tech Minds</b></span></a>
+  <span class="nav-act"><span class="thm-btn" id="home-stars" title="Earned Stars">⭐ 0</span><button class="thm-btn" id="theme-btn" type="button" aria-label="Toggle Light or Dark Theme">🌙 Dark</button><button class="btn sm" data-play type="button">Open Books</button></span>
+</div></nav>
 
 <header id="hero">
-  <div class="stick">
-    <div class="glow"></div><div id="sq"></div>
-    <div class="hl" id="hl">
-      <p class="logo" aria-label="Brainwave’s Future Tech Minds"><span id="r1"></span> <span id="r2"></span></p>
-      <h1>Think like<br>a computer.</h1>
-      <p class="sub">Playful puzzles that teach children aged 6 to 12 how to break problems down, spot patterns and plan solutions.</p>
-      <div class="ctas"><button class="btn lg" data-play type="button">Start Learning</button><a href="#skills">See what they learn ›</a></div>
-    </div>
-    <div id="meet"><h2>Meet your guide.</h2><p>A curious robot who asks the questions. Your child finds the answers.</p></div>
-    <div id="hbot">
-      <svg id="bot" viewBox="0 0 240 300" role="img" aria-label="Friendly robot mascot thinking">
-        <ellipse cx="120" cy="288" rx="80" ry="9" fill="#000" opacity=".2"/>
-        <rect x="86" y="214" width="26" height="50" rx="10" fill="#f4efe4"/><rect x="128" y="214" width="26" height="50" rx="10" fill="#f4efe4"/>
-        <path d="M72 266q0-14 22-14h20q8 0 8 12v12H72z" fill="#2f86d8" stroke="#1d4f99" stroke-width="3"/><path d="M126 264q0-12 8-12h20q22 0 22 14v10h-50z" fill="#2f86d8" stroke="#1d4f99" stroke-width="3"/>
-        <rect x="70" y="272" width="52" height="9" rx="4" fill="#ffb81c"/><rect x="124" y="272" width="52" height="9" rx="4" fill="#ffb81c"/>
-        <rect x="78" y="156" width="84" height="68" rx="26" fill="#f6f1e6" stroke="#cfc6b3" stroke-width="3"/>
-        <rect x="92" y="196" width="56" height="12" rx="6" fill="#42a9ea"/><circle cx="108" cy="176" r="5" fill="#ffb81c"/><circle cx="124" cy="176" r="5" fill="#42a9ea"/>
-        <path d="M80 170q-30 8-22 38l36 6z" fill="#f6f1e6" stroke="#cfc6b3" stroke-width="3"/><circle cx="68" cy="176" r="13" fill="#ffb81c" stroke="#b87800" stroke-width="3"/>
-        <path d="M160 170q30 8 22 38l-36 6z" fill="#f6f1e6" stroke="#cfc6b3" stroke-width="3"/>
-        <rect x="92" y="188" width="70" height="20" rx="10" fill="#f6f1e6" stroke="#cfc6b3" stroke-width="3"/>
-        <line x1="76" y1="54" x2="64" y2="22" stroke="#4a4a5a" stroke-width="4"/><circle cx="62" cy="18" r="9" fill="#ffb81c"/>
-        <line x1="164" y1="54" x2="176" y2="22" stroke="#4a4a5a" stroke-width="4"/><circle cx="178" cy="18" r="9" fill="#ffb81c"/>
-        <rect x="22" y="76" width="30" height="62" rx="14" fill="#ffb81c" stroke="#b87800" stroke-width="3"/><rect x="188" y="76" width="30" height="62" rx="14" fill="#ffb81c" stroke="#b87800" stroke-width="3"/>
-        <rect x="36" y="82" width="12" height="50" rx="6" fill="#2f86d8"/><rect x="192" y="82" width="12" height="50" rx="6" fill="#2f86d8"/>
-        <rect x="42" y="42" width="156" height="118" rx="44" fill="#f6f1e6" stroke="#cfc6b3" stroke-width="3"/>
-        <path d="M60 52q60-26 120 0" fill="none" stroke="#2f86d8" stroke-width="10" stroke-linecap="round"/>
-        <rect x="54" y="62" width="132" height="86" rx="30" fill="#5db6ee" stroke="#23324f" stroke-width="6"/>
-        <ellipse cx="90" cy="76" rx="22" ry="8" fill="#fff" opacity=".35"/>
-        <g><ellipse cx="94" cy="100" rx="17" ry="20" fill="#fff"/><circle class="eye" cx="94" cy="102" r="10" fill="#1e3a8a"/><circle class="eye" cx="90" cy="97" r="3.5" fill="#fff"/></g>
-        <g><ellipse cx="146" cy="100" rx="17" ry="20" fill="#fff"/><circle class="eye" cx="146" cy="102" r="10" fill="#1e3a8a"/><circle class="eye" cx="142" cy="97" r="3.5" fill="#fff"/></g>
-        <ellipse cx="72" cy="124" rx="7" ry="4" fill="#ffd45a"/><ellipse cx="168" cy="124" rx="7" ry="4" fill="#ffd45a"/>
-        <path d="M108 132q12-7 24 0" fill="none" stroke="#23324f" stroke-width="4" stroke-linecap="round"/>
-      </svg>
+  <div class="glow"></div><div id="sq"></div>
+  <div class="cover-scene">
+    <div class="cover-card" id="cover-card">
+      <p class="cover-brand">Brainwave’s</p>
+      <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Brainwave’s Future Tech Minds — Test Your Computational Thinking Skills</h1>
+      <img class="cover-wm" src="/assets/home/cover-wordmark.webp" alt="Future Tech Minds">
+      <div class="cover-bot-wrap">
+        <img class="cover-robot" src="/assets/home/cover-robot.webp" alt="Curious Thinking Robot Mascot">
+        <img class="cover-qmark" src="/assets/home/cover-qmark.webp" alt="Thinking Question Mark">
+      </div>
+      <img class="cover-tag" src="/assets/home/cover-tagline.webp" alt="Test Your Computational Thinking Skills">
+      <div class="ctas">
+        <button class="btn lg" data-play type="button">📖 Open Books (Class 1–8)</button>
+      </div>
     </div>
   </div>
 </header>
 
-<section id="skills" aria-label="Four computational thinking skills">
-  <div class="stick"><div class="sk">
-    <div class="media" aria-hidden="true">
-      <svg class="on" viewBox="0 0 200 200"><rect x="30" y="30" width="140" height="140" rx="26" fill="#e8ecff"/><rect x="42" y="42" width="54" height="54" rx="14" fill="#ee2229"/><rect x="104" y="42" width="54" height="54" rx="14" fill="#ffb81c"/><rect x="42" y="104" width="54" height="54" rx="14" fill="#22aa4a"/><rect x="104" y="104" width="54" height="54" rx="14" fill="#3157b8"/></svg>
-      <svg viewBox="0 0 200 200"><g fill="#ee2229"><circle cx="34" cy="100" r="20"/><circle cx="118" cy="100" r="20"/></g><g fill="#ffb81c"><rect x="56" y="80" width="40" height="40" rx="10"/><rect x="140" y="80" width="40" height="40" rx="10"/></g><rect x="30" y="140" width="140" height="10" rx="5" fill="#cfd6f5"/><text x="100" y="40" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="30" fill="#3157b8">red, yellow, ?</text></svg>
-      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="78" fill="#e8ecff"/><g fill="#cfd6f5"><circle cx="50" cy="60" r="9"/><circle cx="150" cy="70" r="7"/><circle cx="60" cy="150" r="8"/><circle cx="148" cy="148" r="10"/></g><path d="M60 112l40-38 40 38v34H60z" fill="#22aa4a"/><rect x="90" y="120" width="20" height="26" rx="4" fill="#fff"/></svg>
-      <svg viewBox="0 0 200 200"><g fill="none" stroke="#3157b8" stroke-width="7" stroke-linecap="round"><path d="M44 60h50M118 60h38v50M156 134v0M156 110h-70v40"/></g><circle cx="44" cy="60" r="18" fill="#ee2229"/><circle cx="156" cy="110" r="14" fill="#ffb81c"/><circle cx="86" cy="150" r="14" fill="#22aa4a"/><path d="M148 150v-34l28 10-28 10" fill="#42a9ea" transform="translate(0 20)"/></svg>
+<section id="books" aria-label="Interactive Books Class 1 to 8">
+  <div class="sec-wrap">
+    <div class="sec-head">
+      <span class="eyebrow">✨ Interactive Workbook Library</span>
+      <h2>Choose Your Class (1 to 8)</h2>
+      <p>Move across each 3D book card and tap any unlocked class to open visual stories, interactive games, and step-by-step solutions.</p>
     </div>
-    <div class="tx">
-      <article class="on"><i style="--c:var(--red)"></i><h2>Break it down.</h2><p>Big puzzles feel small once children split them into tiny, easy pieces. That is decomposition.</p></article>
-      <article><i style="--c:var(--yel)"></i><h2>Spot the pattern.</h2><p>Red, yellow, red, yellow… what comes next? Patterns help kids predict and solve faster.</p></article>
-      <article><i style="--c:var(--green)"></i><h2>Keep what matters.</h2><p>A house is just walls and a roof. Abstraction teaches children to ignore the noise.</p></article>
-      <article><i style="--c:var(--sky)"></i><h2>Plan the steps.</h2><p>First this, then that, then done. Algorithms turn ideas into clear instructions.</p></article>
-    </div>
-    <div class="dots" aria-hidden="true"><b class="on"></b><b></b><b></b><b></b></div>
-  </div></div>
+    <div class="shelf-groups" id="shelf-groups"></div>
+  </div>
 </section>
 
 <section id="say" aria-label="Why it works"><p id="stmt">Every great app starts with a child who asks what if. Future Tech Minds turns that question into a game they love to play.</p></section>
 
-<section id="cta"><h2>Ready to play?</h2><p>Five quick pattern puzzles. No sign up. Takes about two minutes.</p><button class="btn lg" data-play type="button">Start Learning</button></section>
-<footer>© Brainwave’s Future Tech Minds</footer>
+<section id="cta"><h2>Ready to start learning?</h2><p>Pick any unlocked book across Classes 1 to 8 and explore visual lessons, interactive puzzles, and step-by-step solutions.</p><div class="ctas"><button class="btn lg" data-play type="button">📖 Open Books (Class 1–8)</button></div></section>
+<footer>© Brainwave’s Future Tech Minds • Computational Thinking &amp; AI Series (Classes 1–8)</footer>
 
 <div id="ebook-hub" role="dialog" aria-label="Class 1 to 8 E-Book">
   <div class="eh-wrap" id="eh-root"></div>
 </div>
 
-<div id="play" role="dialog" aria-label="Pattern puzzle game">
-  <div class="top"><button id="x" type="button" aria-label="Close game">✕</button><div class="prog"><b id="pb"></b></div><div id="stars" aria-live="polite">⭐ 0</div></div>
-  <div class="stage" id="game">
-    <div class="pr"><div id="gbot"></div><div class="say" id="say2">What comes next?</div></div>
-    <div class="seq" id="seq"></div>
-    <div class="opts" id="opts"></div>
-  </div>
-  <div class="stage fin" id="fin"><div id="fbot"></div><h2 id="ft">Amazing!</h2><div class="big" id="fs"></div><div class="row"><button class="btn lg" id="again" type="button">Play again</button><button class="btn lg g" id="home" type="button">Back home</button></div></div>
-</div>
-
 <script>
 (function(){
   var $=function(i){return document.getElementById(i)},reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  /* bubble logo */
-  var map=['--blue','--green','--yel','--red','--sky','--blue','--yel','--sky','--green','--blue','--red','--sky','--green','--blue','--yel'];
-  function build(id,t,o){t.split('').forEach(function(ch,k){var s=document.createElement('span');s.className='l';s.textContent=ch;s.style.setProperty('--c','var('+map[(o+k)%15]+')');$(id).appendChild(s)})}
-  build('r1','FutureTech',0);build('r2','Minds',10);
   var pc=['#ee2229','#ffb81c','#22aa4a','#3157b8','#42a9ea'],sq=$('sq');
-  for(var n=0;n<12;n++){var d=document.createElement('i');d.className='sq';var s=10+Math.random()*20;d.style.cssText='left:'+Math.random()*100+'%;top:'+(10+Math.random()*60)+'%;width:'+s+'px;height:'+s+'px;background:'+pc[n%5]+';--x:'+(Math.random()*50-25)+'px;--y:'+(Math.random()*60-30)+'px;--r:'+(Math.random()*160-80)+'deg;--t:'+(3+Math.random()*4)+'s';sq.appendChild(d)}
-  /* scroll choreography (sticky media + stepped text, after 21st.dev Scroll 01) */
-  var hero=$('hero'),hl=$('hl'),hb=$('hbot'),meet=$('meet'),skills=$('skills'),
-      arts=skills.querySelectorAll('article'),svgs=skills.querySelectorAll('.media svg'),dots=skills.querySelectorAll('.dots b'),
-      words=$('stmt'),act=-1,tick=false;
+  for(var n=0;n<14;n++){var d=document.createElement('i');d.className='sq';var s=10+Math.random()*18;d.style.cssText='left:'+Math.random()*96+'%;top:'+(8+Math.random()*80)+'%;width:'+s+'px;height:'+s+'px;background:'+pc[n%5]+';--x:'+(Math.random()*44-22)+'px;--y:'+(Math.random()*48-24)+'px;--r:'+(Math.random()*140-70)+'deg;--t:'+(3.2+Math.random()*3.5)+'s';sq.appendChild(d)}
+
+  /* Theme toggle (light storybook cover by default) */
+  var themeBtn=$('theme-btn');
+  function setTheme(t){
+    document.documentElement.setAttribute('data-theme',t);
+    try{localStorage.setItem('ftm_theme',t)}catch(e){}
+    if(themeBtn)themeBtn.textContent=(t==='dark'?'☀️ Light':'🌙 Dark');
+  }
+  try{var savedTheme=localStorage.getItem('ftm_theme');if(savedTheme==='dark'||savedTheme==='light')setTheme(savedTheme)}catch(e){}
+  if(themeBtn)themeBtn.onclick=function(){setTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')};
+
+  /* 3D Cover Card pointer depth parallax (GPU transform only) */
+  var coverCard=$('cover-card'),coverRaf=0,coverRx=0,coverRy=0;
+  function applyCoverTilt(){coverRaf=0;if(coverCard)coverCard.style.transform='rotateX('+coverRx+'deg) rotateY('+coverRy+'deg)'}
+  if(coverCard&&!reduced){
+    coverCard.addEventListener('pointermove',function(e){
+      var r=coverCard.getBoundingClientRect();
+      var dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;
+      coverRy=dx*9;coverRx=-dy*7;
+      if(!coverRaf)coverRaf=requestAnimationFrame(applyCoverTilt);
+    });
+    coverCard.addEventListener('pointerleave',function(){coverRx=0;coverRy=0;if(!coverRaf)coverRaf=requestAnimationFrame(applyCoverTilt)});
+  }
+
+  /* Statement word reveal */
+  var words=$('stmt'),tick=false;
   var parts=words.textContent.split(' ');words.textContent='';
   parts.forEach(function(w){var s=document.createElement('span');s.textContent=w;words.appendChild(s);words.appendChild(document.createTextNode(' '))});
-  var ws=words.querySelectorAll('span'),eyes=document.querySelectorAll('#bot .eye');
-  function prog(el){var r=el.getBoundingClientRect();return Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)))}
-  function upd(){
+  var ws=words.querySelectorAll('span');
+  function updSay(){
     tick=false;
-    if(!reduced){
-      var p=prog(hero);
-      hl.style.opacity=Math.max(0,1-p*2.2);hl.style.transform='translateY('+(-p*70)+'px)';
-      hb.style.transform='translateY('+(-p*12)+'vh) scale('+(1+p*.55)+')';hb.style.transformOrigin='50% 100%';
-      var m=Math.min(1,Math.max(0,(p-.45)/.3));meet.style.opacity=m;meet.style.transform='translateY('+((1-m)*30)+'px)';
-    }
-    var q=prog(skills),i=Math.min(3,Math.floor(q*4));
-    if(i!==act){act=i;arts.forEach(function(a,k){a.classList.toggle('on',k===i)});svgs.forEach(function(a,k){a.classList.toggle('on',k===i)});dots.forEach(function(a,k){a.classList.toggle('on',k===i)})}
-    var r=words.getBoundingClientRect(),t=(innerHeight*.85-r.top)/(r.height+innerHeight*.35),c=Math.floor(Math.min(1,Math.max(0,t))*ws.length);
-    ws.forEach(function(w,k){w.classList.toggle('on',k<c)});
+    var r=words.getBoundingClientRect(),t=(innerHeight*.88-r.top)/(r.height+innerHeight*.32),c=Math.floor(Math.min(1,Math.max(0,t))*ws.length);
+    for(var k=0;k<ws.length;k++)ws[k].classList.toggle('on',k<c);
   }
-  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);upd();
-  if(!reduced)addEventListener('pointermove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;eyes.forEach(function(g){g.style.transform='translate('+x*12+'px,'+y*10+'px)'})});
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(updSay)}},{passive:true});addEventListener('resize',updSay);updSay();
 
-  /* ---------- game: pattern puzzles for children ---------- */
-  var play=$('play'),pool=[{k:'c',c:'#ee2229'},{k:'s',c:'#ffb81c'},{k:'t',c:'#22aa4a'},{k:'c',c:'#3157b8'},{k:'s',c:'#42a9ea'},{k:'t',c:'#ee2229'}],
-      units=['AB','AB','AAB','ABC','ABB'],round=0,score=0,locked=false,ans,AC;
-  function shape(o){var f=o.c;return '<svg viewBox="0 0 60 60" aria-label="'+o.k+'">'+(o.k==='c'?'<circle cx="30" cy="30" r="25" fill="'+f+'"/>':o.k==='s'?'<rect x="6" y="6" width="48" height="48" rx="12" fill="'+f+'"/>':'<path d="M30 5l27 48H3z" stroke="'+f+'" stroke-width="6" stroke-linejoin="round" fill="'+f+'"/>')+'</svg>'}
-  function same(a,b){return a.k===b.k&&a.c===b.c}
-  function sh(a){return a.sort(function(){return Math.random()-.5})}
+  /* Audio & confetti feedback for E-Book activities */
+  var AC;
   function beep(f,d){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;o.type='sine';g.gain.value=.08;o.connect(g);g.connect(AC.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.stop(AC.currentTime+d)}catch(e){}}
   function confetti(){if(reduced)return;for(var i=0;i<36;i++){var c=document.createElement('i');c.className='cf';c.style.cssText='left:'+(20+Math.random()*60)+'%;top:'+(10+Math.random()*20)+'%;background:'+pc[i%5]+';--x:'+(Math.random()*240-120)+'px;animation-delay:'+Math.random()*.2+'s';document.body.appendChild(c);setTimeout(function(e){e.remove()},1800,c)}}
-  function bot(id){$(id).innerHTML='';var c=$('bot').cloneNode(true);c.removeAttribute('id');c.querySelectorAll('.eye').forEach(function(e){e.classList.remove('eye')});c.style.animation='none';$(id).appendChild(c)}
-  function next(){
-    locked=false;$('pb').style.width=(round/5*100)+'%';$('stars').textContent='⭐ '+score;
-    if(round>=5){$('game').style.display='none';$('fin').style.display='flex';bot('fbot');$('fbot').style.width='130px';
-      $('ft').textContent=score>=5?'You are a star!':score>=3?'Great thinking!':'Nice try!';$('fs').textContent=new Array(score+1).join('⭐')||'💪';confetti();return}
-    $('game').style.display='flex';$('fin').style.display='none';
-    var u=units[round],letters=Array.from(new Set(u.split(''))),items=sh(pool.slice()).slice(0,letters.length),mp={};letters.forEach(function(L,i){mp[L]=items[i]});
-    var L=u.length*2,full=[];for(var i=0;i<=L;i++)full.push(mp[u[i%u.length]]);ans=full[L];
-    var seq=$('seq');seq.innerHTML='';full.slice(0,L).forEach(function(o,i){var d=document.createElement('div');d.innerHTML=shape(o);d.style.animationDelay=i*.08+'s';seq.appendChild(d.firstChild)});
-    var q=document.createElement('div');q.className='q';q.textContent='?';seq.appendChild(q);
-    var opts=[ans];sh(pool.slice()).forEach(function(o){if(opts.length<3&&!same(o,ans))opts.push(o)});sh(opts);
-    var ob=$('opts');ob.innerHTML='';opts.forEach(function(o){var b=document.createElement('button');b.type='button';b.innerHTML=shape(o);b.setAttribute('aria-label','Pick this shape');b.onclick=function(){pick(b,o)};ob.appendChild(b)});
-    $('say2').textContent=['What comes next?','Can you find the pattern?','Look closely. What is missing?','Nearly there! What comes next?','Last one! You can do it!'][round];
-  }
-  function pick(b,o){
-    if(locked)return;var g=$('gbot');g.className='';void g.offsetWidth;
-    if(same(o,ans)){locked=true;score++;b.classList.add('ok');g.className='hop';$('say2').textContent='Yes! Great job!';beep(660,.18);setTimeout(function(){beep(880,.25)},140);confetti();round++;setTimeout(next,1400)}
-    else{b.classList.add('bad');g.className='no';$('say2').textContent='Almost! Look at the colors and shapes again.';beep(220,.25);setTimeout(function(){b.classList.remove('bad')},450)}
-  }
-  function open(){play.classList.add('on');document.body.style.overflow='hidden';round=0;score=0;bot('gbot');next();$('x').focus()}
-  function close(){play.classList.remove('on');if(!$('ebook-hub').classList.contains('on'))document.body.style.overflow=''}
-  $('x').onclick=close;$('home').onclick=close;$('again').onclick=function(){round=0;score=0;next()};
 
   /* ---------- Class 1 to 8 E-Book Hub ---------- */
   var hub=$('ebook-hub'),root=$('eh-root'),cache={},progData={};
   try{progData=JSON.parse(localStorage.getItem('ftm_progress_v2')||'{}')}catch(e){}
-  function saveProg(){try{localStorage.setItem('ftm_progress_v2',JSON.stringify(progData))}catch(e){}}
+  function saveProg(){try{localStorage.setItem('ftm_progress_v2',JSON.stringify(progData))}catch(e){}renderHomeShelf()}
   function qk(cls,ch,qi){return 'c'+cls+'_ch'+ch+'_q'+qi}
   function allStars(){return Object.values(progData).reduce(function(a,x){return a+(x.stars||0)},0)}
   function clsStars(cls){return Object.keys(progData).filter(function(k){return k.indexOf('c'+cls+'_')===0}).reduce(function(a,k){return a+(progData[k].stars||0)},0)}
 
+  var SECTIONS=[
+    {cls:'s1',spine:'#22aa4a',icon:'/assets/icons/sec-12.webp',title:'Section 1 • Classes 1 & 2',sub:'Foundational Thinkers',items:[
+      {id:1,ok:true,ico:'/assets/icons/class-1.webp',d:'Ch 1 Live • Play & Learn'},
+      {id:2,ok:true,ico:'/assets/icons/class-2.webp',d:'Ch 1 Live • World of Machines'}
+    ]},
+    {cls:'s2',spine:'#3157b8',icon:'/assets/icons/sec-345.webp',title:'Section 2 • Classes 3, 4 & 5',sub:'The Problem-Solving Lab',items:[
+      {id:3,ok:true,ico:'/assets/icons/class-3.webp',d:'10 Chapters • 99 Puzzles'},
+      {id:4,ok:false,ico:'/assets/icons/class-4.webp',d:'Curriculum coming soon'},
+      {id:5,ok:false,ico:'/assets/icons/class-5.webp',d:'Curriculum coming soon'}
+    ]},
+    {cls:'s3',spine:'#a855f7',icon:'/assets/icons/sec-678.webp',title:'Section 3 • Classes 6, 7 & 8',sub:'Computational Thinkers',items:[
+      {id:6,ok:true,ico:'/assets/icons/class-6.webp',d:'10 Chapters • 23 Puzzles'},
+      {id:7,ok:false,ico:'/assets/icons/class-7.webp',d:'Curriculum coming soon'},
+      {id:8,ok:false,ico:'/assets/icons/class-8.webp',d:'Curriculum coming soon'}
+    ]}
+  ];
+
   var E={scr:'cls',cls:3,chIdx:0,tab:'learn',qi:0,q:{}};
   function openHub(){hub.classList.add('on');document.body.style.overflow='hidden';renderClasses()}
-  function closeHub(){hub.classList.remove('on');document.body.style.overflow=''}
+  function openClassDirect(cls){hub.classList.add('on');document.body.style.overflow='hidden';renderChapters(cls)}
+  function closeHub(){hub.classList.remove('on');document.body.style.overflow='';renderHomeShelf()}
   document.querySelectorAll('[data-play]').forEach(function(b){b.addEventListener('click',openHub)});
-  addEventListener('keydown',function(e){if(e.key==='Escape'){if(play.classList.contains('on'))close();else if(hub.classList.contains('on'))closeHub()}});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&hub.classList.contains('on'))closeHub()});
+
+  function renderHomeShelf(){
+    var hs=$('home-stars');if(hs)hs.textContent='⭐ '+allStars();
+    var box=$('shelf-groups');if(!box)return;
+    box.innerHTML=SECTIONS.map(function(sec){
+      var liveCount=sec.items.filter(function(c){return c.ok}).length;
+      var cards=sec.items.map(function(c){
+        var st=clsStars(c.id);
+        return '<button type="button" class="bcard '+(c.ok?'ok':'soon')+'" style="--spine:'+sec.spine+'" data-book="'+c.id+'" data-live="'+(c.ok?1:0)+'"><img class="bcard-ico" src="'+c.ico+'" alt="Class '+c.id+'" loading="lazy"><h4>Class '+c.id+'</h4><small>'+c.d+(c.ok&&st?' • ⭐ '+st:'')+'</small><div class="bcard-foot"><span class="bcard-tag">'+(c.ok?'Open Book ›':'Coming Soon')+'</span></div><span class="bcard-toast">Curriculum coming soon!</span></button>';
+      }).join('');
+      return '<div class="shelf-group"><div class="shelf-bar"><div class="shelf-title"><img src="'+sec.icon+'" alt="'+sec.sub+'"><div><h3>'+sec.sub+'</h3><small>'+sec.title+' • '+liveCount+' of '+sec.items.length+' books live</small></div></div></div><div class="shelf-cards">'+cards+'</div></div>';
+    }).join('');
+    box.querySelectorAll('.bcard').forEach(function(card){
+      card.addEventListener('click',function(){
+        if(card.dataset.live==='1')return openClassDirect(+card.dataset.book);
+        var toast=card.querySelector('.bcard-toast');
+        if(toast){toast.classList.add('show');setTimeout(function(){toast.classList.remove('show')},1500)}
+      });
+      if(!reduced){
+        card.addEventListener('pointermove',function(e){
+          var r=card.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;
+          card.style.setProperty('--gx',((dx+.5)*100).toFixed(0)+'%');
+          card.style.setProperty('--gy',((dy+.5)*100).toFixed(0)+'%');
+          card.style.transform='rotateX('+(-dy*10).toFixed(2)+'deg) rotateY('+(dx*12).toFixed(2)+'deg) translateY(-4px)';
+        });
+        card.addEventListener('pointerleave',function(){card.style.transform=''});
+      }
+    });
+  }
+  renderHomeShelf();
 
   function topHTML(title,back){
     return '<div class="eh-top"><h2>'+title+'</h2><div class="eh-ctrls">'+(back?'<button class="eh-pill" data-eh="'+back+'">← Back</button>':'')+'<button class="eh-pill" data-eh="home">🏠 Home</button><span class="eh-pill">⭐ '+allStars()+'</span></div></div>';
@@ -566,23 +562,7 @@ button.eh-pill{cursor:pointer}button.eh-pill:hover{border-color:var(--blue)}
 
   function renderClasses(){
     E.scr='cls';
-    var sections=[
-      {cls:'s1',icon:'/assets/icons/sec-12.webp',title:'Section 1 • Classes 1 & 2',sub:'Foundational Thinkers',items:[
-        {id:1,ok:true,ico:'/assets/icons/class-1.webp',d:'Ch 1 Live • Play & Learn'},
-        {id:2,ok:true,ico:'/assets/icons/class-2.webp',d:'Ch 1 Live • World of Machines'}
-      ]},
-      {cls:'s2',icon:'/assets/icons/sec-345.webp',title:'Section 2 • Classes 3, 4 & 5',sub:'The Problem-Solving Lab',items:[
-        {id:3,ok:true,ico:'/assets/icons/class-3.webp',d:'10 Chapters • 99 Puzzles'},
-        {id:4,ok:false,ico:'/assets/icons/class-4.webp',d:'Curriculum coming soon'},
-        {id:5,ok:false,ico:'/assets/icons/class-5.webp',d:'Curriculum coming soon'}
-      ]},
-      {cls:'s3',icon:'/assets/icons/sec-678.webp',title:'Section 3 • Classes 6, 7 & 8',sub:'Computational Thinkers',items:[
-        {id:6,ok:true,ico:'/assets/icons/class-6.webp',d:'10 Chapters • 23 Puzzles'},
-        {id:7,ok:false,ico:'/assets/icons/class-7.webp',d:'Curriculum coming soon'},
-        {id:8,ok:false,ico:'/assets/icons/class-8.webp',d:'Curriculum coming soon'}
-      ]}
-    ];
-    var blocks=sections.map(function(sec){
+    var blocks=SECTIONS.map(function(sec){
       var rows=sec.items.map(function(c){
         var st=clsStars(c.id);
         var num=(c.id<10?'0':'')+c.id;
