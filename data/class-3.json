@@ -250,12 +250,12 @@
           "q": "Observe the Input and Output box carefully. Find the missing values (?) and the rule used.",
           "vis": "<table class='eh-io'><tr><th>INPUT</th><th>OUTPUT</th></tr><tr><td>3</td><td>5</td></tr><tr><td>4</td><td>7</td></tr><tr><td class='q'>?</td><td class='q'>?</td></tr><tr><td>6</td><td>11</td></tr><tr><td>7</td><td>13</td></tr></table>",
           "o": [
-            "Input = 5, Output = 8 (Rule: + 3)",
             "Input = 5, Output = 10 (Rule: × 2)",
-            "Input = 5, Output = 9 (Rule: × 2 − 1)",
-            "Input = 4, Output = 9 (Rule: + 5)"
+            "Input = 5, Output = 8 (Rule: + 3)",
+            "Input = 4, Output = 9 (Rule: + 5)",
+            "Input = 5, Output = 9 (Rule: × 2 − 1)"
           ],
-          "a": 2,
+          "a": 3,
           "hint": "Look at the Input column (3, 4, ?, 6, 7) and the Output column (5, 7, ?, 11, 13).",
           "s": [
             "The Inputs go up by 1 each row: 3, 4, 5, 6, 7. So missing Input = 5.",
@@ -282,12 +282,12 @@
           "q": "Observe the Input and Output box carefully. Find both missing values (?) and the rule.",
           "vis": "<table class='eh-io'><tr><th>INPUT</th><th>OUTPUT</th></tr><tr><td>7</td><td>35</td></tr><tr><td>8</td><td>40</td></tr><tr><td>9</td><td>45</td></tr><tr><td>10</td><td class='q'>?</td></tr><tr><td class='q'>?</td><td>55</td></tr></table>",
           "o": [
-            "10 → 45 and 11 → 55 (Rule: + 35)",
-            "10 → 48 and 11 → 55 (Rule: + 40)",
+            "10 → 50 and 11 → 55 (Rule: Input × 5)",
             "10 → 50 and 12 → 55 (Rule: Input × 5)",
-            "10 → 50 and 11 → 55 (Rule: Input × 5)"
+            "10 → 45 and 11 → 55 (Rule: + 35)",
+            "10 → 48 and 11 → 55 (Rule: + 40)"
           ],
-          "a": 3,
+          "a": 0,
           "hint": "Check 7 × 5 = 35, 8 × 5 = 40, 9 × 5 = 45!",
           "s": [
             "Each Output is 5 times the Input: 7 × 5 = 35, 8 × 5 = 40, 9 × 5 = 45.",
@@ -334,12 +334,12 @@
           "q": "What is the missing letter in the series?",
           "vis": "🖥️ P &nbsp;→&nbsp; 🖥️ R &nbsp;→&nbsp; 🖥️ T &nbsp;→&nbsp; 🖥️ ❓ &nbsp;→&nbsp; 🖥️ X",
           "o": [
-            "V",
             "Z",
-            "W",
-            "U"
+            "U",
+            "V",
+            "W"
           ],
-          "a": 0,
+          "a": 2,
           "hint": "Say the alphabet from P to X and notice which letters are skipped.",
           "s": [
             "P (skip Q) → R (skip S) → T (skip U) → V (skip W) → X.",
@@ -449,16 +449,16 @@
           "img": "/assets/c3/ch3-q1.webp",
           "o": [
             "a. 4",
-            "b. 5",
-            "c. 6",
-            "d. 7"
+            "b. 7",
+            "c. 5",
+            "d. 6"
           ],
-          "a": 1,
+          "a": 2,
           "hint": "There are 6 grey blocks (#1, #3, #4, #6, #9, #10). Skip every block that comes right after a grey block!",
           "s": [
             "The 6 grey blocks are: 1 (Bottle), 3 (Cupcake), 4 (Football), 6 (Candy Jar), 9 (Teddy Bear), and 10 (Blue Mug).",
             "So she skips the blocks immediately after those grey blocks: 2 (Letter), 4 (Football), 5 (Train), 7 (Vase), and 10 (Blue Mug).",
-            "She collects: Bottle (#1), Cupcake (#3), Candy Jar (#6), Dice (#8), and Teddy Bear (#9) = 5 items (Option b)!"
+            "She collects: Bottle (#1), Cupcake (#3), Candy Jar (#6), Dice (#8), and Teddy Bear (#9) = 5 items (Option c)!"
           ]
         },
         {
@@ -467,17 +467,17 @@
           "q": "Move one stick from the left side of the equation to the right side and make the expression true.",
           "vis": "<svg viewBox='0 0 290 92' style='max-width:320px;width:100%;display:block;margin:auto'><g stroke='#e7c47a' stroke-width='5' stroke-linecap='round'><line x1='24' y1='14' x2='56' y2='14'/><line x1='24' y1='14' x2='24' y2='42'/><line x1='24' y1='42' x2='56' y2='42'/><line x1='24' y1='42' x2='24' y2='70'/><line x1='56' y1='42' x2='56' y2='70'/><line x1='24' y1='70' x2='56' y2='70'/><line x1='88' y1='24' x2='88' y2='60'/><line x1='70' y1='42' x2='106' y2='42'/><line x1='124' y1='14' x2='124' y2='42'/><line x1='124' y1='42' x2='156' y2='42'/><line x1='156' y1='14' x2='156' y2='70'/><line x1='174' y1='34' x2='202' y2='34'/><line x1='174' y1='50' x2='202' y2='50'/><line x1='224' y1='14' x2='224' y2='42'/><line x1='224' y1='42' x2='256' y2='42'/><line x1='256' y1='14' x2='256' y2='70'/></g><g fill='#dc2626'><circle cx='56' cy='14' r='3.5'/><circle cx='24' cy='14' r='3.5'/><circle cx='56' cy='42' r='3.5'/><circle cx='24' cy='70' r='3.5'/><circle cx='56' cy='70' r='3.5'/><circle cx='88' cy='24' r='3.5'/><circle cx='106' cy='42' r='3.5'/><circle cx='124' cy='14' r='3.5'/><circle cx='156' cy='42' r='3.5'/><circle cx='156' cy='14' r='3.5'/><circle cx='202' cy='34' r='3.5'/><circle cx='202' cy='50' r='3.5'/><circle cx='224' cy='14' r='3.5'/><circle cx='256' cy='42' r='3.5'/><circle cx='256' cy='14' r='3.5'/></g><text x='140' y='88' text-anchor='middle' font-size='12' fill='currentColor' font-weight='700'>6 + 4 = 4</text></svg>",
           "o": [
-            "a. 6 + 3 = 9",
-            "b. 8 − 4 = 4",
-            "c. 5 + 4 = 9",
-            "d. 0 + 4 = 4"
+            "a. 8 − 4 = 4",
+            "b. 0 + 4 = 4",
+            "c. 6 + 3 = 9",
+            "d. 5 + 4 = 9"
           ],
-          "a": 2,
+          "a": 3,
           "hint": "Take the bottom-left stick from 6 (so 6 becomes 5) and place it across the top of the right-side 4 (so 4 becomes 9)!",
           "s": [
             "Remove 1 stick (the bottom-left vertical stick) from 6 on the left side → 6 becomes 5.",
             "Move that 1 stick across the top of 4 on the right side → 4 becomes 9.",
-            "Now the equation reads 5 + 4 = 9, which is true (Option c)!"
+            "Now the equation reads 5 + 4 = 9, which is true (Option d)!"
           ]
         },
         {
@@ -505,9 +505,9 @@
           "vis": "<div style='display:flex;gap:10px;flex-wrap:wrap;justify-content:center'><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#fff;padding:2px 6px;border-radius:4px'>6</span> <span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>5</span><br><small>→ <b>Five 6</b></small></div><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>7</span> <span style='background:#fff;padding:2px 6px;border-radius:4px'>8</span><br><small>→ <b>Seven 8</b></small></div><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>9</span> <span style='background:#fff;padding:2px 6px;border-radius:4px'>4</span><br><small>→ <b>Nine 4</b></small></div><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#fff;padding:2px 6px;border-radius:4px'>3</span> <span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>5</span><br><small>→ <b>?</b></small></div></div>",
           "o": [
             "Five 3",
-            "Three 5",
+            "Three Five",
             "5 Three",
-            "Three Five"
+            "Three 5"
           ],
           "a": 0,
           "hint": "Check which number is inside the BLUE box and which is inside the WHITE box!",
@@ -523,16 +523,16 @@
           "q": "Count the number of faces in the given 3 cuboids.",
           "img": "/assets/c3/ch3-q5a.webp",
           "o": [
-            "a. 20",
+            "a. 18",
             "b. 24",
-            "c. 18"
+            "c. 20"
           ],
-          "a": 2,
+          "a": 0,
           "hint": "Every rectangular block (cuboid) has 6 faces. Multiply 3 × 6!",
           "s": [
             "Each cuboid has 6 faces (top, bottom, front, back, left, right).",
             "There are 3 cuboids: 6 + 6 + 6 = 18 faces.",
-            "Answer: c. 18!"
+            "Answer: a. 18!"
           ]
         },
         {
@@ -541,15 +541,15 @@
           "q": "Count the number of faces in the given triangular pyramid.",
           "img": "/assets/c3/ch3-q5b.webp",
           "o": [
-            "a. 10",
-            "b. 6",
-            "c. 4"
+            "a. 6",
+            "b. 4",
+            "c. 10"
           ],
-          "a": 2,
+          "a": 1,
           "hint": "Count the 3 slanting triangle sides plus the 1 flat triangle base.",
           "s": [
             "A triangular pyramid has 3 triangular side faces and 1 triangular base.",
-            "3 + 1 = 4 faces total (c. 4)!"
+            "3 + 1 = 4 faces total (b. 4)!"
           ]
         },
         {
@@ -577,12 +577,12 @@
           "q": "If a bulb is placed directly above this open book, what shadow shape is formed?",
           "img": "/assets/c3/ch3-q7a.webp",
           "o": [
-            "⬛ Square",
             "◯ Circle",
-            "△ Triangle",
-            "▭ Rectangle"
+            "⬛ Square",
+            "▭ Rectangle",
+            "△ Triangle"
           ],
-          "a": 3,
+          "a": 2,
           "hint": "Look straight down at an open book from above!",
           "s": [
             "From directly above, an open book has 4 straight sides (two long, two short).",
@@ -595,12 +595,12 @@
           "q": "If a bulb is placed directly above this standing soda can, what shadow shape is formed?",
           "img": "/assets/c3/ch3-q7b.webp",
           "o": [
+            "△ Triangle",
             "⬛ Square",
-            "◯ Circle",
             "▭ Rectangle",
-            "△ Triangle"
+            "◯ Circle"
           ],
-          "a": 1,
+          "a": 3,
           "hint": "Look straight down at the top lid of a soda can!",
           "s": [
             "From directly above, a standing cylinder shows its round circular top.",
@@ -681,12 +681,12 @@
           "q": "During winter breaks in Shimla, Harshit built something with ice blocks and his friend said, ‘That looks like the top part is too big and will fall down!’ Which structure did Harshit build?",
           "vis": "<svg viewBox='0 0 320 75' style='max-width:340px;width:100%;display:block;margin:auto'><g stroke='#0f172a' stroke-width='1.5'><rect x='14' y='44' width='20' height='20' fill='#3b82f6'/><rect x='34' y='44' width='20' height='20' fill='#84cc16'/><rect x='24' y='24' width='20' height='20' fill='#facc15'/><rect x='94' y='44' width='20' height='20' fill='#60a5fa'/><rect x='94' y='24' width='20' height='20' fill='#f472b6'/><rect x='94' y='4' width='20' height='20' fill='#fb923c'/><rect x='164' y='44' width='20' height='20' fill='#8b5cf6'/><rect x='184' y='44' width='20' height='20' fill='#2dd4bf'/><rect x='174' y='24' width='20' height='20' fill='#facc15'/><rect x='254' y='44' width='20' height='20' fill='#84cc16'/><rect x='244' y='24' width='20' height='20' fill='#ef4444'/><rect x='264' y='24' width='20' height='20' fill='#38bdf8'/></g><text x='34' y='73' text-anchor='middle' font-size='11' fill='currentColor'>1</text><text x='104' y='73' text-anchor='middle' font-size='11' fill='currentColor'>2</text><text x='184' y='73' text-anchor='middle' font-size='11' fill='currentColor'>3</text><text x='264' y='73' text-anchor='middle' font-size='11' fill='currentColor'>4</text></svg>",
           "o": [
-            "Structure 1 (2 blocks bottom, 1 top)",
-            "Structure 2 (3 blocks stacked 1-wide)",
             "Structure 4 (1 block bottom supporting 2 blocks on top)",
-            "Structure 3 (2 blocks bottom, 1 top)"
+            "Structure 1 (2 blocks bottom, 1 top)",
+            "Structure 3 (2 blocks bottom, 1 top)",
+            "Structure 2 (3 blocks stacked 1-wide)"
           ],
-          "a": 2,
+          "a": 0,
           "hint": "Which structure has a wider top balanced on just ONE narrow block at the bottom?",
           "s": [
             "Structures 1 and 3 have wide 2-block bases; Structure 2 is 1-wide all the way up.",
@@ -797,12 +797,12 @@
           "q": "This is a game board of Snakes and Ladders (1 to 30). Which ladder is most beneficial?",
           "img": "/assets/c3/ch4-q2.webp",
           "o": [
-            "⬛ Black ladder (18 → 22)",
-            "🟩 Green ladder (10 → 12)",
+            "🟦 Blue ladder (4 → 16)",
             "🟥 Red ladder (8 → 14)",
-            "🟦 Blue ladder (4 → 16)"
+            "⬛ Black ladder (18 → 22)",
+            "🟩 Green ladder (10 → 12)"
           ],
-          "a": 3,
+          "a": 0,
           "hint": "Subtract the starting number from the ending number for each ladder to see which jumps the farthest!",
           "s": [
             "Black ladder: 22 − 18 = +4 squares.",
@@ -834,17 +834,17 @@
           "q": "If there is a dot on each corner of the 2 cubes below, how many dots are hidden?",
           "img": "/assets/c3/ch4-q4.webp",
           "o": [
-            "a. 3",
-            "b. 4",
+            "a. 6",
+            "b. 3",
             "c. 5",
-            "d. 6"
+            "d. 4"
           ],
-          "a": 1,
+          "a": 3,
           "hint": "Each cube has 8 corners (16 corners total for 2 cubes). Count the visible black dots and subtract from 16!",
           "s": [
             "Each cube has 8 corners, so 2 cubes have 8 + 8 = 16 corners in total.",
             "Count the visible black dots: 5 on the blue cube + 7 on the yellow cube = 12 visible dots.",
-            "Hidden dots = 16 − 12 = 4 (Option b)!"
+            "Hidden dots = 16 − 12 = 4 (Option d)!"
           ]
         },
         {
@@ -880,10 +880,10 @@
           "q": "Which 4 numbers on the safe add up to the secret code of 1079?",
           "vis": "<div style='display:grid;grid-template-columns:repeat(3,64px);gap:6px;justify-content:center;padding:10px;background:#1e3a8a;border-radius:14px;max-width:230px;margin:auto'><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>134</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>19</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>621</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>723</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>770</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>129</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>119</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>117</span><span style='background:#fff;color:#0f172a;padding:6px;border-radius:6px;font-weight:800;text-align:center'>103</span></div>",
           "o": [
+            "723, 129, 117, 103",
             "621, 134, 119, 103",
-            "770, 129, 117, 19",
             "723, 134, 119, 103",
-            "723, 129, 117, 103"
+            "770, 129, 117, 19"
           ],
           "a": 2,
           "hint": "Start with a big number near 700, then check the ones digits so the sum ends in 9 (4 + 3 + 9 + 3 = 19)!",
@@ -898,17 +898,17 @@
           "t": "choice",
           "q": "Three friends Meera, Kabir and Riya visited the zoo on different days of the week.\n1. Meera did not visit on Monday, Thursday or Sunday.\n2. Kabir visited on Wednesday.\n3. Riya visited on Friday.\nWhich of the following days could Meera have visited the zoo?",
           "o": [
-            "a. Thursday",
-            "b. Tuesday",
+            "a. Tuesday",
+            "b. Either Tuesday or Saturday",
             "c. Sunday",
-            "d. Either Tuesday or Saturday"
+            "d. Thursday"
           ],
-          "a": 3,
+          "a": 1,
           "hint": "Cross out Monday, Wednesday (Kabir), Thursday, Friday (Riya), and Sunday—which two days of the week are still free?",
           "s": [
             "Monday, Thursday, and Sunday are ruled out by Clue 1.",
             "Wednesday is taken by Kabir, and Friday is taken by Riya.",
-            "Only Tuesday and Saturday remain — so Meera could have visited on Either Tuesday or Saturday (Option d)!"
+            "Only Tuesday and Saturday remain — so Meera could have visited on Either Tuesday or Saturday (Option b)!"
           ]
         },
         {
@@ -916,12 +916,12 @@
           "t": "choice",
           "q": "Fill in the blanks for the Traffic Light algorithm:\nStep 1: Start\nStep 2: Set Red ____, others ____. Wait (60s).\nStep 3: Set Yellow ____, others ____. Wait (5s).\nStep 4: Set Green ____, others ____. Wait (50s).\nStep 5: Set Yellow ____, others ____. Wait (5s).\nStep 6: Repeat from Step ____.",
           "o": [
-            "OFF, ON, and Repeat from Step 1",
-            "ON, OFF, and Repeat from Step 2",
             "ON, ON, and Repeat from Step 6",
-            "OFF, OFF, and Repeat from Step 3"
+            "OFF, OFF, and Repeat from Step 3",
+            "OFF, ON, and Repeat from Step 1",
+            "ON, OFF, and Repeat from Step 2"
           ],
-          "a": 1,
+          "a": 3,
           "hint": "Only one light should be ON at a time while the others are OFF, and after Step 5 it loops back to Red (Step 2)!",
           "s": [
             "Each step turns ONE light ON and sets the others OFF.",
@@ -938,7 +938,11 @@
             "Strain and pour the tea/coffee into a cup.",
             "Add tea leaves / coffee powder to the boiling water."
           ],
-          "a": [2, 0, 1],
+          "a": [
+            2,
+            0,
+            1
+          ],
           "hint": "First add tea/coffee powder (Step 3), then add milk (Step 5), and finally strain into a cup (Step 7)!",
           "s": [
             "Step 3 comes right after boiling water: Add tea leaves / coffee powder to the boiling water.",
@@ -951,17 +955,17 @@
           "t": "choice",
           "q": "Priya and Sana are playing a best-of-five tennis match (first to win 3 rounds wins).\n• Priya won Round 1.\n• Sana won Rounds 2 and 3.\n• Sana won every even-numbered round.\nWho won the tennis match?",
           "o": [
-            "a. Priya",
-            "b. Sana",
-            "c. The match ended in a tie",
-            "d. Cannot be determined"
+            "a. The match ended in a tie",
+            "b. Cannot be determined",
+            "c. Sana",
+            "d. Priya"
           ],
-          "a": 1,
+          "a": 2,
           "hint": "List the winners of Rounds 1, 2, 3, and 4 (an even-numbered round!).",
           "s": [
             "Round 1: Priya. Round 2: Sana. Round 3: Sana.",
             "Round 4 is an even-numbered round, so Sana won Round 4 too!",
-            "Sana now has 3 wins (Rounds 2, 3, 4), so Sana won the match (Option b)!"
+            "Sana now has 3 wins (Rounds 2, 3, 4), so Sana won the match (Option c)!"
           ]
         },
         {
@@ -969,12 +973,12 @@
           "t": "choice",
           "q": "Three friends Ankita, Bhanu and Charu each need to walk 12 km.\n• Ankita walked half of 12 km.\n• Bhanu walked half of Ankita's distance.\n• Charu walked twice Bhanu's distance.\nWho covered the shortest distance?",
           "o": [
-            "a. Ankita (6 km)",
-            "c. Charu (6 km)",
-            "b. Bhanu (3 km)",
-            "d. All three covered the same distance"
+            "a. Bhanu (3 km)",
+            "b. All three covered the same distance",
+            "c. Ankita (6 km)",
+            "d. Charu (6 km)"
           ],
-          "a": 2,
+          "a": 0,
           "hint": "Calculate each friend's distance: Ankita = 12 ÷ 2, Bhanu = Ankita ÷ 2, Charu = Bhanu × 2.",
           "s": [
             "Ankita = 12 ÷ 2 = 6 km.",
@@ -987,12 +991,12 @@
           "t": "choice",
           "q": "Out of 50 students, 18 students participate in both basketball and table tennis (30 play basketball and 28 play table tennis).\nHow many students in the class did NOT participate in either basketball or table tennis?",
           "o": [
-            "b. 10",
             "a. 15",
-            "c. 5",
-            "d. 8"
+            "b. 10",
+            "c. 8",
+            "d. 5"
           ],
-          "a": 0,
+          "a": 1,
           "hint": "Find total players first: Basketball + Table Tennis − Both = 30 + 28 − 18 = 40. Then subtract from 50!",
           "s": [
             "Students playing at least one sport = 30 + 28 − 18 = 40.",
@@ -1004,12 +1008,12 @@
           "t": "choice",
           "q": "Out of 320 students:\n• 85 students speak English\n• 200 students speak Hindi\n• 60 students speak both languages\nHow many students speak either English or Hindi?",
           "o": [
-            "b. 235",
-            "c. 65",
-            "d. 201",
-            "a. 225"
+            "a. 201",
+            "b. 65",
+            "c. 225",
+            "d. 235"
           ],
-          "a": 3,
+          "a": 2,
           "hint": "Add English + Hindi (85 + 200) and subtract the 60 students counted twice!",
           "s": [
             "85 (English) + 200 (Hindi) = 285.",
@@ -1022,17 +1026,17 @@
           "q": "If the number on the bottom face of the cube is double the number on the front face, what is the sum of the number on the top face and bottom face?",
           "img": "/assets/c3/ch5-q9.webp",
           "o": [
-            "a. 8",
-            "b. 7",
-            "c. 6",
-            "d. 4"
+            "a. 7",
+            "b. 8",
+            "c. 4",
+            "d. 6"
           ],
-          "a": 1,
+          "a": 0,
           "hint": "Front = 2, so Bottom = 2 × 2 = 4. Now add Top (3) + Bottom (4)!",
           "s": [
             "Front face = 2 → Bottom face = 2 × 2 = 4.",
             "Top face = 3.",
-            "Sum of Top + Bottom = 3 + 4 = 7 (Option b)!"
+            "Sum of Top + Bottom = 3 + 4 = 7 (Option a)!"
           ]
         },
         {
@@ -1041,12 +1045,12 @@
           "q": "Use the key in the image to decode secret word (a) — 8 letters — and discover the computer part:",
           "img": "/assets/c3/ch5-q10.webp",
           "o": [
-            "KEYBOARD",
-            "SPEAKERS",
+            "TRACKPAD",
             "JOYSTICK",
-            "TRACKPAD"
+            "SPEAKERS",
+            "KEYBOARD"
           ],
-          "a": 0,
+          "a": 3,
           "hint": "Match each symbol in row (a) from left to right: K, E, Y, B...",
           "s": [
             "Match each symbol in row (a): K - E - Y - B - O - A - R - D.",
@@ -1059,12 +1063,12 @@
           "q": "Use the key in the image to decode secret word (b) — 5 letters — and discover the computer part:",
           "img": "/assets/c3/ch5-q10.webp",
           "o": [
-            "MODEM",
             "MOUSE",
             "MUSIC",
+            "MODEM",
             "MICRO"
           ],
-          "a": 1,
+          "a": 0,
           "hint": "Match each symbol in row (b) from left to right: Scissors = M, Moon = O...",
           "s": [
             "Match each symbol in row (b): M - O - U - S - E.",
@@ -1077,12 +1081,12 @@
           "q": "Use the key in the image to decode secret word (c) — 8 letters — and discover the computer part:",
           "img": "/assets/c3/ch5-q10.webp",
           "o": [
-            "SCANNERS",
-            "PRINTERS",
+            "MONITORS",
             "SPEAKERS",
-            "MONITORS"
+            "SCANNERS",
+            "PRINTERS"
           ],
-          "a": 2,
+          "a": 1,
           "hint": "Row (c) starts and ends with the same symbol (S), and the 2nd letter is P!",
           "s": [
             "Match each symbol in row (c): S - P - E - A - K - E - R - S.",
@@ -1096,11 +1100,11 @@
           "img": "/assets/c3/ch5-q10.webp",
           "o": [
             "WINDOW",
-            "SYSTEM",
             "SCREEN",
-            "WEBCAM"
+            "WEBCAM",
+            "SYSTEM"
           ],
-          "a": 3,
+          "a": 2,
           "hint": "Match each symbol in row (d) from left to right: Star = W, Diamond = E, Clock = B...",
           "s": [
             "Match each symbol in row (d): W - E - B - C - A - M.",
@@ -1127,7 +1131,12 @@
             "Switch ON the Monitor.",
             "Switch ON the main power supply (plug socket)."
           ],
-          "a": [3, 0, 2, 1],
+          "a": [
+            3,
+            0,
+            2,
+            1
+          ],
           "hint": "Follow the arrows from Start: Power Socket → UPS → Monitor → CPU → End!",
           "s": [
             "Step 1: Switch ON the main power supply (plug socket).",
@@ -1147,7 +1156,13 @@
             "Stop on reaching the destination.",
             "Start pedaling."
           ],
-          "a": [2, 0, 4, 1, 3],
+          "a": [
+            2,
+            0,
+            4,
+            1,
+            3
+          ],
           "hint": "First take the bicycle off the stand, sit down, start pedaling, use brakes on the way, and stop at the end!",
           "s": [
             "Step 1: Remove the bicycle from the stand.",
@@ -1164,11 +1179,11 @@
           "vis": "<div style='display:flex;flex-direction:column;gap:8px;margin-bottom:10px;font-size:12px'><div style='display:flex;flex-wrap:wrap;gap:5px;align-items:center'><b>Word 1 (6):</b><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--blue)'>1. Forward 3</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--blue)'>2. Down 1, Back 1</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--blue)'>3. Down 3</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--blue)'>4. Forward 4, Up 2</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--blue)'>5. Up 1, Forward 1</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--blue)'>6. Down 2, Back 1</span></div><div style='display:flex;flex-wrap:wrap;gap:5px;align-items:center'><b>Word 2 &amp; 3 (2 + 3):</b><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--green)'>7. Down 2, Back 2</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--green)'>8. Down 1, Back 1</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--yel)'>9. Down 1, Forward 2</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--yel)'>10. Forward 1, Up 2</span><span style='padding:3px 7px;border-radius:8px;border:1px solid var(--yel)'>11. Forward 1, Up 1</span></div></div><table class='eh-io' style='font-size:13px'><tr><td style='border:1px solid var(--bd);color:var(--red)'><b>Start</b></td><td style='border:1px solid var(--bd)'>A</td><td style='border:1px solid var(--bd)'>Q</td><td style='border:1px solid var(--bd)'>C</td><td style='border:1px solid var(--bd)'>P</td><td style='border:1px solid var(--bd)'>U</td><td style='border:1px solid var(--bd)'>R</td><td style='border:1px solid var(--bd)'>M</td></tr><tr><td style='border:1px solid var(--bd)'>I</td><td style='border:1px solid var(--bd)'>U</td><td style='border:1px solid var(--bd)'>O</td><td style='border:1px solid var(--bd)'>I</td><td style='border:1px solid var(--bd)'>D</td><td style='border:1px solid var(--bd)'>O</td><td style='border:1px solid var(--bd)'>E</td><td style='border:1px solid var(--bd)'>N</td></tr><tr><td style='border:1px solid var(--bd)'>H</td><td style='border:1px solid var(--bd)'>C</td><td style='border:1px solid var(--bd)'>B</td><td style='border:1px solid var(--bd)'>B</td><td style='border:1px solid var(--bd)'>K</td><td style='border:1px solid var(--bd)'>T</td><td style='border:1px solid var(--bd)'>I</td><td style='border:1px solid var(--bd)'>S</td></tr><tr><td style='border:1px solid var(--bd)'>J</td><td style='border:1px solid var(--bd)'>D</td><td style='border:1px solid var(--bd)'>A</td><td style='border:1px solid var(--bd)'>N</td><td style='border:1px solid var(--bd)'>H</td><td style='border:1px solid var(--bd)'>E</td><td style='border:1px solid var(--bd)'>G</td><td style='border:1px solid var(--bd)'>O</td></tr><tr><td style='border:1px solid var(--bd)'>I</td><td style='border:1px solid var(--bd)'>N</td><td style='border:1px solid var(--bd)'>D</td><td style='border:1px solid var(--bd)'>G</td><td style='border:1px solid var(--bd)'>L</td><td style='border:1px solid var(--bd)'>S</td><td style='border:1px solid var(--bd)'>T</td><td style='border:1px solid var(--bd)'>N</td></tr><tr><td style='border:1px solid var(--bd)'>V</td><td style='border:1px solid var(--bd)'>M</td><td style='border:1px solid var(--bd)'>F</td><td style='border:1px solid var(--bd)'>Z</td><td style='border:1px solid var(--bd)'>I</td><td style='border:1px solid var(--bd)'>R</td><td style='border:1px solid var(--bd)'>U</td><td style='border:1px solid var(--bd)'>X</td></tr><tr><td style='border:1px solid var(--bd)'>W</td><td style='border:1px solid var(--bd)'>E</td><td style='border:1px solid var(--bd)'>L</td><td style='border:1px solid var(--bd)'>S</td><td style='border:1px solid var(--bd)'>Y</td><td style='border:1px solid var(--bd)'>Q</td><td style='border:1px solid var(--bd)'>V</td><td style='border:1px solid var(--bd)'>P</td></tr><tr><td style='border:1px solid var(--bd)'>I</td><td style='border:1px solid var(--bd)'>D</td><td style='border:1px solid var(--bd)'>K</td><td style='border:1px solid var(--bd)'>E</td><td style='border:1px solid var(--bd)'>X</td><td style='border:1px solid var(--bd)'>F</td><td style='border:1px solid var(--bd)'>W</td><td style='border:1px solid var(--bd)'>G</td></tr></table>",
           "o": [
             "CODING IS BAD",
-            "CODING IS FUN",
+            "ROBOTS ARE COOL",
             "GAMES ARE FUN",
-            "ROBOTS ARE COOL"
+            "CODING IS FUN"
           ],
-          "a": 1,
+          "a": 3,
           "hint": "Word 1 starts at C (Forward 3 from Start), then O, D, I, N, G → CODING!",
           "s": [
             "Word 1: Start → Fwd 3 (C) → Down 1 Back 1 (O) → Down 3 (D) → Fwd 4 Up 2 (I) → Up 1 Fwd 1 (N) → Down 2 Back 1 (G) = CODING.",
@@ -1181,12 +1196,12 @@
           "t": "choice",
           "q": "Which sequence gives the correct way for boiling water?\n1. Heat the pot until water boils.\n2. Turn the stove on.\n3. Take an empty pot.\n4. Put the water-filled pot on the fire.\n5. Pour water in empty pot.",
           "o": [
-            "3, 2, 5, 4, 1",
-            "5, 3, 2, 4, 1",
+            "3, 5, 1, 2, 4",
             "3, 5, 2, 4, 1",
-            "3, 5, 1, 2, 4"
+            "3, 2, 5, 4, 1",
+            "5, 3, 2, 4, 1"
           ],
-          "a": 2,
+          "a": 1,
           "hint": "First take an empty pot (3), pour water into it (5), turn the stove on (2), put the pot on the fire (4), and heat until it boils (1)!",
           "s": [
             "Step 1: Take an empty pot (3).",
@@ -1200,12 +1215,12 @@
           "q": "Riddle & Code: What is over your head but under your cap?",
           "vis": "<div style='display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-bottom:8px'><div style='display:inline-flex;gap:4px'><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>8</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>3</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>7</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>5</span></span></div><div style='display:inline-flex;gap:4px'><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>11</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>2</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>16</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>5</span></span></div></div><table class='eh-io' style='font-size:12px;width:100%;max-width:460px;margin:6px auto 0'><tr><th style='padding:4px 6px'>1</th><th style='padding:4px 6px'>2</th><th style='padding:4px 6px'>3</th><th style='padding:4px 6px'>4</th><th style='padding:4px 6px'>5</th><th style='padding:4px 6px'>6</th><th style='padding:4px 6px'>7</th><th style='padding:4px 6px'>8</th><th style='padding:4px 6px'>9</th><th style='padding:4px 6px'>10</th></tr><tr><td style='padding:4px 6px'>K</td><td style='padding:4px 6px'>A</td><td style='padding:4px 6px'>O</td><td style='padding:4px 6px'>G</td><td style='padding:4px 6px'>R</td><td style='padding:4px 6px'>E</td><td style='padding:4px 6px'>U</td><td style='padding:4px 6px'>Y</td><td style='padding:4px 6px'>N</td><td style='padding:4px 6px'>F</td></tr><tr><th style='padding:4px 6px'>11</th><th style='padding:4px 6px'>12</th><th style='padding:4px 6px'>13</th><th style='padding:4px 6px'>14</th><th style='padding:4px 6px'>15</th><th style='padding:4px 6px'>16</th><th style='padding:4px 6px'>17</th><th style='padding:4px 6px'>18</th><th style='padding:4px 6px'>19</th><th style='padding:4px 6px'>20</th></tr><tr><td style='padding:4px 6px'>H</td><td style='padding:4px 6px'>T</td><td style='padding:4px 6px'>S</td><td style='padding:4px 6px'>D</td><td style='padding:4px 6px'>M</td><td style='padding:4px 6px'>I</td><td style='padding:4px 6px'>L</td><td style='padding:4px 6px'>B</td><td style='padding:4px 6px'>W</td><td style='padding:4px 6px'>P</td></tr></table>",
           "o": [
-            "YOUR HAIR",
+            "YOUR HAT",
             "YOUR HAND",
             "YOUR HEAD",
-            "YOUR HAT"
+            "YOUR HAIR"
           ],
-          "a": 0,
+          "a": 3,
           "hint": "8=Y, 3=O, 7=U, 5=R...",
           "s": [
             "8=Y, 3=O, 7=U, 5=R → YOUR.",
@@ -1218,12 +1233,12 @@
           "q": "Riddle & Code: What demands an answer without asking a question?",
           "vis": "<div style='display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin-bottom:8px'><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>14</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>3</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>3</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>5</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>18</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>6</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>17</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>17</span></span></div><table class='eh-io' style='font-size:12px;width:100%;max-width:460px;margin:6px auto 0'><tr><th style='padding:4px 6px'>1</th><th style='padding:4px 6px'>2</th><th style='padding:4px 6px'>3</th><th style='padding:4px 6px'>4</th><th style='padding:4px 6px'>5</th><th style='padding:4px 6px'>6</th><th style='padding:4px 6px'>7</th><th style='padding:4px 6px'>8</th><th style='padding:4px 6px'>9</th><th style='padding:4px 6px'>10</th></tr><tr><td style='padding:4px 6px'>K</td><td style='padding:4px 6px'>A</td><td style='padding:4px 6px'>O</td><td style='padding:4px 6px'>G</td><td style='padding:4px 6px'>R</td><td style='padding:4px 6px'>E</td><td style='padding:4px 6px'>U</td><td style='padding:4px 6px'>Y</td><td style='padding:4px 6px'>N</td><td style='padding:4px 6px'>F</td></tr><tr><th style='padding:4px 6px'>11</th><th style='padding:4px 6px'>12</th><th style='padding:4px 6px'>13</th><th style='padding:4px 6px'>14</th><th style='padding:4px 6px'>15</th><th style='padding:4px 6px'>16</th><th style='padding:4px 6px'>17</th><th style='padding:4px 6px'>18</th><th style='padding:4px 6px'>19</th><th style='padding:4px 6px'>20</th></tr><tr><td style='padding:4px 6px'>H</td><td style='padding:4px 6px'>T</td><td style='padding:4px 6px'>S</td><td style='padding:4px 6px'>D</td><td style='padding:4px 6px'>M</td><td style='padding:4px 6px'>I</td><td style='padding:4px 6px'>L</td><td style='padding:4px 6px'>B</td><td style='padding:4px 6px'>W</td><td style='padding:4px 6px'>P</td></tr></table>",
           "o": [
-            "TELEPHONE",
-            "HOMEWORK",
             "NOTEBOOK",
-            "DOORBELL"
+            "TELEPHONE",
+            "DOORBELL",
+            "HOMEWORK"
           ],
-          "a": 3,
+          "a": 2,
           "hint": "14=D, 3=O, 3=O, 5=R...",
           "s": [
             "14=D, 3=O, 3=O, 5=R, 18=B, 6=E, 17=L, 17=L.",
@@ -1236,12 +1251,12 @@
           "q": "Riddle & Code: What goes up when rain comes down?",
           "vis": "<div style='display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin-bottom:8px'><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>7</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>15</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>18</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>5</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>6</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>17</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>17</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>2</span></span></div><table class='eh-io' style='font-size:12px;width:100%;max-width:460px;margin:6px auto 0'><tr><th style='padding:4px 6px'>1</th><th style='padding:4px 6px'>2</th><th style='padding:4px 6px'>3</th><th style='padding:4px 6px'>4</th><th style='padding:4px 6px'>5</th><th style='padding:4px 6px'>6</th><th style='padding:4px 6px'>7</th><th style='padding:4px 6px'>8</th><th style='padding:4px 6px'>9</th><th style='padding:4px 6px'>10</th></tr><tr><td style='padding:4px 6px'>K</td><td style='padding:4px 6px'>A</td><td style='padding:4px 6px'>O</td><td style='padding:4px 6px'>G</td><td style='padding:4px 6px'>R</td><td style='padding:4px 6px'>E</td><td style='padding:4px 6px'>U</td><td style='padding:4px 6px'>Y</td><td style='padding:4px 6px'>N</td><td style='padding:4px 6px'>F</td></tr><tr><th style='padding:4px 6px'>11</th><th style='padding:4px 6px'>12</th><th style='padding:4px 6px'>13</th><th style='padding:4px 6px'>14</th><th style='padding:4px 6px'>15</th><th style='padding:4px 6px'>16</th><th style='padding:4px 6px'>17</th><th style='padding:4px 6px'>18</th><th style='padding:4px 6px'>19</th><th style='padding:4px 6px'>20</th></tr><tr><td style='padding:4px 6px'>H</td><td style='padding:4px 6px'>T</td><td style='padding:4px 6px'>S</td><td style='padding:4px 6px'>D</td><td style='padding:4px 6px'>M</td><td style='padding:4px 6px'>I</td><td style='padding:4px 6px'>L</td><td style='padding:4px 6px'>B</td><td style='padding:4px 6px'>W</td><td style='padding:4px 6px'>P</td></tr></table>",
           "o": [
-            "RAINCOAT",
             "UMBRELLA",
             "SUNLIGHT",
-            "BALLOON"
+            "BALLOON",
+            "RAINCOAT"
           ],
-          "a": 1,
+          "a": 0,
           "hint": "7=U, 15=M, 18=B...",
           "s": [
             "7=U, 15=M, 18=B, 5=R, 6=E, 17=L, 17=L, 2=A.",
@@ -1254,12 +1269,12 @@
           "q": "Riddle & Code: What gets wetter the more it dries?",
           "vis": "<div style='display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin-bottom:8px'><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>12</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>3</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>19</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>6</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>17</span></span></div><table class='eh-io' style='font-size:12px;width:100%;max-width:460px;margin:6px auto 0'><tr><th style='padding:4px 6px'>1</th><th style='padding:4px 6px'>2</th><th style='padding:4px 6px'>3</th><th style='padding:4px 6px'>4</th><th style='padding:4px 6px'>5</th><th style='padding:4px 6px'>6</th><th style='padding:4px 6px'>7</th><th style='padding:4px 6px'>8</th><th style='padding:4px 6px'>9</th><th style='padding:4px 6px'>10</th></tr><tr><td style='padding:4px 6px'>K</td><td style='padding:4px 6px'>A</td><td style='padding:4px 6px'>O</td><td style='padding:4px 6px'>G</td><td style='padding:4px 6px'>R</td><td style='padding:4px 6px'>E</td><td style='padding:4px 6px'>U</td><td style='padding:4px 6px'>Y</td><td style='padding:4px 6px'>N</td><td style='padding:4px 6px'>F</td></tr><tr><th style='padding:4px 6px'>11</th><th style='padding:4px 6px'>12</th><th style='padding:4px 6px'>13</th><th style='padding:4px 6px'>14</th><th style='padding:4px 6px'>15</th><th style='padding:4px 6px'>16</th><th style='padding:4px 6px'>17</th><th style='padding:4px 6px'>18</th><th style='padding:4px 6px'>19</th><th style='padding:4px 6px'>20</th></tr><tr><td style='padding:4px 6px'>H</td><td style='padding:4px 6px'>T</td><td style='padding:4px 6px'>S</td><td style='padding:4px 6px'>D</td><td style='padding:4px 6px'>M</td><td style='padding:4px 6px'>I</td><td style='padding:4px 6px'>L</td><td style='padding:4px 6px'>B</td><td style='padding:4px 6px'>W</td><td style='padding:4px 6px'>P</td></tr></table>",
           "o": [
-            "WATER",
             "CLOUD",
             "TOWEL",
-            "RIVER"
+            "RIVER",
+            "WATER"
           ],
-          "a": 2,
+          "a": 1,
           "hint": "12=T, 3=O, 19=W...",
           "s": [
             "12=T, 3=O, 19=W, 6=E, 17=L.",
@@ -1272,12 +1287,12 @@
           "q": "Riddle & Code: Which building has the most stories?",
           "vis": "<div style='display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin-bottom:8px'><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>17</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>16</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>18</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>5</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>2</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>5</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>8</span></span></div><table class='eh-io' style='font-size:12px;width:100%;max-width:460px;margin:6px auto 0'><tr><th style='padding:4px 6px'>1</th><th style='padding:4px 6px'>2</th><th style='padding:4px 6px'>3</th><th style='padding:4px 6px'>4</th><th style='padding:4px 6px'>5</th><th style='padding:4px 6px'>6</th><th style='padding:4px 6px'>7</th><th style='padding:4px 6px'>8</th><th style='padding:4px 6px'>9</th><th style='padding:4px 6px'>10</th></tr><tr><td style='padding:4px 6px'>K</td><td style='padding:4px 6px'>A</td><td style='padding:4px 6px'>O</td><td style='padding:4px 6px'>G</td><td style='padding:4px 6px'>R</td><td style='padding:4px 6px'>E</td><td style='padding:4px 6px'>U</td><td style='padding:4px 6px'>Y</td><td style='padding:4px 6px'>N</td><td style='padding:4px 6px'>F</td></tr><tr><th style='padding:4px 6px'>11</th><th style='padding:4px 6px'>12</th><th style='padding:4px 6px'>13</th><th style='padding:4px 6px'>14</th><th style='padding:4px 6px'>15</th><th style='padding:4px 6px'>16</th><th style='padding:4px 6px'>17</th><th style='padding:4px 6px'>18</th><th style='padding:4px 6px'>19</th><th style='padding:4px 6px'>20</th></tr><tr><td style='padding:4px 6px'>H</td><td style='padding:4px 6px'>T</td><td style='padding:4px 6px'>S</td><td style='padding:4px 6px'>D</td><td style='padding:4px 6px'>M</td><td style='padding:4px 6px'>I</td><td style='padding:4px 6px'>L</td><td style='padding:4px 6px'>B</td><td style='padding:4px 6px'>W</td><td style='padding:4px 6px'>P</td></tr></table>",
           "o": [
-            "LIBRARY",
-            "SCHOOL",
+            "PALACE",
             "MUSEUM",
-            "PALACE"
+            "SCHOOL",
+            "LIBRARY"
           ],
-          "a": 0,
+          "a": 3,
           "hint": "17=L, 16=I, 18=B, 5=R...",
           "s": [
             "17=L, 16=I, 18=B, 5=R, 2=A, 5=R, 8=Y.",
@@ -1290,12 +1305,12 @@
           "q": "Riddle & Code: What can hold water when it is full of holes?",
           "vis": "<div style='display:flex;gap:4px;flex-wrap:wrap;justify-content:center;margin-bottom:8px'><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>13</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>20</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>3</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>9</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>4</span></span><span style='display:inline-flex;flex-direction:column;align-items:center;min-width:28px;border:1px solid var(--bd);border-radius:6px;overflow:hidden;font-size:12px'><span style='width:100%;height:18px;background:rgba(125,140,255,.18)'></span><span style='padding:2px 5px;font-weight:700'>6</span></span></div><table class='eh-io' style='font-size:12px;width:100%;max-width:460px;margin:6px auto 0'><tr><th style='padding:4px 6px'>1</th><th style='padding:4px 6px'>2</th><th style='padding:4px 6px'>3</th><th style='padding:4px 6px'>4</th><th style='padding:4px 6px'>5</th><th style='padding:4px 6px'>6</th><th style='padding:4px 6px'>7</th><th style='padding:4px 6px'>8</th><th style='padding:4px 6px'>9</th><th style='padding:4px 6px'>10</th></tr><tr><td style='padding:4px 6px'>K</td><td style='padding:4px 6px'>A</td><td style='padding:4px 6px'>O</td><td style='padding:4px 6px'>G</td><td style='padding:4px 6px'>R</td><td style='padding:4px 6px'>E</td><td style='padding:4px 6px'>U</td><td style='padding:4px 6px'>Y</td><td style='padding:4px 6px'>N</td><td style='padding:4px 6px'>F</td></tr><tr><th style='padding:4px 6px'>11</th><th style='padding:4px 6px'>12</th><th style='padding:4px 6px'>13</th><th style='padding:4px 6px'>14</th><th style='padding:4px 6px'>15</th><th style='padding:4px 6px'>16</th><th style='padding:4px 6px'>17</th><th style='padding:4px 6px'>18</th><th style='padding:4px 6px'>19</th><th style='padding:4px 6px'>20</th></tr><tr><td style='padding:4px 6px'>H</td><td style='padding:4px 6px'>T</td><td style='padding:4px 6px'>S</td><td style='padding:4px 6px'>D</td><td style='padding:4px 6px'>M</td><td style='padding:4px 6px'>I</td><td style='padding:4px 6px'>L</td><td style='padding:4px 6px'>B</td><td style='padding:4px 6px'>W</td><td style='padding:4px 6px'>P</td></tr></table>",
           "o": [
-            "BUCKET",
             "SPONGE",
-            "BOTTLE",
-            "BASKET"
+            "BUCKET",
+            "BASKET",
+            "BOTTLE"
           ],
-          "a": 1,
+          "a": 0,
           "hint": "13=S, 20=P, 3=O...",
           "s": [
             "13=S, 20=P, 3=O, 9=N, 4=G, 6=E.",
@@ -1312,7 +1327,12 @@
             "Take a watering can.",
             "Fill the watering can with water."
           ],
-          "a": [2, 3, 0, 1],
+          "a": [
+            2,
+            3,
+            0,
+            1
+          ],
           "hint": "First take the watering can, fill it with water, pour into the pot, and keep it back!",
           "s": [
             "Step 1: Take a watering can.",
@@ -1333,7 +1353,14 @@
             "Search the shelves for the book.",
             "Take the book to the checkout counter."
           ],
-          "a": [2, 4, 0, 5, 1, 3],
+          "a": [
+            2,
+            4,
+            0,
+            5,
+            1,
+            3
+          ],
           "hint": "Go to the library → Search shelves → Find the book → Take to checkout counter → Get issued → Leave and read!",
           "s": [
             "Step 1: Go to the library.",
@@ -1363,12 +1390,12 @@
           "q": "Decode KEYBOARD using the Tap Code Cipher (Row, Column).\nExample: MOUSE = 32 34 45 43 15",
           "vis": "<table class='eh-io' style='font-size:13px;width:100%;max-width:300px;margin:4px auto'><tr><th style='padding:5px 8px'></th><th style='padding:5px 8px'>1</th><th style='padding:5px 8px'>2</th><th style='padding:5px 8px'>3</th><th style='padding:5px 8px'>4</th><th style='padding:5px 8px'>5</th></tr><tr><th style='padding:5px 8px'>1</th><td style='padding:5px 8px'>A</td><td style='padding:5px 8px'>B</td><td style='padding:5px 8px'>C/K</td><td style='padding:5px 8px'>D</td><td style='padding:5px 8px'>E</td></tr><tr><th style='padding:5px 8px'>2</th><td style='padding:5px 8px'>F</td><td style='padding:5px 8px'>G</td><td style='padding:5px 8px'>H</td><td style='padding:5px 8px'>I</td><td style='padding:5px 8px'>J</td></tr><tr><th style='padding:5px 8px'>3</th><td style='padding:5px 8px'>L</td><td style='padding:5px 8px'>M</td><td style='padding:5px 8px'>N</td><td style='padding:5px 8px'>O</td><td style='padding:5px 8px'>P</td></tr><tr><th style='padding:5px 8px'>4</th><td style='padding:5px 8px'>Q</td><td style='padding:5px 8px'>R</td><td style='padding:5px 8px'>S</td><td style='padding:5px 8px'>T</td><td style='padding:5px 8px'>U</td></tr><tr><th style='padding:5px 8px'>5</th><td style='padding:5px 8px'>V</td><td style='padding:5px 8px'>W</td><td style='padding:5px 8px'>X</td><td style='padding:5px 8px'>Y</td><td style='padding:5px 8px'>Z</td></tr></table>",
           "o": [
-            "13 15 54 12 34 11 42 14",
-            "13 14 54 12 34 11 42 15",
             "31 15 45 12 34 11 42 14",
-            "13 15 54 21 34 11 24 14"
+            "13 15 54 21 34 11 24 14",
+            "13 15 54 12 34 11 42 14",
+            "13 14 54 12 34 11 42 15"
           ],
-          "a": 0,
+          "a": 2,
           "hint": "Find each letter's Row then Column: K is Row 1 Col 3 (13), E is Row 1 Col 5 (15), Y is Row 5 Col 4 (54)...",
           "s": [
             "K=13, E=15, Y=54, B=12, O=34, A=11, R=42, D=14.",
@@ -1381,12 +1408,12 @@
           "q": "Decode SPEAKERS using the Tap Code Cipher (Row, Column).",
           "vis": "<table class='eh-io' style='font-size:13px;width:100%;max-width:300px;margin:4px auto'><tr><th style='padding:5px 8px'></th><th style='padding:5px 8px'>1</th><th style='padding:5px 8px'>2</th><th style='padding:5px 8px'>3</th><th style='padding:5px 8px'>4</th><th style='padding:5px 8px'>5</th></tr><tr><th style='padding:5px 8px'>1</th><td style='padding:5px 8px'>A</td><td style='padding:5px 8px'>B</td><td style='padding:5px 8px'>C/K</td><td style='padding:5px 8px'>D</td><td style='padding:5px 8px'>E</td></tr><tr><th style='padding:5px 8px'>2</th><td style='padding:5px 8px'>F</td><td style='padding:5px 8px'>G</td><td style='padding:5px 8px'>H</td><td style='padding:5px 8px'>I</td><td style='padding:5px 8px'>J</td></tr><tr><th style='padding:5px 8px'>3</th><td style='padding:5px 8px'>L</td><td style='padding:5px 8px'>M</td><td style='padding:5px 8px'>N</td><td style='padding:5px 8px'>O</td><td style='padding:5px 8px'>P</td></tr><tr><th style='padding:5px 8px'>4</th><td style='padding:5px 8px'>Q</td><td style='padding:5px 8px'>R</td><td style='padding:5px 8px'>S</td><td style='padding:5px 8px'>T</td><td style='padding:5px 8px'>U</td></tr><tr><th style='padding:5px 8px'>5</th><td style='padding:5px 8px'>V</td><td style='padding:5px 8px'>W</td><td style='padding:5px 8px'>X</td><td style='padding:5px 8px'>Y</td><td style='padding:5px 8px'>Z</td></tr></table>",
           "o": [
-            "43 35 15 11 13 15 24 43",
-            "43 53 15 11 13 15 42 43",
             "43 35 15 11 13 15 42 43",
-            "34 35 15 11 13 15 42 34"
+            "34 35 15 11 13 15 42 34",
+            "43 53 15 11 13 15 42 43",
+            "43 35 15 11 13 15 24 43"
           ],
-          "a": 2,
+          "a": 0,
           "hint": "S is Row 4 Col 3 (43), P is Row 3 Col 5 (35), E is 15...",
           "s": [
             "S=43, P=35, E=15, A=11, K=13, E=15, R=42, S=43.",
@@ -1399,12 +1426,12 @@
           "q": "Decode MONITOR using the Tap Code Cipher (Row, Column).",
           "vis": "<table class='eh-io' style='font-size:13px;width:100%;max-width:300px;margin:4px auto'><tr><th style='padding:5px 8px'></th><th style='padding:5px 8px'>1</th><th style='padding:5px 8px'>2</th><th style='padding:5px 8px'>3</th><th style='padding:5px 8px'>4</th><th style='padding:5px 8px'>5</th></tr><tr><th style='padding:5px 8px'>1</th><td style='padding:5px 8px'>A</td><td style='padding:5px 8px'>B</td><td style='padding:5px 8px'>C/K</td><td style='padding:5px 8px'>D</td><td style='padding:5px 8px'>E</td></tr><tr><th style='padding:5px 8px'>2</th><td style='padding:5px 8px'>F</td><td style='padding:5px 8px'>G</td><td style='padding:5px 8px'>H</td><td style='padding:5px 8px'>I</td><td style='padding:5px 8px'>J</td></tr><tr><th style='padding:5px 8px'>3</th><td style='padding:5px 8px'>L</td><td style='padding:5px 8px'>M</td><td style='padding:5px 8px'>N</td><td style='padding:5px 8px'>O</td><td style='padding:5px 8px'>P</td></tr><tr><th style='padding:5px 8px'>4</th><td style='padding:5px 8px'>Q</td><td style='padding:5px 8px'>R</td><td style='padding:5px 8px'>S</td><td style='padding:5px 8px'>T</td><td style='padding:5px 8px'>U</td></tr><tr><th style='padding:5px 8px'>5</th><td style='padding:5px 8px'>V</td><td style='padding:5px 8px'>W</td><td style='padding:5px 8px'>X</td><td style='padding:5px 8px'>Y</td><td style='padding:5px 8px'>Z</td></tr></table>",
           "o": [
-            "32 34 33 24 44 34 24",
             "32 34 33 42 44 34 42",
-            "23 34 33 24 44 34 42",
-            "32 34 33 24 44 34 42"
+            "32 34 33 24 44 34 42",
+            "32 34 33 24 44 34 24",
+            "23 34 33 24 44 34 42"
           ],
-          "a": 3,
+          "a": 1,
           "hint": "M=32, O=34, N=33, I=24, T=44, O=34, R=42!",
           "s": [
             "M=32, O=34, N=33, I=24, T=44, O=34, R=42.",
@@ -1417,17 +1444,17 @@
           "q": "A frog is standing on a number line at 0. In each jump, it moves 4 steps forward, then slips back 2 steps.\nIn how many jumps will the frog reach number 18 for the first time?",
           "img": "/assets/c3/ch6-q8.webp",
           "o": [
-            "a. 8",
+            "a. 10",
             "b. 9",
-            "c. 10",
-            "d. 11"
+            "c. 11",
+            "d. 8"
           ],
-          "a": 0,
+          "a": 3,
           "hint": "Careful! On Jump 8, the frog starts at 14 and jumps +4 forward — where does it land BEFORE slipping back?",
           "s": [
             "After each full jump (4 forward − 2 back), the frog advances 2 steps: Jump 1→2, Jump 2→4, ..., Jump 7→14.",
             "On Jump 8, starting from 14, the frog jumps +4 forward and lands on 18!",
-            "So it reaches 18 for the first time in 8 jumps (Option a)!"
+            "So it reaches 18 for the first time in 8 jumps (Option d)!"
           ]
         }
       ]
@@ -1445,12 +1472,12 @@
           "q": "Examine the numbers corresponding to the colours. Follow the line path inside the 2nd (middle) circle to decode its password.\nExample (1st circle): 3-8-6-4-8-1",
           "img": "/assets/c3/ch7-q1.webp",
           "o": [
-            "2-4-5-7-3",
-            "3-7-5-4-2",
+            "6-5-4-2-3",
             "2-4-5-6-3",
-            "6-5-4-2-3"
+            "2-4-5-7-3",
+            "3-7-5-4-2"
           ],
-          "a": 0,
+          "a": 2,
           "hint": "Start at Red (2) at the top, then follow the line to Blue (4) → Orange (5) → Dark Green (7) → Arrow at Light Green (3)!",
           "s": [
             "Start at Red (2) at the top of the 2nd circle.",
@@ -1464,12 +1491,12 @@
           "q": "Examine the numbers corresponding to the colours. Follow the line path inside the 3rd (right) circle to decode its password.",
           "img": "/assets/c3/ch7-q1.webp",
           "o": [
-            "2-1-7-8-4-6",
             "6-4-8-7-1-2",
             "6-4-8-3-2",
+            "2-1-7-8-4-6",
             "4-6-8-7-2-1"
           ],
-          "a": 1,
+          "a": 0,
           "hint": "Start at Pink (6) → Blue (4) → Dark Grey (8) → Dark Green (7) → Purple (1) → Arrow at Red (2)!",
           "s": [
             "Start at Pink (6) on the bottom-right of the 3rd circle.",
@@ -1482,12 +1509,12 @@
           "t": "choice",
           "q": "Which Scratch block category will you use to turn the character left or right?",
           "o": [
-            "Looks",
             "Sound",
-            "Motion",
-            "Events"
+            "Events",
+            "Looks",
+            "Motion"
           ],
-          "a": 2,
+          "a": 3,
           "hint": "Turning and moving are types of movement (motion)!",
           "s": [
             "Motion blocks (blue) control moving, turning left/right, and gliding on the Stage."
@@ -1498,12 +1525,12 @@
           "t": "choice",
           "q": "Which Scratch block category will you use to show a speech bubble for a sprite?",
           "o": [
-            "Motion",
             "Sound",
+            "Looks",
             "Control",
-            "Looks"
+            "Motion"
           ],
-          "a": 3,
+          "a": 1,
           "hint": "A speech bubble changes what appears visually on the Stage!",
           "s": [
             "Looks blocks (purple) include 'say [Hello!]' and 'think [Hmm...]' to show speech and thought bubbles."
@@ -1514,12 +1541,12 @@
           "t": "choice",
           "q": "Which Scratch block category contains the block that starts the program (like 'when Green Flag clicked')?",
           "o": [
-            "Events",
-            "Motion",
+            "Sound",
             "Looks",
-            "Sound"
+            "Events",
+            "Motion"
           ],
-          "a": 0,
+          "a": 2,
           "hint": "Clicking the Green Flag or pressing a key is an 'event'!",
           "s": [
             "Events blocks (yellow) start scripts when the Green Flag is clicked or a key is pressed."
@@ -1530,12 +1557,12 @@
           "t": "choice",
           "q": "Which Scratch block category will you use to change the colour and size of a sprite?",
           "o": [
-            "Events",
             "Looks",
             "Sound",
-            "Motion"
+            "Motion",
+            "Events"
           ],
-          "a": 1,
+          "a": 0,
           "hint": "Colour and size change how a sprite looks!",
           "s": [
             "Looks blocks (purple) let you change size, switch costumes, and apply colour effects."
@@ -1546,12 +1573,12 @@
           "t": "choice",
           "q": "Which Scratch block category will you use to play music for sprites?",
           "o": [
-            "Motion",
             "Looks",
             "Sound",
+            "Motion",
             "Events"
           ],
-          "a": 2,
+          "a": 1,
           "hint": "Music and audio effects belong to which category?",
           "s": [
             "Sound blocks (pink/magenta) play sounds, music, and adjust volume."
@@ -1581,16 +1608,16 @@
           "q": "What number will come in place of ‘?’ in the wheel?",
           "img": "/assets/c3/ch7-q4.webp",
           "o": [
-            "a. 24",
-            "b. 30",
-            "c. 25",
-            "d. 15"
+            "a. 25",
+            "b. 15",
+            "c. 24",
+            "d. 30"
           ],
-          "a": 1,
+          "a": 3,
           "hint": "Add the two inner numbers in each wedge, then multiply by the center number (3)!",
           "s": [
             "Check the rule: (4 + 6) × 3 = 30; (5 + 2) × 3 = 21; (9 + 2) × 3 = 33.",
-            "For the missing wedge (5, 5): (5 + 5) × 3 = 10 × 3 = 30 (Option b)!"
+            "For the missing wedge (5, 5): (5 + 5) × 3 = 10 × 3 = 30 (Option d)!"
           ]
         }
       ]
@@ -1622,8 +1649,8 @@
           "q": "Look at how the shapes wrap around the letters in SQUARE and TRIANGLE. What will come in place of ‘?’ for RECTANGLE?",
           "vis": "<svg viewBox='0 0 340 105' style='max-width:360px;width:100%;display:block;margin:auto;font-family:var(--d)'><g font-size='13' font-weight='800'><rect x='8' y='6' width='84' height='24' rx='6' fill='#dbeafe' stroke='#2563eb'/><text x='50' y='23' text-anchor='middle' fill='#1e3a8a'>SQUARE</text><text x='106' y='23' fill='currentColor'>→</text><g stroke='#1e293b' stroke-width='1.5' fill='#fff'><rect x='128' y='6' width='22' height='24'/><rect x='152' y='6' width='22' height='24'/><rect x='176' y='6' width='22' height='24'/><rect x='200' y='6' width='22' height='24'/></g><text x='139' y='23' text-anchor='middle' fill='#0f172a'>S</text><text x='163' y='23' text-anchor='middle' fill='#0f172a'>Q</text><text x='187' y='23' text-anchor='middle' fill='#0f172a'>U</text><text x='211' y='23' text-anchor='middle' fill='#0f172a'>A</text><text x='235' y='23' text-anchor='middle' fill='currentColor'>R</text><text x='255' y='23' text-anchor='middle' fill='currentColor'>E</text><rect x='8' y='40' width='84' height='24' rx='6' fill='#dcfce7' stroke='#16a34a'/><text x='50' y='57' text-anchor='middle' fill='#14532d'>TRIANGLE</text><text x='106' y='57' fill='currentColor'>→</text><g stroke='#15803d' stroke-width='1.5' fill='#fff'><polygon points='139,38 127,64 151,64'/><polygon points='165,38 153,64 177,64'/><polygon points='191,38 179,64 203,64'/></g><text x='139' y='60' text-anchor='middle' fill='#0f172a'>T</text><text x='165' y='60' text-anchor='middle' fill='#0f172a'>R</text><text x='191' y='60' text-anchor='middle' fill='#0f172a'>I</text><text x='214' y='57' text-anchor='middle' fill='currentColor'>A</text><text x='233' y='57' text-anchor='middle' fill='currentColor'>N</text><text x='252' y='57' text-anchor='middle' fill='currentColor'>G</text><text x='270' y='57' text-anchor='middle' fill='currentColor'>L</text><text x='288' y='57' text-anchor='middle' fill='currentColor'>E</text><rect x='8' y='74' width='84' height='24' rx='6' fill='#fef9c3' stroke='#ca8a04'/><text x='50' y='91' text-anchor='middle' fill='#713f12'>RECTANGLE</text><text x='106' y='91' fill='currentColor'>→</text><text x='145' y='93' font-size='20' fill='#ef4444'>?</text></g></svg>",
           "o": [
-            "a. [R][E][C] T A N G L E",
-            "b. [R][E][C][T][A] N G L E",
+            "a. [R][E][C][T][A] N G L E",
+            "b. [R][E][C] T A N G L E",
             "c. [R][E][C][T] A N G L E",
             "d. [R][E][C][T][A][N] G L E"
           ],
@@ -1640,17 +1667,17 @@
           "t": "choice",
           "q": "All 4 kids stand on boxes of different heights so their heads are at the same level (so the kid on the SHORTEST box is the TALLEST kid!).\nExamples:\n• Picture 1: B > C > A > D\n• Picture 2: C > A > D > B\n• Picture 3: A > D > B > C\nIn Picture 4, D stands on the shortest green box, B on the 2nd shortest yellow box, C on the 3rd red box, and A on the tallest blue box. What will come in place of ‘?’?",
           "o": [
-            "a. A > C > B > D",
-            "b. D > C > B > A",
-            "c. D > B > C > A",
+            "a. D > C > B > A",
+            "b. D > B > C > A",
+            "c. A > C > B > D",
             "d. A > B > C > D"
           ],
-          "a": 2,
+          "a": 1,
           "hint": "Order the kids from the SHORTEST box (tallest kid) to the TALLEST box (shortest kid): D (shortest box) → B → C → A (tallest box)!",
           "s": [
             "Because all heads are at the same height, the kid standing on the shortest box is the tallest.",
             "In Picture 4, box heights from shortest to tallest are: D (green) < B (yellow) < C (red) < A (blue).",
-            "So the height order is D > B > C > A (Option c)!"
+            "So the height order is D > B > C > A (Option b)!"
           ]
         }
       ]
@@ -1695,12 +1722,12 @@
           "q": "Identify the 4 top-row devices (left to right) as Mechanical, Electric, or Electronic:",
           "img": "/assets/c3/ch9-q2a.webp",
           "o": [
-            "Mechanical, Electric, Mechanical, Electronic",
-            "Electric, Electronic, Mechanical, Electric",
             "Electronic, Electric, Mechanical, Mechanical",
-            "Mechanical, Mechanical, Electric, Electronic"
+            "Electric, Electronic, Mechanical, Electric",
+            "Mechanical, Mechanical, Electric, Electronic",
+            "Mechanical, Electric, Mechanical, Electronic"
           ],
-          "a": 0,
+          "a": 3,
           "hint": "Hand-powered tools (scale, whisk) are Mechanical; heating coils (kettle) are Electric; digital-screen devices (microwave) are Electronic!",
           "s": [
             "Analog Scale & Hand Whisk use human/spring force → Mechanical.",
@@ -1715,12 +1742,12 @@
           "q": "Identify the 4 bottom-row devices (left to right) as Mechanical, Electric, or Electronic:",
           "img": "/assets/c3/ch9-q2b.webp",
           "o": [
+            "Electronic, Electric, Mechanical, Mechanical",
             "Electric, Mechanical, Electronic, Mechanical",
             "Electronic, Mechanical, Mechanical, Electric",
-            "Mechanical, Electronic, Mechanical, Electric",
-            "Electronic, Electric, Mechanical, Mechanical"
+            "Mechanical, Electronic, Mechanical, Electric"
           ],
-          "a": 1,
+          "a": 2,
           "hint": "Digital Camera uses sensors & chips (Electronic), Hand Juicer & Wrench use hand power (Mechanical), Blender uses an electric motor (Electric)!",
           "s": [
             "Digital Camera → Electronic.",
@@ -1736,9 +1763,9 @@
           "img": "/assets/c3/ch9-q3I.webp",
           "o": [
             "a. T",
-            "b. R",
-            "c. U",
-            "d. S"
+            "b. S",
+            "c. R",
+            "d. U"
           ],
           "a": 0,
           "hint": "Cross out S and W, then count 1, 2, 3, 4, 5 starting from Y on the right!",
@@ -1753,17 +1780,17 @@
           "t": "choice",
           "q": "If ‘Monday’ is ‘Wednesday’, ‘Wednesday’ is called ‘Tuesday’, and ‘Tuesday’ is called ‘Thursday’, then which day is the second day after Monday?",
           "o": [
-            "a. Friday",
-            "b. Tuesday",
-            "c. Thursday",
-            "d. Wednesday"
+            "a. Wednesday",
+            "b. Thursday",
+            "c. Tuesday",
+            "d. Friday"
           ],
-          "a": 1,
+          "a": 2,
           "hint": "First find the real second day after Monday (Wednesday), then check what Wednesday is called in the riddle!",
           "s": [
             "In real life, the 2nd day after Monday is Wednesday (Monday → Tuesday → Wednesday).",
             "The puzzle says ‘Wednesday’ is called ‘Tuesday’.",
-            "So the answer is b. Tuesday!"
+            "So the answer is c. Tuesday!"
           ]
         },
         {
@@ -1771,17 +1798,17 @@
           "t": "choice",
           "q": "In a row of 20 boys, if Ganesh is 8th from the left end, what is his position from the right end?",
           "o": [
-            "a. Eighth",
-            "b. Seventh",
-            "c. Sixth",
-            "d. Thirteenth"
+            "a. Seventh",
+            "b. Thirteenth",
+            "c. Eighth",
+            "d. Sixth"
           ],
-          "a": 3,
+          "a": 1,
           "hint": "Use the formula: Total boys − Position from left + 1 = 20 − 8 + 1!",
           "s": [
             "There are 20 boys in total, and Ganesh is 8th from the left.",
             "Boys to his right = 20 − 8 = 12 boys.",
-            "So from the right end, Ganesh is 12 + 1 = 13th (d. Thirteenth)!"
+            "So from the right end, Ganesh is 12 + 1 = 13th (b. Thirteenth)!"
           ]
         },
         {
@@ -1790,12 +1817,12 @@
           "q": "If the rabbit can move only towards RIGHT or UP, what is the MAXIMUM number of carrots it can collect from START to END?",
           "img": "/assets/c3/ch9-q4.webp",
           "o": [
-            "c. 3",
-            "b. 5",
             "a. 4",
-            "d. 2"
+            "b. 5",
+            "c. 2",
+            "d. 3"
           ],
-          "a": 2,
+          "a": 0,
           "hint": "Try going UP first from 🐰 to collect the two middle-row carrots, then UP to the top-row carrots!",
           "s": [
             "Best path (UP or RIGHT only): 🐰 → UP (🥕) → RIGHT (🥕) → UP (🥕) → RIGHT (🥕) → RIGHT (🏁).",
@@ -1852,12 +1879,12 @@
           "q": "Choose the group of devices that use a microphone to hear the human voice:",
           "vis": "<div style='display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-size:14px'><span>📱 Smartphone</span><span>📻 Radio</span><span>📺 TV Remote</span><span>⌚ Smartwatch</span><span>💻 Laptop</span><span>🖨️ Printer</span></div>",
           "o": [
-            "Radio, TV Remote, and Printer",
             "Smartphone, Radio, and Printer",
-            "Smartphone, Smartwatch, and Laptop",
-            "Smartwatch, Radio, and Laptop"
+            "Radio, TV Remote, and Printer",
+            "Smartwatch, Radio, and Laptop",
+            "Smartphone, Smartwatch, and Laptop"
           ],
-          "a": 2,
+          "a": 3,
           "hint": "Which 3 devices let you speak to make calls, record voice, or talk to a voice assistant?",
           "s": [
             "Radio only plays audio, Printer only prints, and a standard TV Remote has no mic.",
@@ -1882,12 +1909,12 @@
           "q": "On which day were the maximum number of cars repaired?",
           "vis": "<table class='eh-io' style='font-size:13px;width:100%;max-width:380px;margin:4px auto'><tr><th style='padding:4px 8px'>Day</th><th style='padding:4px 8px'>Cars (1 🚙 = 6 cars)</th></tr><tr><td style='padding:3px 8px'>Monday</td><td style='padding:3px 8px'>🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Tuesday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Wednesday</td><td style='padding:3px 8px'>🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Thursday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Friday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Saturday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Sunday</td><td style='padding:3px 8px'>(none)</td></tr></table>",
           "o": [
-            "Monday",
-            "Thursday",
             "Friday",
-            "Tuesday"
+            "Tuesday",
+            "Monday",
+            "Thursday"
           ],
-          "a": 3,
+          "a": 1,
           "hint": "Which day has the longest row of car icons?",
           "s": [
             "Tuesday has 7 car icons (7 × 6 = 42 cars), which is more than any other day!"
@@ -1899,12 +1926,12 @@
           "q": "Did Mr. Vivek repair 30 cars on Wednesday?",
           "vis": "<table class='eh-io' style='font-size:13px;width:100%;max-width:380px;margin:4px auto'><tr><th style='padding:4px 8px'>Day</th><th style='padding:4px 8px'>Cars (1 🚙 = 6 cars)</th></tr><tr><td style='padding:3px 8px'>Monday</td><td style='padding:3px 8px'>🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Tuesday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Wednesday</td><td style='padding:3px 8px'>🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Thursday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Friday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Saturday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Sunday</td><td style='padding:3px 8px'>(none)</td></tr></table>",
           "o": [
+            "No, he repaired 24 cars",
             "Yes, 30 cars",
             "No, he repaired 12 cars (Thursday was 30)",
-            "No, he repaired 18 cars",
-            "No, he repaired 24 cars"
+            "No, he repaired 18 cars"
           ],
-          "a": 1,
+          "a": 2,
           "hint": "Wednesday has 2 car icons: 2 × 6 = ?",
           "s": [
             "Wednesday has 2 car icons → 2 × 6 = 12 cars (Thursday had 5 × 6 = 30 cars).",
@@ -1917,12 +1944,12 @@
           "q": "On which day did Mr. Vivek NOT do any work?",
           "vis": "<table class='eh-io' style='font-size:13px;width:100%;max-width:380px;margin:4px auto'><tr><th style='padding:4px 8px'>Day</th><th style='padding:4px 8px'>Cars (1 🚙 = 6 cars)</th></tr><tr><td style='padding:3px 8px'>Monday</td><td style='padding:3px 8px'>🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Tuesday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Wednesday</td><td style='padding:3px 8px'>🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Thursday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Friday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Saturday</td><td style='padding:3px 8px'>🚙 🚙 🚙 🚙</td></tr><tr><td style='padding:3px 8px'>Sunday</td><td style='padding:3px 8px'>(none)</td></tr></table>",
           "o": [
-            "Sunday",
+            "Monday",
             "Wednesday",
             "Saturday",
-            "Monday"
+            "Sunday"
           ],
-          "a": 0,
+          "a": 3,
           "hint": "Look for the row with 0 car icons!",
           "s": [
             "Sunday has 0 car icons, so Mr. Vivek didn't do any work on Sunday!"
@@ -1947,12 +1974,12 @@
           "q": "Help Kavya complete the AI vs. Humans comparison table by choosing the 3 missing words (in order):",
           "vis": "<table class='eh-io' style='font-size:13px;width:100%;max-width:400px;margin:4px auto'><tr><th style='padding:5px 8px'>Feature</th><th style='padding:5px 8px'>Humans use...</th><th style='padding:5px 8px'>AI Machines use...</th></tr><tr><td style='padding:5px 8px'><b>Input Tool</b></td><td style='padding:5px 8px'>Eyes &amp; Ears</td><td class='q' style='padding:5px 8px'>_________</td></tr><tr><td style='padding:5px 8px'><b>Processing</b></td><td style='padding:5px 8px'>The Brain</td><td class='q' style='padding:5px 8px'>_________ &amp; Processors</td></tr><tr><td style='padding:5px 8px'><b>Understanding</b></td><td style='padding:5px 8px'>Senses &amp; Memory</td><td class='q' style='padding:5px 8px'>Patterns &amp; _________</td></tr></table>",
           "o": [
-            "Speakers & Printers | Keyboards | Games",
-            "Wheels & Motors | Batteries | Electricity",
             "Cameras & Microphones | Algorithms | Data",
-            "Monitors & Mice | Cables | Passwords"
+            "Monitors & Mice | Cables | Passwords",
+            "Speakers & Printers | Keyboards | Games",
+            "Wheels & Motors | Batteries | Electricity"
           ],
-          "a": 2,
+          "a": 0,
           "hint": "AI sees/hears using Cameras & Microphones, thinks using Algorithms & Processors, and learns from Patterns & Data!",
           "s": [
             "Input Tool (like Eyes & Ears): Cameras & Microphones.",
