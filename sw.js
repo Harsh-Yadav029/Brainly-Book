@@ -1,12 +1,13 @@
-// Future Tech Minds - Service Worker (v4)
-// Network-first for HTML/JSON (fresh deploys), cache-first for vendor JS & 359 WebP frames
+// Future Tech Minds - Service Worker (v5)
+// Network-first for HTML/JSON (fresh deploys), cache-first for vendor JS & static assets
 
-const CACHE_NAME = 'ftm3-v4';
+const CACHE_NAME = 'ftm3-v5';
 
 const CORE_FILES = [
   '/',
   '/index.html',
   '/manifest.json',
+  '/icon.svg',
   '/vendor/gsap.min.js',
   '/vendor/ScrollTrigger.min.js',
   '/vendor/lenis.min.js',
@@ -50,7 +51,7 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Cache-first for vendor scripts & 359 animation frames
+  // Cache-first for vendor scripts & static assets
   event.respondWith(
     caches.match(event.request, { ignoreSearch: true }).then(cached => {
       if (cached) return cached;

@@ -1,7 +1,7 @@
 {
   "classId": 3,
   "title": "Future Tech Minds 3",
-  "subtitle": "Computational Thinking Foundations",
+  "subtitle": "The Problem-Solving Lab — Ready, Set, Solve!",
   "chapters": [
     {
       "id": 1,
@@ -55,7 +55,7 @@
           "n": "3a",
           "skill": "Classification",
           "type": "mcq",
-          "t": "Find the one that is different from the others.",
+          "t": "Use your thinking skills to find the one that is different from the others.",
           "emojis": ["✉️", "☎️", "✈️", "🖥️"],
           "names": ["Letter", "Telephone", "Aeroplane", "Computer"],
           "key": [2],
@@ -66,7 +66,7 @@
           "n": "3b",
           "skill": "Classification",
           "type": "mcq",
-          "t": "Find the one that is different from the others.",
+          "t": "Use your thinking skills to find the one that is different from the others.",
           "emojis": ["🚁", "🚌", "🚆", "📺"],
           "names": ["Helicopter", "Bus", "Train", "Television"],
           "key": [3],
@@ -77,7 +77,7 @@
           "n": "3c",
           "skill": "Classification",
           "type": "mcq",
-          "t": "Find the one that is different from the others.",
+          "t": "Use your thinking skills to find the one that is different from the others.",
           "emojis": ["🐔", "🐘", "🦌", "🐄"],
           "names": ["Hen", "Elephant", "Deer", "Cow"],
           "key": [0],
@@ -88,7 +88,7 @@
           "n": "4",
           "skill": "Logical reasoning",
           "type": "grid",
-          "t": "Who is first? Use the clues to find each kid's place in the ice cream line. Tap a box to mark it.",
+          "t": "Who is First? The ice cream truck just stopped at Alisha, Anika, Zoya, Chirag and Ellie’s neighborhood. Each kid is in line to get an ice cream. Use the clues and grid to find each kid's place in line at the ice cream truck.",
           "say": "Clue 1: Anika is not the last. Clue 2: Alisha is in the exact middle. Clue 3: The person with the shortest name is first. Clue 4: Chirag stands right behind Ellie.",
           "names": ["Alisha", "Anika", "Zoya", "Chirag", "Ellie"],
           "clues": [
@@ -108,6 +108,835 @@
             { "t": "Clue 3: Zoya has the shortest name (4 letters), so she is 1st.", "line": { "1": "Zoya", "3": "Alisha" } },
             { "t": "Clue 4: Chirag is right behind Ellie. Ellie is 4th, Chirag is 5th.", "line": { "1": "Zoya", "3": "Alisha", "4": "Ellie", "5": "Chirag" } },
             { "t": "Clue 1: Anika is not last. Only place 2 is left.", "line": { "1": "Zoya", "2": "Anika", "3": "Alisha", "4": "Ellie", "5": "Chirag" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "icon": "🔍",
+      "title": "Let’s Find Patterns!",
+      "skill": "Pattern Recognition & Sequences",
+      "learn": "<p>A <b>pattern</b> is something that repeats or grows following a clear rule! Spotting patterns helps us guess what comes next—whether in shapes, colours, music, or numbers.</p>",
+      "questions": [
+        {
+          "n": "1a",
+          "t": "choice",
+          "q": "Observe the Input and Output box carefully. Find the missing values (?) and the rule used.",
+          "vis": "<table class='eh-io'><tr><th>INPUT</th><th>OUTPUT</th></tr><tr><td>3</td><td>5</td></tr><tr><td>4</td><td>7</td></tr><tr><td class='q'>?</td><td class='q'>?</td></tr><tr><td>6</td><td>11</td></tr><tr><td>7</td><td>13</td></tr></table>",
+          "o": [
+            "Input = 5, Output = 9 (Rule: × 2 − 1)",
+            "Input = 5, Output = 10 (Rule: × 2)",
+            "Input = 5, Output = 8 (Rule: + 3)",
+            "Input = 4, Output = 9 (Rule: + 5)"
+          ],
+          "a": 0,
+          "hint": "Look at the Input column (3, 4, ?, 6, 7) and the Output column (5, 7, ?, 11, 13).",
+          "s": [
+            "The Inputs go up by 1 each row: 3, 4, 5, 6, 7. So missing Input = 5.",
+            "The Outputs go up by 2 each row: 5, 7, 9, 11, 13. So missing Output = 9.",
+            "Rule: Output = (Input × 2) − 1 (for example, 5 × 2 − 1 = 9)."
+          ]
+        },
+        {
+          "n": "1b",
+          "t": "number",
+          "q": "Observe the Input and Output box carefully. Find the missing Input (?) value.",
+          "vis": "<table class='eh-io'><tr><th>INPUT</th><th>OUTPUT</th></tr><tr><td>33</td><td>52</td></tr><tr><td>19</td><td>38</td></tr><tr><td>15</td><td>34</td></tr><tr><td>24</td><td>43</td></tr><tr><td class='q'>?</td><td>20</td></tr></table>",
+          "a": 1,
+          "hint": "Subtract Input from Output in each row: 52 − 33 = 19, 38 − 19 = 19...",
+          "s": [
+            "Check the rule: 33 + 19 = 52, 19 + 19 = 38, 15 + 19 = 34, 24 + 19 = 43.",
+            "The rule is: Output = Input + 19.",
+            "To get Output = 20, Input = 20 − 19 = 1!"
+          ]
+        },
+        {
+          "n": "1c",
+          "t": "choice",
+          "q": "Observe the Input and Output box carefully. Find both missing values (?) and the rule.",
+          "vis": "<table class='eh-io'><tr><th>INPUT</th><th>OUTPUT</th></tr><tr><td>7</td><td>35</td></tr><tr><td>8</td><td>40</td></tr><tr><td>9</td><td>45</td></tr><tr><td>10</td><td class='q'>?</td></tr><tr><td class='q'>?</td><td>55</td></tr></table>",
+          "o": [
+            "10 → 50 and 11 → 55 (Rule: Input × 5)",
+            "10 → 48 and 11 → 55 (Rule: + 40)",
+            "10 → 50 and 12 → 55 (Rule: Input × 5)",
+            "10 → 45 and 11 → 55 (Rule: + 35)"
+          ],
+          "a": 0,
+          "hint": "Check 7 × 5 = 35, 8 × 5 = 40, 9 × 5 = 45!",
+          "s": [
+            "Each Output is 5 times the Input: 7 × 5 = 35, 8 × 5 = 40, 9 × 5 = 45.",
+            "For Input = 10: 10 × 5 = 50.",
+            "For Output = 55: 55 ÷ 5 = 11!"
+          ]
+        },
+        {
+          "n": "1d",
+          "t": "number",
+          "q": "Observe the Input and Output box carefully. Find the missing Input (?) value.",
+          "vis": "<table class='eh-io'><tr><th>INPUT</th><th>OUTPUT</th></tr><tr><td>9</td><td>108</td></tr><tr><td>7</td><td>84</td></tr><tr><td>6</td><td>72</td></tr><tr><td class='q'>?</td><td>24</td></tr><tr><td>11</td><td>132</td></tr></table>",
+          "a": 2,
+          "hint": "Look at 6 × 12 = 72, 7 × 12 = 84, 9 × 12 = 108!",
+          "s": [
+            "Each Output is 12 times the Input: 6 × 12 = 72, 7 × 12 = 84, 9 × 12 = 108, 11 × 12 = 132.",
+            "The rule is: Output = Input × 12.",
+            "For Output = 24, Input = 24 ÷ 12 = 2!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "choice",
+          "q": "If each of the following terms follow the same theme, what will come in place of ‘?’.",
+          "img": "/assets/c3/ch2-q2.webp",
+          "o": [
+            "a. Square Glasses",
+            "b. Round Glasses (Bucktooth)",
+            "c. Party Hat",
+            "d. Sunglasses (Tongue Out)"
+          ],
+          "a": 2,
+          "hint": "Count how many times each face appears in each box—the arrow points to the face that appears the MOST times!",
+          "s": [
+            "Box 1 has Round Glasses 3 times (most common) → Round Glasses.",
+            "Box 2 has Square Glasses 3 times (most common) → Square Glasses.",
+            "Box 3 has Sunglasses 4 times (most common) → Sunglasses.",
+            "Box 4 has Party Hat 3 times (more than Sunglasses ×2, Square Glasses ×2, Round Glasses ×1) → Option c!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "choice",
+          "q": "What is the missing letter in the series?",
+          "vis": "🖥️ P &nbsp;→&nbsp; 🖥️ R &nbsp;→&nbsp; 🖥️ T &nbsp;→&nbsp; 🖥️ ❓ &nbsp;→&nbsp; 🖥️ X",
+          "o": ["Z", "V", "W", "U"],
+          "a": 1,
+          "hint": "Say the alphabet from P to X and notice which letters are skipped.",
+          "s": [
+            "P (skip Q) → R (skip S) → T (skip U) → V (skip W) → X.",
+            "The series skips 1 letter each step.",
+            "So the missing letter is V!"
+          ]
+        },
+        {
+          "n": "4",
+          "t": "choice",
+          "q": "Observe the following mixed pattern of numbers and letters. What should replace the ‘?’",
+          "img": "/assets/c3/ch2-q4.webp",
+          "o": [
+            "a. 9 | Ten (below: 17)",
+            "b. Nine | 10 (below: 19)",
+            "c. 9 | Ten (above: 19)",
+            "d. 9 | Ten (below: 19)"
+          ],
+          "a": 3,
+          "hint": "The boxes alternate digit then word: 1, Two, 3, Four, 5, Six, 7, Eight... and the sum alternates below, above, below, above!",
+          "s": [
+            "After 7 and Eight come 9 (digit) and Ten (word).",
+            "Add the pair: 9 + 10 = 19.",
+            "Since the sums alternate below (3), above (Seven), below (11), above (Fifteen), 19 goes below → 9 | Ten (below: 19)!"
+          ]
+        },
+        {
+          "n": "5a",
+          "t": "choice",
+          "q": "Look at the green square pattern. Is it an increasing or decreasing pattern?",
+          "vis": "<svg viewBox='0 0 360 66' style='max-width:380px;width:100%;display:block;margin:auto'><g fill='#76b83f' stroke='#3d6b18' stroke-width='1.5'><rect x='6' y='6' width='16' height='16'/><rect x='46' y='6' width='16' height='16'/><rect x='64' y='6' width='16' height='16'/><rect x='106' y='6' width='16' height='16'/><rect x='124' y='6' width='16' height='16'/><rect x='142' y='6' width='16' height='16'/><rect x='6' y='40' width='16' height='16'/><rect x='24' y='40' width='16' height='16'/><rect x='42' y='40' width='16' height='16'/><rect x='60' y='40' width='16' height='16'/><rect x='106' y='40' width='16' height='16'/><rect x='124' y='40' width='16' height='16'/><rect x='142' y='40' width='16' height='16'/><rect x='160' y='40' width='16' height='16'/><rect x='178' y='40' width='16' height='16'/></g></svg>",
+          "o": ["📈 Increasing", "📉 Decreasing"],
+          "a": 0,
+          "hint": "Count the squares from left to right: 1, 2, 3, 4, 5.",
+          "s": [
+            "Each group adds 1 more green square (1 → 2 → 3 → 4 → 5).",
+            "Because the number of squares grows larger, it is an Increasing pattern!"
+          ]
+        },
+        {
+          "n": "5b",
+          "t": "choice",
+          "q": "Look at the red dot L-shape pattern. Is it an increasing or decreasing pattern?",
+          "vis": "<svg viewBox='0 0 260 110' style='max-width:300px;width:100%;display:block;margin:auto'><g fill='#e62e5c'><circle cx='12' cy='10' r='4'/><circle cx='12' cy='20' r='4'/><circle cx='12' cy='30' r='4'/><circle cx='12' cy='40' r='4'/><circle cx='12' cy='50' r='4'/><circle cx='22' cy='50' r='4'/><circle cx='32' cy='50' r='4'/><circle cx='42' cy='50' r='4'/><circle cx='52' cy='50' r='4'/><circle cx='62' cy='50' r='4'/><circle cx='96' cy='20' r='4'/><circle cx='96' cy='30' r='4'/><circle cx='96' cy='40' r='4'/><circle cx='96' cy='50' r='4'/><circle cx='106' cy='50' r='4'/><circle cx='116' cy='50' r='4'/><circle cx='126' cy='50' r='4'/><circle cx='136' cy='50' r='4'/><circle cx='12' cy='72' r='4'/><circle cx='12' cy='82' r='4'/><circle cx='12' cy='92' r='4'/><circle cx='12' cy='102' r='4'/><circle cx='22' cy='102' r='4'/><circle cx='32' cy='102' r='4'/><circle cx='42' cy='102' r='4'/><circle cx='96' cy='82' r='4'/><circle cx='96' cy='92' r='4'/><circle cx='96' cy='102' r='4'/><circle cx='106' cy='102' r='4'/><circle cx='116' cy='102' r='4'/></g></svg>",
+          "o": ["📈 Increasing", "📉 Decreasing"],
+          "a": 1,
+          "hint": "Compare the size of the first L-shape with the last L-shape.",
+          "s": [
+            "Each L-shape loses 1 dot from each arm (6 → 5 → 4 → 3).",
+            "Because it gets smaller each step, it is a Decreasing pattern!"
+          ]
+        },
+        {
+          "n": "5c",
+          "t": "choice",
+          "q": "Look at the blue brick tower pattern. Is it an increasing or decreasing pattern?",
+          "vis": "<svg viewBox='0 0 280 96' style='max-width:320px;width:100%;display:block;margin:auto'><g fill='#19a9e5' stroke='#0d5c82' stroke-width='1.5'><rect x='12' y='8' width='48' height='8'/><rect x='12' y='16' width='48' height='8'/><rect x='12' y='24' width='48' height='8'/><rect x='12' y='32' width='48' height='8'/><rect x='6' y='40' width='60' height='8'/><rect x='92' y='16' width='48' height='8'/><rect x='92' y='24' width='48' height='8'/><rect x='92' y='32' width='48' height='8'/><rect x='86' y='40' width='60' height='8'/><rect x='172' y='24' width='48' height='8'/><rect x='172' y='32' width='48' height='8'/><rect x='166' y='40' width='60' height='8'/><rect x='52' y='70' width='48' height='8'/><rect x='46' y='78' width='60' height='8'/><rect x='132' y='78' width='60' height='8'/></g></svg>",
+          "o": ["📈 Increasing", "📉 Decreasing"],
+          "a": 1,
+          "hint": "Are the towers getting taller or shorter?",
+          "s": [
+            "Each tower has fewer brick layers than the one before it (5 → 4 → 3 → 2).",
+            "So it is a Decreasing pattern!"
+          ]
+        },
+        {
+          "n": "6",
+          "t": "choice",
+          "q": "What will come in place of A and B?",
+          "img": "/assets/c3/ch2-q6.webp",
+          "o": [
+            "a. A = Ice Cube, B = Basketball",
+            "b. A = Ice-Cream Cone, B = Ice Cube",
+            "c. A = Rubik's Cube, B = Ice-Cream Cone",
+            "d. A = Basketball, B = Rubik's Cube"
+          ],
+          "a": 1,
+          "hint": "Notice the repeating 3-shape cycle: Cone → Sphere → Cube!",
+          "s": [
+            "Group the objects in 3s: (Cone, Sphere, Cube) (Cone, Sphere, Cube) (A, Sphere, B).",
+            "A is the 1st shape in the 3rd group → Cone.",
+            "B is the 3rd shape in the 3rd group → Cube. Answer: A = Cone, B = Cube!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "icon": "🧊",
+      "title": "Learn To Think In 3D",
+      "skill": "3D Shapes, Views, Shadows & Spatial Thinking",
+      "learn": "<p>Flat shapes drawn on paper are <b>2D shapes</b>. Objects you can hold in your hands are <b>3D shapes</b>!</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "choice",
+          "q": "Sonal begins at the Start block and travels to the End block, visiting every block along the way. She collects the items from each block, except for any block that comes immediately after a grey block. How many items does Sonal collect?",
+          "img": "/assets/c3/ch3-q1.webp",
+          "o": ["a. 4", "b. 5", "c. 6", "d. 7"],
+          "a": 1,
+          "hint": "There are 6 grey blocks (#1, #3, #4, #6, #9, #10). Skip every block that comes right after a grey block!",
+          "s": [
+            "The 6 grey blocks are: 1 (Bottle), 3 (Cupcake), 4 (Football), 6 (Candy Jar), 9 (Teddy Bear), and 10 (Blue Mug).",
+            "So she skips the blocks immediately after those grey blocks: 2 (Letter), 4 (Football), 5 (Train), 7 (Vase), and 10 (Blue Mug).",
+            "She collects: Bottle (#1), Cupcake (#3), Candy Jar (#6), Dice (#8), and Teddy Bear (#9) = 5 items (Option b)!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "choice",
+          "q": "Move one stick from the left side of the equation to the right side and make the expression true.",
+          "vis": "<svg viewBox='0 0 290 92' style='max-width:320px;width:100%;display:block;margin:auto'><g stroke='#e7c47a' stroke-width='5' stroke-linecap='round'><line x1='24' y1='14' x2='56' y2='14'/><line x1='24' y1='14' x2='24' y2='42'/><line x1='24' y1='42' x2='56' y2='42'/><line x1='24' y1='42' x2='24' y2='70'/><line x1='56' y1='42' x2='56' y2='70'/><line x1='24' y1='70' x2='56' y2='70'/><line x1='88' y1='24' x2='88' y2='60'/><line x1='70' y1='42' x2='106' y2='42'/><line x1='124' y1='14' x2='124' y2='42'/><line x1='124' y1='42' x2='156' y2='42'/><line x1='156' y1='14' x2='156' y2='70'/><line x1='174' y1='34' x2='202' y2='34'/><line x1='174' y1='50' x2='202' y2='50'/><line x1='224' y1='14' x2='224' y2='42'/><line x1='224' y1='42' x2='256' y2='42'/><line x1='256' y1='14' x2='256' y2='70'/></g><g fill='#dc2626'><circle cx='56' cy='14' r='3.5'/><circle cx='24' cy='14' r='3.5'/><circle cx='56' cy='42' r='3.5'/><circle cx='24' cy='70' r='3.5'/><circle cx='56' cy='70' r='3.5'/><circle cx='88' cy='24' r='3.5'/><circle cx='106' cy='42' r='3.5'/><circle cx='124' cy='14' r='3.5'/><circle cx='156' cy='42' r='3.5'/><circle cx='156' cy='14' r='3.5'/><circle cx='202' cy='34' r='3.5'/><circle cx='202' cy='50' r='3.5'/><circle cx='224' cy='14' r='3.5'/><circle cx='256' cy='42' r='3.5'/><circle cx='256' cy='14' r='3.5'/></g><text x='140' y='88' text-anchor='middle' font-size='12' fill='currentColor' font-weight='700'>6 + 4 = 4</text></svg>",
+          "o": [
+            "a. 5 + 4 = 9",
+            "b. 8 − 4 = 4",
+            "c. 6 + 3 = 9",
+            "d. 0 + 4 = 4"
+          ],
+          "a": 0,
+          "hint": "Take the bottom-left stick from 6 (so 6 becomes 5) and place it across the top of the right-side 4 (so 4 becomes 9)!",
+          "s": [
+            "Remove 1 stick (the bottom-left vertical stick) from 6 on the left side → 6 becomes 5.",
+            "Move that 1 stick across the top of 4 on the right side → 4 becomes 9.",
+            "Now the equation reads 5 + 4 = 9, which is true (Option a)!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "choice",
+          "q": "Monu wants to reach Home by walking only on the grey strip. Observe carefully at the given options and choose the piece that correctly completes the grey strip, allowing Monu to reach home. (Note: The option images cannot be rotated or flipped.)",
+          "img": "/assets/c3/ch3-q3.webp",
+          "o": [
+            "a. U-shape piece",
+            "b. Wavy 3-row piece",
+            "c. 4-row drop piece (reaches Home)"
+          ],
+          "a": 2,
+          "hint": "The grey path stops at Row 2, Column 5, and Home is at Row 5, Column 10—count 4 rows down and 5 columns across!",
+          "s": [
+            "The grey strip ends at Row 2, Col 5, so the missing piece attaches at Row 2, Col 6.",
+            "Home 🏠 is at Row 5, Col 10 — which is 4 rows tall (Rows 2→5) and 5 columns wide (Cols 6→10).",
+            "Option c goes 2 right (Row 2: Cols 6–7), drops to Row 3 across Cols 7–10, and drops down Col 10 to Row 5 right at Home!"
+          ]
+        },
+        {
+          "n": "4",
+          "t": "choice",
+          "q": "If all the boxes follow the same colour pattern, which option should replace the question mark (?)",
+          "vis": "<div style='display:flex;gap:10px;flex-wrap:wrap;justify-content:center'><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#fff;padding:2px 6px;border-radius:4px'>6</span> <span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>5</span><br><small>→ <b>Five 6</b></small></div><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>7</span> <span style='background:#fff;padding:2px 6px;border-radius:4px'>8</span><br><small>→ <b>Seven 8</b></small></div><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>9</span> <span style='background:#fff;padding:2px 6px;border-radius:4px'>4</span><br><small>→ <b>Nine 4</b></small></div><div style='padding:8px;border:1px solid #cbd5e1;border-radius:10px;background:#fef9c3;color:#0f172a'><span style='background:#fff;padding:2px 6px;border-radius:4px'>3</span> <span style='background:#2563eb;color:#fff;padding:2px 6px;border-radius:4px'>5</span><br><small>→ <b>?</b></small></div></div>",
+          "o": ["Three 5", "Five 3", "5 Three", "Three Five"],
+          "a": 1,
+          "hint": "Check which number is inside the BLUE box and which is inside the WHITE box!",
+          "s": [
+            "In every box, the BLUE number is written first in words, and the WHITE number is written second as a digit.",
+            "In the 4th box, 5 is BLUE and 3 is WHITE.",
+            "So the answer is Five 3!"
+          ]
+        },
+        {
+          "n": "5a",
+          "t": "choice",
+          "q": "Count the number of faces in the given 3 cuboids.",
+          "img": "/assets/c3/ch3-q5a.webp",
+          "o": ["a. 20", "b. 24", "c. 18"],
+          "a": 2,
+          "hint": "Every rectangular block (cuboid) has 6 faces. Multiply 3 × 6!",
+          "s": [
+            "Each cuboid has 6 faces (top, bottom, front, back, left, right).",
+            "There are 3 cuboids: 6 + 6 + 6 = 18 faces.",
+            "Answer: c. 18!"
+          ]
+        },
+        {
+          "n": "5b",
+          "t": "choice",
+          "q": "Count the number of faces in the given triangular pyramid.",
+          "img": "/assets/c3/ch3-q5b.webp",
+          "o": ["a. 10", "b. 6", "c. 4"],
+          "a": 2,
+          "hint": "Count the 3 slanting triangle sides plus the 1 flat triangle base.",
+          "s": [
+            "A triangular pyramid has 3 triangular side faces and 1 triangular base.",
+            "3 + 1 = 4 faces total (c. 4)!"
+          ]
+        },
+        {
+          "n": "6",
+          "t": "choice",
+          "q": "If the given solid shape is viewed from the direction of the arrow, what will it look like?",
+          "img": "/assets/c3/ch3-q6.webp",
+          "o": [
+            "a. 1 square on bottom-left, 3 squares tall on right",
+            "b. 2×3 full rectangle (6 squares)",
+            "c. 3 squares on right, 1 sticking out middle-left",
+            "d. 3 squares tall on left, 1 square on bottom-right"
+          ],
+          "a": 0,
+          "hint": "Stand at the arrow and look left: the yellow cube is in front (left side of your view) and the 3-block tower is behind it (right side)!",
+          "s": [
+            "Looking from the right arrow (←), the front-most column (yellow) appears on the left with height 1.",
+            "The back column (orange, green, blue) appears on the right with height 3.",
+            "That matches Option a!"
+          ]
+        },
+        {
+          "n": "7a",
+          "t": "choice",
+          "q": "If a bulb is placed directly above this open book, what shadow shape is formed?",
+          "img": "/assets/c3/ch3-q7a.webp",
+          "o": ["▭ Rectangle", "◯ Circle", "△ Triangle", "⬛ Square"],
+          "a": 0,
+          "hint": "Look straight down at an open book from above!",
+          "s": [
+            "From directly above, an open book has 4 straight sides (two long, two short).",
+            "So its shadow is a Rectangle!"
+          ]
+        },
+        {
+          "n": "7b",
+          "t": "choice",
+          "q": "If a bulb is placed directly above this standing soda can, what shadow shape is formed?",
+          "img": "/assets/c3/ch3-q7b.webp",
+          "o": ["⬛ Square", "▭ Rectangle", "◯ Circle", "△ Triangle"],
+          "a": 2,
+          "hint": "Look straight down at the top lid of a soda can!",
+          "s": [
+            "From directly above, a standing cylinder shows its round circular top.",
+            "So its shadow is a Circle!"
+          ]
+        },
+        {
+          "n": "8a",
+          "t": "choice",
+          "q": "Select the real-life object that matches the given 3D shape (Cube).",
+          "img": "/assets/c3/ch3-q8a.webp",
+          "o": ["1. Thread Spool", "2. ABC Toy Block", "3. Traffic Cone"],
+          "a": 1,
+          "hint": "A cube has 6 equal square faces.",
+          "s": [
+            "A thread spool is a cylinder, and a traffic cone is a cone.",
+            "An ABC Toy Block has 6 equal square faces — it is a Cube!"
+          ]
+        },
+        {
+          "n": "8b",
+          "t": "choice",
+          "q": "Select the real-life object that matches the given 3D shape (Sphere).",
+          "img": "/assets/c3/ch3-q8b.webp",
+          "o": ["1. Oil Drum", "2. Rectangular Eraser", "3. Basketball"],
+          "a": 2,
+          "hint": "A sphere is completely round like a ball.",
+          "s": [
+            "An oil drum is a cylinder and an eraser is a cuboid.",
+            "A Basketball is round all over — it is a Sphere!"
+          ]
+        },
+        {
+          "n": "8c",
+          "t": "choice",
+          "q": "Select the real-life object that matches the given 3D shape (Cone).",
+          "img": "/assets/c3/ch3-q8c.webp",
+          "o": ["1. Birthday Party Hat", "2. Camera", "3. Dice"],
+          "a": 0,
+          "hint": "A cone has a circle bottom and comes to a point at the top.",
+          "s": [
+            "A camera is a cuboid and a dice is a cube.",
+            "A Birthday Party Hat has a circular base and pointed top — it is a Cone!"
+          ]
+        },
+        {
+          "n": "8d",
+          "t": "choice",
+          "q": "Select the real-life object that matches the given 3D shape (Pyramid).",
+          "img": "/assets/c3/ch3-q8d.webp",
+          "o": ["1. Olive Oil Tin", "2. Ice-Cream Sandwich", "3. Egyptian Pyramid"],
+          "a": 2,
+          "hint": "Look for triangular sides meeting at a point on top!",
+          "s": [
+            "The tin and ice-cream sandwich are cuboids.",
+            "The Egyptian Pyramid has triangular faces meeting at an apex — it is a Pyramid!"
+          ]
+        },
+        {
+          "n": "9",
+          "t": "choice",
+          "q": "During winter breaks in Shimla, Harshit built something with ice blocks and his friend said, ‘That looks like the top part is too big and will fall down!’ Which structure did Harshit build?",
+          "vis": "<svg viewBox='0 0 320 75' style='max-width:340px;width:100%;display:block;margin:auto'><g stroke='#0f172a' stroke-width='1.5'><rect x='14' y='44' width='20' height='20' fill='#3b82f6'/><rect x='34' y='44' width='20' height='20' fill='#84cc16'/><rect x='24' y='24' width='20' height='20' fill='#facc15'/><rect x='94' y='44' width='20' height='20' fill='#60a5fa'/><rect x='94' y='24' width='20' height='20' fill='#f472b6'/><rect x='94' y='4' width='20' height='20' fill='#fb923c'/><rect x='164' y='44' width='20' height='20' fill='#8b5cf6'/><rect x='184' y='44' width='20' height='20' fill='#2dd4bf'/><rect x='174' y='24' width='20' height='20' fill='#facc15'/><rect x='254' y='44' width='20' height='20' fill='#84cc16'/><rect x='244' y='24' width='20' height='20' fill='#ef4444'/><rect x='264' y='24' width='20' height='20' fill='#38bdf8'/></g><text x='34' y='73' text-anchor='middle' font-size='11' fill='currentColor'>1</text><text x='104' y='73' text-anchor='middle' font-size='11' fill='currentColor'>2</text><text x='184' y='73' text-anchor='middle' font-size='11' fill='currentColor'>3</text><text x='264' y='73' text-anchor='middle' font-size='11' fill='currentColor'>4</text></svg>",
+          "o": [
+            "Structure 1 (2 blocks bottom, 1 top)",
+            "Structure 2 (3 blocks stacked 1-wide)",
+            "Structure 3 (2 blocks bottom, 1 top)",
+            "Structure 4 (1 block bottom supporting 2 blocks on top)"
+          ],
+          "a": 3,
+          "hint": "Which structure has a wider top balanced on just ONE narrow block at the bottom?",
+          "s": [
+            "Structures 1 and 3 have wide 2-block bases; Structure 2 is 1-wide all the way up.",
+            "Structure 4 has 2 blocks (red & blue) balanced on only 1 green block at the bottom — so the top is too big and will fall down!"
+          ]
+        },
+        {
+          "n": "10a",
+          "t": "choice",
+          "q": "Look at the Front, Top, and Right Side view drawings. Identify the matching 3D object.",
+          "img": "/assets/c3/ch3-q10a.webp",
+          "o": [
+            "1st object (tall L-stack, 3 blocks high)",
+            "2nd object (flat 1-block high T-shape)",
+            "3rd object (3-wide arch / bridge, 2 blocks high)"
+          ],
+          "a": 2,
+          "hint": "Top View is 3 squares in one straight line, and Right Side View is 2 squares tall!",
+          "s": [
+            "Object 1 is 3 blocks tall (too tall for 2-square Right Side View).",
+            "Object 2 is only 1 block tall.",
+            "Object 3 (the bridge/arch) is 3 wide, 2 tall, and 1 deep — matching all three views!"
+          ]
+        },
+        {
+          "n": "10b",
+          "t": "choice",
+          "q": "Look at the Top, Right Side, and Left Side view drawings. Identify the matching 3D object.",
+          "img": "/assets/c3/ch3-q10b.webp",
+          "o": [
+            "1st object (1-wide, 3 blocks tall)",
+            "2nd object (3-wide, 2 blocks tall)",
+            "3rd object (3-step staircase, 3 blocks tall)"
+          ],
+          "a": 1,
+          "hint": "Both Left and Right Side Views are 2 squares tall, and Top View is 3 squares wide!",
+          "s": [
+            "Objects 1 and 3 are 3 blocks tall, which would show 3 squares in the side views.",
+            "Object 2 is 3 blocks wide and 2 blocks tall, matching all three views!"
+          ]
+        },
+        {
+          "n": "10c",
+          "t": "choice",
+          "q": "Look at the Front, Top, and Right Side view drawings. Identify the matching 3D object.",
+          "img": "/assets/c3/ch3-q10c.webp",
+          "o": [
+            "1st object (compact 4-cube L-corner, 2 blocks tall)",
+            "2nd object (wide 3-block high wall)",
+            "3rd object (3-cube stack, 2 tall on left)"
+          ],
+          "a": 0,
+          "hint": "Check the height: Front and Right Side views are 2 blocks tall, with 1 cube on the bottom-left.",
+          "s": [
+            "Object 2 is 3 blocks tall (too tall), and Object 3 has the tall column on the left instead of the right.",
+            "Object 1 matches the Front, Top, and Right Side views!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "icon": "🎨",
+      "title": "Let’s Create in Paint 3D",
+      "skill": "Digital Art & 3D Modeling Tools",
+      "learn": "<p><b>Paint 3D</b> lets you turn flat drawings into cool 3D models that you can spin around and view from every angle!</p><h3>Key Tools in Paint 3D</h3><p><b>• Brushes:</b> Draw and colour with markers, crayons, or spray cans.<br><b>• 3D Shapes:</b> Insert ready-made cubes, spheres, cones, or 3D animals.<br><b>• Stickers:</b> Wrap fun eyes, textures, or patterns right onto 3D objects.<br><b>• 3D View / Orbit:</b> Spin your model around to check the front, back, and sides!</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "choice",
+          "q": "You placed a 3D sphere on your canvas in Paint 3D and want to add smiley eyes onto it. Which tool works best?",
+          "o": ["Stickers", "Eraser", "Crop", "Zoom"],
+          "a": 0,
+          "hint": "Think about what wraps neatly onto a curved 3D ball like a real sticker!",
+          "s": [
+            "Eraser removes ink, Crop trims the canvas, and Zoom only changes how close you look.",
+            "The Stickers tool lets you pick eyes, mouths, or textures and stick them right onto a 3D shape.",
+            "Answer: Stickers!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "order",
+          "q": "Put the steps in the right order to build and check a 3D snowman in Paint 3D.",
+          "items": [
+            "Open the 3D Shapes panel and place three white spheres stacked up.",
+            "Use Stickers to add eyes, buttons, and a carrot nose.",
+            "Turn on 3D View and drag to rotate around the snowman from all sides.",
+            "Save your 3D creation!"
+          ],
+          "a": [0, 1, 2, 3],
+          "hint": "First build the body shapes, then decorate, then inspect in 3D, and finally save.",
+          "s": [
+            "Step 1: Place the three white 3D spheres first to form the snowman's body.",
+            "Step 2: Add Stickers for the eyes, buttons, and nose.",
+            "Step 3: Use 3D View to rotate and check that everything looks great from all angles.",
+            "Step 4: Save your 3D creation!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "choice",
+          "q": "What happens when you turn on the 'Canvas' switch to OFF in Paint 3D?",
+          "o": [
+            "Your 3D models float freely without a flat white background",
+            "All your shapes are deleted",
+            "Your computer shuts down",
+            "Only black and white colours work"
+          ],
+          "a": 0,
+          "hint": "The Canvas is the flat white paper behind your 3D objects.",
+          "s": [
+            "Turning the Canvas off hides the flat rectangular paper behind your scene.",
+            "Your 3D objects stay safe and look like they are floating in 3D space!",
+            "Answer: Your 3D models float freely without a flat white background."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "icon": "🛠️",
+      "title": "Let’s Build Solutions",
+      "skill": "Problem Solving, Decomposition & Planning",
+      "learn": "<p>Big problems feel scary only when we try to solve everything at once! In <b>Let’s Build Solutions</b>, we use a 4-step plan:</p><p><b>1. Understand</b> what the problem is.<br><b>2. Break it down (Decomposition)</b> into small, easy tasks.<br><b>3. Plan the steps</b> in the right order.<br><b>4. Test & Improve</b> if something does not work!</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "classify",
+          "q": "Decide whether each everyday task is a Simple problem (one quick clear path) or a Difficult problem (many choices or feelings).",
+          "items": [
+            ["a. Tying your shoelaces before going outside.", "S"],
+            ["b. Planning a surprise birthday party for 20 friends.", "D"],
+            ["c. Pouring a glass of water when you are thirsty.", "S"],
+            ["d. Helping two friends agree on which game to play.", "D"]
+          ],
+          "hint": "Simple tasks have one clear routine. Difficult tasks need planning, choices, or teamwork.",
+          "s": [
+            "Tying shoelaces (a) and pouring water (c) are quick, single-person routines → Simple.",
+            "Planning a big party (b) and solving a disagreement (d) involve many people and choices → Difficult."
+          ]
+        },
+        {
+          "n": "2",
+          "t": "order",
+          "q": "Your desk is super messy! Put these steps in order to clean it using decomposition.",
+          "items": [
+            "Put all pencils and crayons back into the pencil box.",
+            "Stack notebooks and textbooks neatly on the shelf.",
+            "Throw scrap paper bits into the dustbin.",
+            "Wipe the clean desk surface with a cloth."
+          ],
+          "a": [0, 1, 2, 3],
+          "hint": "Group similar items first, clear trash, and wipe the desk last once it is empty!",
+          "s": [
+            "First sort stationery into the pencil box and stack books on the shelf.",
+            "Next clear away scrap paper into the dustbin.",
+            "Finally, wipe the empty desk clean!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "choice",
+          "q": "Riya wants to build a model rocket for her school project, but it feels too big. What is the smartest first step?",
+          "o": [
+            "Break it into small parts: body tube, nose cone, fins, and painting",
+            "Give up because it has too many pieces",
+            "Paint the table before making the rocket",
+            "Glue everything together without checking the instructions"
+          ],
+          "a": 0,
+          "hint": "Remember decomposition: split a big goal into smaller parts!",
+          "s": [
+            "Breaking a big project into small pieces makes each piece easy to build.",
+            "Body tube, nose cone, fins, and painting can each be done one at a time.",
+            "Answer: Break it into small parts!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "icon": "💻",
+      "title": "Journey of Coding",
+      "skill": "Algorithms, Sequencing & Debugging",
+      "learn": "<p>Computers are fast, but they cannot guess what you mean! They need exact, step-by-step instructions called an <b>Algorithm</b>. Writing instructions in a language a computer understands is called <b>Coding</b>.</p><h3>Important Coding Words</h3><p><b>• Sequence:</b> Doing steps in the exact right order.<br><b>• Bug:</b> A mistake in your instructions.<br><b>• Debugging:</b> Finding and fixing a bug!</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "order",
+          "q": "Help Robo-Pup plant a seed! Tap the coding steps in the exact right order.",
+          "items": [
+            "Dig a small hole in the soil.",
+            "Drop the seed into the hole.",
+            "Cover the seed gently with soil.",
+            "Water the soil so the seed can grow."
+          ],
+          "a": [0, 1, 2, 3],
+          "hint": "Think: can you water or cover the seed before digging the hole?",
+          "s": [
+            "1. Dig a hole first.",
+            "2. Drop the seed inside.",
+            "3. Cover it with soil.",
+            "4. Water the soil last!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "choice",
+          "q": "Mia wrote code for a robot to walk to a chair, but the robot walked into a wall instead! Fixing that mistake in the code is called:",
+          "o": ["Debugging", "Drawing", "Sleeping", "Printing"],
+          "a": 0,
+          "hint": "A mistake in code is called a 'bug'. What do we call fixing it?",
+          "s": [
+            "In coding, a mistake is called a bug.",
+            "Finding and fixing the mistake is called Debugging!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "number",
+          "q": "A robot follows this loop: 'Repeat 4 times: Take 3 steps forward.' How many steps does the robot take in total?",
+          "a": 12,
+          "hint": "Add 3 steps, four times: 3 + 3 + 3 + 3.",
+          "s": [
+            "Each round of the loop moves the robot 3 steps.",
+            "Repeating 4 times means 4 × 3 = 12 steps in total!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "icon": "🐱",
+      "title": "Let’s Code with Scratch",
+      "skill": "Sprites, Stage & Basic Scratch Blocks",
+      "learn": "<p><b>Scratch</b> is a fun block-coding playground where you snap colourful puzzle blocks together to make stories, animations, and games!</p><h3>Meet the Scratch Screen</h3><p><b>• Sprite:</b> A character or object (like the orange Scratch Cat) that follows your code.<br><b>• Stage:</b> The background screen where your sprite performs.<br><b>• Green Flag (🏁):</b> The button that starts your program!</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "choice",
+          "q": "In Scratch, what do we call the characters or objects (like the cat, a ball, or a rocket) that move and talk on the screen?",
+          "o": ["Sprites", "Keyboards", "Folders", "Printers"],
+          "a": 0,
+          "hint": "It starts with 'S' and rhymes with 'kites'!",
+          "s": [
+            "In Scratch, every character or object on the Stage is called a Sprite.",
+            "You can code each sprite with its own blocks!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "choice",
+          "q": "Which block category in Scratch has the 'move 10 steps' and 'turn 15 degrees' blocks?",
+          "o": ["Motion (Blue)", "Sound (Pink)", "Looks (Purple)", "Control (Orange)"],
+          "a": 0,
+          "hint": "Moving and turning are types of motion!",
+          "s": [
+            "Blue Motion blocks control where a sprite moves, turns, or glides on the Stage.",
+            "Answer: Motion (Blue)!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "order",
+          "q": "Arrange these Scratch blocks from top to bottom so the Cat starts on Green Flag, walks forward, and says 'Hi!'.",
+          "items": [
+            "when 🏁 clicked",
+            "move 20 steps",
+            "say [Hi!] for 2 seconds"
+          ],
+          "a": [0, 1, 2],
+          "hint": "Every Scratch script needs an Event hat block at the very top!",
+          "s": [
+            "1. 'when 🏁 clicked' goes at the top to start the script.",
+            "2. 'move 20 steps' makes the sprite walk forward.",
+            "3. 'say [Hi!] for 2 seconds' shows the speech bubble!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "icon": "🎮",
+      "title": "More Fun with Scratch",
+      "skill": "Loops, Costumes, Sounds & Events",
+      "learn": "<p>Ready to level up in Scratch? You can combine <b>Looks</b>, <b>Sound</b>, and <b>Control</b> blocks to bring your sprites to life!</p><h3>Cool Upgrade Blocks</h3><p><b>• next costume:</b> Switches a sprite's picture so it looks like it is walking or dancing!<br><b>• play sound [Meow]:</b> Adds fun sound effects.<br><b>• repeat (n):</b> Runs the blocks inside it again and again without rewriting them.</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "choice",
+          "q": "You want your Scratch Cat's legs to look like they are walking across the screen. Which Looks block helps you switch between its two walking pictures?",
+          "o": ["next costume", "hide", "stop all", "play sound Meow"],
+          "a": 0,
+          "hint": "Each sprite can wear different outfits or poses called costumes!",
+          "s": [
+            "Switching between Sprite poses is done with 'next costume'.",
+            "When combined with 'move' inside a loop, the sprite looks like it is really walking!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "number",
+          "q": "Look at this Scratch loop:\nrepeat 5 { move 10 steps }\nHow many total steps does the sprite move?",
+          "a": 50,
+          "hint": "Multiply 5 times 10 steps!",
+          "s": [
+            "The loop runs 'move 10 steps' 5 times.",
+            "5 × 10 = 50 steps in total!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "choice",
+          "q": "Which block lets a player make a Scratch character jump whenever they press the Spacebar?",
+          "o": [
+            "when [space] key pressed",
+            "say [Jump!]",
+            "clear graphic effects",
+            "wait 1 seconds"
+          ],
+          "a": 0,
+          "hint": "Look for the Events block that listens for a keyboard key!",
+          "s": [
+            "'when [space] key pressed' is an Event block that triggers whenever the player taps the Spacebar.",
+            "Answer: when [space] key pressed!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "icon": "🤖",
+      "title": "Amazing World of AI",
+      "skill": "Artificial Intelligence Basics & Everyday AI",
+      "learn": "<p><b>Artificial Intelligence (AI)</b> means teaching computers and smart machines to learn from examples, spot patterns, and help people make decisions—almost like a smart helper!</p><h3>AI vs Normal Machines</h3><p>A normal toaster only heats bread when you press a lever. An <b>AI machine</b> can learn—like a voice assistant answering your question, or a map app finding the fastest road around traffic!</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "choice",
+          "q": "Which of these is an example of Artificial Intelligence (AI) in daily life?",
+          "o": [
+            "A smart speaker answering 'What is the weather today?'",
+            "A wooden pencil",
+            "A pair of metal scissors",
+            "A paper notebook"
+          ],
+          "a": 0,
+          "hint": "Which item understands your voice and thinks up an answer?",
+          "s": [
+            "A pencil, scissors, and notebook are everyday tools—they cannot listen or learn.",
+            "A smart speaker uses AI to understand speech and answer questions!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "choice",
+          "q": "How does an AI learn to tell the difference between a cat photo and a dog photo?",
+          "o": [
+            "By studying thousands of example cat and dog photos",
+            "By eating cat food",
+            "By guessing randomly with its eyes closed",
+            "By asking a toaster"
+          ],
+          "a": 0,
+          "hint": "Just like students learn by practicing examples, AI learns from lots of data!",
+          "s": [
+            "AI learns by looking at many labeled examples (training data).",
+            "After seeing thousands of cats and dogs, it learns patterns like pointy ears or whiskers!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "choice",
+          "q": "When a video app suggests cartoons you might enjoy next based on what you watched earlier, what is helping it?",
+          "o": ["AI Recommendation System", "A Paint Brush", "A Printer", "A Calculator"],
+          "a": 0,
+          "hint": "It spots patterns in what you like and recommends similar shows!",
+          "s": [
+            "AI recommendation systems notice patterns in what you watch and suggest similar cartoons.",
+            "Answer: AI Recommendation System!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "icon": "👁️",
+      "title": "How AI Sees and Hears",
+      "skill": "Computer Vision & Speech Recognition",
+      "learn": "<p>Humans use eyes to see and ears to hear. AI uses cameras and microphones to do the same thing!</p><h3>Two AI Senses</h3><p><b>• How AI Sees (Computer Vision):</b> AI breaks a picture into tiny coloured squares called <b>pixels</b> and looks for shapes, edges, and colours.<br><b>• How AI Hears (Speech Recognition):</b> AI listens to sound waves from a microphone and matches them to words!</p>",
+      "questions": [
+        {
+          "n": "1",
+          "t": "choice",
+          "q": "What does AI use to 'see' objects like stop signs, faces, or apples in a photo?",
+          "o": ["Computer Vision", "A Washing Machine", "A Loudspeaker", "A Ruler"],
+          "a": 0,
+          "hint": "The word 'Vision' means seeing!",
+          "s": [
+            "Computer Vision is the AI skill that helps computers understand images and videos.",
+            "Self-driving cars use Computer Vision to spot traffic lights and pedestrians!"
+          ]
+        },
+        {
+          "n": "2",
+          "t": "choice",
+          "q": "When you speak into a tablet and your voice turns into typed words on the screen, which AI sense is working?",
+          "o": ["Speech Recognition (Hearing)", "3D Printing", "Paper Folding", "Magnetism"],
+          "a": 0,
+          "hint": "The AI is listening to your speech and recognizing the words.",
+          "s": [
+            "Speech Recognition turns spoken sound waves into written text.",
+            "Answer: Speech Recognition (Hearing)!"
+          ]
+        },
+        {
+          "n": "3",
+          "t": "order",
+          "q": "Put the steps in order to show how AI learns to recognize a smiling face in photos.",
+          "items": [
+            "Collect lots of photos of smiling faces and non-smiling faces.",
+            "Label each photo as 'Smile' or 'No Smile'.",
+            "Train the AI model so it learns the pattern of a smile.",
+            "Test the AI on a brand-new photo to see if it spots the smile!"
+          ],
+          "a": [0, 1, 2, 3],
+          "hint": "Collect data -> Label it -> Train the AI -> Test it on a new photo!",
+          "s": [
+            "1. Collect example photos first.",
+            "2. Label them so the AI knows which ones are smiles.",
+            "3. Train the AI on those labeled examples.",
+            "4. Test the AI on a new photo!"
           ]
         }
       ]
