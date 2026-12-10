@@ -193,9 +193,27 @@ button.eh-pill{cursor:pointer}button.eh-pill:hover{border-color:var(--blue)}
 .eh-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .eh-mini-bar{width:64px;height:6px;border-radius:99px;background:var(--bd);overflow:hidden}
 .eh-mini-bar i{display:block;height:100%;background:var(--green);border-radius:99px}
-.eh-tag{padding:4px 12px;border-radius:99px;font:700 12px var(--d);background:var(--bd);color:var(--mu);white-space:nowrap}
+.eh-tag{padding:4px 12px;border-radius:99px;font:700 12px var(--d);background:var(--bd);color:var(--mu);white-space:nowrap;border:0}
+button.eh-tag{cursor:pointer}
 .eh-tag.ok{background:var(--green);color:#fff}
-@media (max-width:600px){.eh-dots-line,.eh-mini-bar{display:none}.eh-row{padding:12px 14px;gap:10px}.eh-meta h3{font-size:15px}}
+.eh-ch-item{border-bottom:1px dashed var(--bd)}
+.eh-ch-item:last-child{border-bottom:0}
+.eh-ch-item .eh-row{border-bottom:0}
+.eh-acc-btn{padding:5px 11px;border-radius:99px;border:1.5px solid var(--bd);background:var(--bg);color:var(--fg);font:700 12px var(--d);display:inline-flex;align-items:center;gap:4px;cursor:pointer;transition:border-color .15s,background .15s;white-space:nowrap}
+.eh-acc-btn:hover{border-color:var(--blue)}
+.eh-acc-btn i{font-style:normal;display:inline-block;transition:transform .22s ease}
+.eh-ch-item.open .eh-acc-btn{border-color:var(--blue);background:rgba(66,169,234,.12);color:var(--blue)}
+.eh-ch-item.open .eh-acc-btn i{transform:rotate(180deg)}
+.eh-topics{display:grid;grid-template-rows:0fr;transition:grid-template-rows .24s ease}
+.eh-ch-item.open .eh-topics{grid-template-rows:1fr}
+.eh-topics-in{overflow:hidden}
+.eh-topics-box{margin:0 18px 14px 68px;padding:12px 16px;border-radius:14px;background:var(--bg2);border:1px solid var(--bd)}
+.eh-topics-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 12px var(--d);color:var(--mu);margin-bottom:8px}
+.eh-tlist{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+.eh-tlist li{display:flex;align-items:flex-start;gap:9px;font-size:14px;line-height:1.45;color:var(--fg)}
+.eh-tlist li::before{content:'';width:7px;height:7px;margin-top:7px;border-radius:50%;background:var(--blue);flex-shrink:0}
+.eh-ch-item.soon .eh-row{opacity:.72}
+@media (max-width:600px){.eh-dots-line,.eh-mini-bar{display:none}.eh-row{padding:12px 14px;gap:10px}.eh-meta h3{font-size:15px}.eh-topics-box{margin:0 12px 12px 14px;padding:10px 12px}}
 .eh-page{background:var(--card);border:1px solid var(--bd);border-radius:26px;padding:clamp(16px,4vw,28px);box-shadow:0 20px 50px -20px rgba(20,30,100,.2)}
 .eh-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .eh-tabs button{padding:9px 18px;border-radius:14px;border:2px solid var(--bd);background:var(--bg);color:var(--fg);font:700 15px var(--d)}
@@ -502,8 +520,8 @@ button.eh-pill{cursor:pointer}button.eh-pill:hover{border-color:var(--blue)}
 
   var SECTIONS=[
     {cls:'s1',spine:'#22aa4a',icon:'/assets/icons/sec-12.webp',title:'Section 1 • Classes 1 & 2',sub:'Foundational Thinkers',items:[
-      {id:1,ok:true,ico:'/assets/icons/class-1.webp',d:'Ch 1 Live • Play & Learn'},
-      {id:2,ok:true,ico:'/assets/icons/class-2.webp',d:'Ch 1 Live • World of Machines'}
+      {id:1,ok:true,ico:'/assets/icons/class-1.webp',d:'10 Chapters • Ch 1 & 2 Live'},
+      {id:2,ok:false,ico:'/assets/icons/class-2.webp',d:'Curriculum coming soon'}
     ]},
     {cls:'s2',spine:'#3157b8',icon:'/assets/icons/sec-345.webp',title:'Section 2 • Classes 3, 4 & 5',sub:'The Problem-Solving Lab',items:[
       {id:3,ok:true,ico:'/assets/icons/class-3.webp',d:'10 Chapters • 99 Puzzles'},
@@ -587,8 +605,14 @@ button.eh-pill{cursor:pointer}button.eh-pill:hover{border-color:var(--blue)}
       var rows=d.chapters.map(function(ch,i){
         var ready=!ch.comingSoon&&ch.questions&&ch.questions.length;
         var done=0;if(ready)for(var j=0;j<ch.questions.length;j++)if(progData[qk(cls,ch.id,j)]&&progData[qk(cls,ch.id,j)].done)done++;
-        var num=(ch.id<10?'0':'')+ch.id;
+        var num=ch.badge||(ch.id<10?'0'+ch.id:String(ch.id));
         var pct=ready?(done/ch.questions.length*100):0;
+        if(ch.topics&&ch.topics.length){
+          var tItems=ch.topics.map(function(tp){return '<li>'+tp+'</li>'}).join('');
+          var mainAct=ready?'data-eh="open-ch" data-i="'+i+'"':'data-eh="toggle-toc"';
+          var rightBtn=ready?'<span class="eh-mini-bar"><i style="width:'+pct+'%"></i></span><button type="button" class="eh-tag ok" data-eh="open-ch" data-i="'+i+'">Open ›</button>':'<span class="eh-tag">Coming soon</span>';
+          return '<div class="eh-ch-item'+(ready?'':' soon')+'"><div class="eh-row '+(ready?'ok':'')+'" style="cursor:pointer" '+mainAct+'><span class="eh-idx">'+num+'</span><div class="eh-meta"><h3>'+(ch.icon||'📘')+' '+ch.title+'</h3><small>'+(ready?done+' of '+ch.questions.length+' solved':ch.topics.length+' topics • Curriculum coming soon')+'</small></div><span class="eh-dots-line" aria-hidden="true"></span><span class="eh-right"><button type="button" class="eh-acc-btn" data-eh="toggle-toc" aria-expanded="false">Topics <i>▾</i></button>'+rightBtn+'</span></div><div class="eh-topics"><div class="eh-topics-in"><div class="eh-topics-box"><div class="eh-topics-head"><span>Topics inside this chapter</span></div><ul class="eh-tlist">'+tItems+'</ul></div></div></div></div>';
+        }
         return '<button class="eh-row '+(ready?'ok':'')+'" '+(ready?'data-eh="open-ch" data-i="'+i+'"':'disabled')+'><span class="eh-idx">'+num+'</span><div class="eh-meta"><h3>'+(ch.icon||'📘')+' '+ch.title+'</h3><small>'+(ready?done+' of '+ch.questions.length+' solved':'Curriculum coming soon')+'</small></div><span class="eh-dots-line" aria-hidden="true"></span><span class="eh-right">'+(ready?'<span class="eh-mini-bar"><i style="width:'+pct+'%"></i></span><span class="eh-tag ok">Open ›</span>':'<span class="eh-tag">Coming soon</span>')+'</span></button>';
       }).join('');
       root.innerHTML=topHTML(d.title+' <span>Chapters</span>','cls')+'<div class="eh-page"><p style="color:var(--mu);margin:0 0 8px">'+d.subtitle+'</p><div class="eh-toc"><div class="eh-toc-head"><span>Table of Contents</span><span>Progress</span></div>'+rows+'</div></div>';
@@ -964,6 +988,11 @@ button.eh-pill{cursor:pointer}button.eh-pill:hover{border-color:var(--blue)}
     if(a==='home')return closeHub();
     if(a==='cls')return renderClasses();
     if(a==='chaps')return renderChapters(+b.dataset.cls||E.cls);
+    if(a==='toggle-toc'){
+      var item=b.closest('.eh-ch-item');
+      if(item){var on=item.classList.toggle('open');var ab=item.querySelector('.eh-acc-btn');if(ab)ab.setAttribute('aria-expanded',on?'true':'false');beep(500,.04)}
+      return;
+    }
     if(a==='open-ch'){E.chIdx=+b.dataset.i;var ch0=cache[E.cls].chapters[E.chIdx];E.tab=(ch0.story?'learn':'practice');E.qi=0;E.q={};return renderBook()}
     if(a==='tab'){E.tab=b.dataset.tab;return renderBook()}
     if(a==='q'){E.qi=+b.dataset.i;E.q={};return renderBook()}
