@@ -2465,43 +2465,2697 @@
       "id": 3,
       "icon": "🤖",
       "title": "Functions Of A Computer",
+      "skill": "Smart Helper, Types of Computers, Functions & Smart Habits",
+      "story": "<div class=\"eh-story\"><div class=\"eh-st-card eh-st-hero\"><img src=\"/assets/c1-ch3/hero-functions.webp\" alt=\"Child and robot using computer\"><div><h4>Our Smart Helper: Computer!</h4><p style=\"margin:6px 0 0;line-height:1.5\">Most machines can only do one thing (a fan only blows air). A computer is a <b>Smart Machine</b> because it can do many different jobs very quickly at the same time — <b>Draw</b> pictures, <b>Write</b> stories, <b>Play</b> games, <b>Learn</b> from videos, and <b>Listen</b> to music!</p></div></div><div class=\"eh-st-card\"><h4>💻 Types Of Computers</h4><p style=\"margin:0;color:var(--mu)\">Computers come in different sizes and shapes:</p><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c2/computer-desk.webp\" alt=\"Desktop\"><b>Desktop</b><small>Stays on a table; needs electricity to run.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/laptop-blue.webp\" alt=\"Laptop\"><b>Laptop</b><small>Smaller &amp; lighter; fits on your lap and runs on battery.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch3/tablet.webp\" alt=\"Tablet\"><b>Tablet</b><small>Smaller than a laptop; hold in your hands with a battery.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/smartphone.webp\" alt=\"Smartphone\"><b>Smartphone</b><small>A mobile phone that works like a tiny computer in our hand.</small></div></div></div><div class=\"eh-st-card\"><h4>⚡ Functions Of A Computer</h4><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch3/hero-functions.webp\" alt=\"Draw and Type\"><b>Draw, Type &amp; Print</b><small>Draw &amp; color pictures, and type, store &amp; print letters.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/calc-gray.webp\" alt=\"Calculations\"><b>Fast Calculations</b><small>Does math quickly without any mistakes!</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/music-sys.webp\" alt=\"Movies and Music\"><b>Movies &amp; Music</b><small>Shows cartoon movies and plays your favorite songs.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/kids-gaming.webp\" alt=\"Games and Messages\"><b>Games, E-mail &amp; Maps</b><small>Plays games, sends e-mails, buys gifts &amp; shows travel routes!</small></div></div></div><div class=\"eh-st-card\"><h4>🚫 What Computer Cannot Do &amp; Let’s Discover!</h4><div class=\"eh-st-grid\" style=\"grid-template-columns:repeat(auto-fit,minmax(220px,1fr))\"><div class=\"eh-st-mini\"><img src=\"/assets/c2/comp-says.webp\" alt=\"Computer limits\" style=\"width:110px;height:96px\"><b>What It Cannot Do</b><small>Cannot think on its own, feel happy/sad/angry, eat or drink, smell or taste, or work without electricity.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch3/charles-babbage.webp\" alt=\"Charles Babbage\" style=\"width:110px;height:96px\"><b>Charles Babbage</b><small>Charles Babbage is known as the <b>Father of Computers</b>!</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch3/playground.webp\" alt=\"Playground and Lab Care\" style=\"width:120px;height:96px\"><b>Play Outdoors &amp; Care</b><small>Play outdoors to stay active, handle computers with care, and never pull wires!</small></div></div></div></div>",
+      "questions": [
+        {
+          "n": "1",
+          "type": "tap-grid",
+          "badge": "✓",
+          "cols": 3,
+          "q": "Boot Up! Help the frog jump across the sea to the island by tapping the 5 stones that show qualities of a computer.",
+          "cards": [
+            {
+              "img": "/assets/c1-ch3/frog-island.webp",
+              "label": "I Need Lunch Break",
+              "ok": false
+            },
+            {
+              "img": "/assets/c2/comp-says.webp",
+              "label": "I Follow Your Instructions",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "label": "I am Man Made Machine",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1/robot.webp",
+              "label": "I Have Large Memory",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "I Get Tired",
+              "ok": false
+            },
+            {
+              "img": "/assets/c2/calc-gray.webp",
+              "label": "I Work Very Fast",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/fan-blue.webp",
+              "label": "I Need Electricity",
+              "ok": true
+            }
+          ],
+          "okMsg": "🐸 Hop, hop, hooray! The frog reached the island on all 5 computer stones!",
+          "hints": [
+            "Computers do NOT eat lunch and do NOT get tired like humans!",
+            "Tap the 5 computer qualities: Follow Instructions, Man Made Machine, Large Memory, Work Very Fast, and Need Electricity."
+          ],
+          "steps": [
+            {
+              "t": "Skip 'I Need Lunch Break' and 'I Get Tired' — tap the other 5 stones!"
+            }
+          ]
+        },
+        {
+          "n": "2",
+          "type": "pic-choice",
+          "q": "Our Smart Helper! Most machines can only do one thing, but a computer is a Smart Machine. What smart thing can a computer do?",
+          "options": [
+            {
+              "img": "/assets/c1-ch3/hero-functions.webp",
+              "label": "Do Many Different Jobs Quickly",
+              "sub": "Draw, write, play games, learn & play music"
+            },
+            {
+              "img": "/assets/c2/fan-blue.webp",
+              "label": "Only Blow Cool Air",
+              "sub": "A fan only does one job"
+            },
+            {
+              "img": "/assets/c2/washer.webp",
+              "label": "Wash Dirty Clothes",
+              "sub": "A washing machine only washes clothes"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🌟 Yes! A computer can draw, write, play, learn, and play music very quickly!",
+          "hints": [
+            "A fan only blows air, but a computer can do many different jobs at the same time."
+          ],
+          "steps": [
+            {
+              "t": "A computer is a Smart Machine because it can do many jobs quickly (Draw, Write, Play, Learn, Listen)."
+            }
+          ]
+        },
+        {
+          "n": "3",
+          "type": "pic-classify",
+          "q": "Now It’s Your Turn! Look at the 5 devices students use and pick Desktop (D), Laptop (L), Tablet (T), or Mobile Phone (M).",
+          "cards": [
+            {
+              "img": "/assets/c2/laptop-blue.webp",
+              "label": "1. Girl with laptop on lap",
+              "opts": [
+                "D — Desktop",
+                "L — Laptop",
+                "T — Tablet",
+                "M — Mobile Phone"
+              ],
+              "a": 1
+            },
+            {
+              "img": "/assets/c1-ch3/tablet.webp",
+              "label": "2. Boy holding tablet in hands",
+              "opts": [
+                "D — Desktop",
+                "L — Laptop",
+                "T — Tablet",
+                "M — Mobile Phone"
+              ],
+              "a": 2
+            },
+            {
+              "img": "/assets/c1/laptop.webp",
+              "label": "3. Girl typing on laptop at desk",
+              "opts": [
+                "D — Desktop",
+                "L — Laptop",
+                "T — Tablet",
+                "M — Mobile Phone"
+              ],
+              "a": 1
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "label": "4. Boy using desktop monitor",
+              "opts": [
+                "D — Desktop",
+                "L — Laptop",
+                "T — Tablet",
+                "M — Mobile Phone"
+              ],
+              "a": 0
+            },
+            {
+              "img": "/assets/c2/smartphone.webp",
+              "label": "5. Girl holding mobile phone",
+              "opts": [
+                "D — Desktop",
+                "L — Laptop",
+                "T — Tablet",
+                "M — Mobile Phone"
+              ],
+              "a": 3
+            }
+          ],
+          "okMsg": "💻 Awesome! L, T, L, D, M — you spotted every single computer type!",
+          "hints": [
+            "In order from 1 to 5: Laptop (L), Tablet (T), Laptop (L), Desktop (D), and Mobile Phone (M)."
+          ],
+          "steps": [
+            {
+              "t": "1: L (Laptop), 2: T (Tablet), 3: L (Laptop), 4: D (Desktop), 5: M (Mobile Phone)."
+            }
+          ]
+        },
+        {
+          "n": "4",
+          "type": "word-blanks",
+          "q": "Now It’s Your Turn (Creativity)! Finish the sentence about why you are special compared to a computer:",
+          "items": [
+            {
+              "parts": [
+                "I am better than a computer at ",
+                " because ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "making friends",
+                    "doing 1000 sums in 1 second"
+                  ],
+                  "a": 0
+                },
+                {
+                  "opts": [
+                    "I can play and help others",
+                    "I need electricity to work"
+                  ],
+                  "a": 0
+                }
+              ]
+            }
+          ],
+          "okMsg": "💖 Wonderful! Computers cannot feel or make real friends, but humans can!",
+          "hints": [
+            "Computers have no feelings! Humans can make friends, play, and help others."
+          ],
+          "steps": [
+            {
+              "t": "I am better than a computer at making friends because I can play and help others."
+            }
+          ]
+        },
+        {
+          "n": "5",
+          "type": "pic-label",
+          "q": "Show Your Learning (Part A)! Read each clue and name the type of computer.",
+          "cards": [
+            {
+              "img": "/assets/c1-ch3/tablet.webp",
+              "a": "Tablet"
+            },
+            {
+              "img": "/assets/c2/laptop-blue.webp",
+              "a": "Laptop"
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "a": "Desktop"
+            }
+          ],
+          "words": [
+            "Desktop",
+            "Tablet",
+            "Laptop"
+          ],
+          "okMsg": "🏆 Spot on! Tablet (held in hand), Laptop (on your lap), and Desktop (needs electricity on a desk)!",
+          "hints": [
+            "1) Smaller & held in hand = Tablet. 2) Keep on your lap = Laptop. 3) Needs electricity on a table = Desktop."
+          ],
+          "steps": [
+            {
+              "t": "1. Tablet, 2. Laptop, 3. Desktop."
+            }
+          ]
+        },
+        {
+          "n": "6",
+          "type": "tf-cards",
+          "q": "Show Your Learning (Part B)! Tap ✓ YES if the computer can do it, or ✗ NO if it cannot.",
+          "items": [
+            {
+              "text": "1. Computer can play football with you.",
+              "a": false
+            },
+            {
+              "text": "2. Computer can draw pictures.",
+              "a": true,
+              "img": "/assets/c1-ch3/hero-functions.webp"
+            },
+            {
+              "text": "3. Computer can ride on a horse.",
+              "a": false
+            },
+            {
+              "text": "4. Computer can play games with you.",
+              "a": true,
+              "img": "/assets/c2/kids-gaming.webp"
+            },
+            {
+              "text": "5. Computer can help in your homework.",
+              "a": true
+            },
+            {
+              "text": "6. Computer can add numbers.",
+              "a": true,
+              "img": "/assets/c2/calc-gray.webp"
+            },
+            {
+              "text": "7. Computer can swim.",
+              "a": false
+            },
+            {
+              "text": "8. Computer can cook food for you.",
+              "a": false
+            }
+          ],
+          "okMsg": "🎉 8 out of 8! You know what computers can and cannot do!",
+          "hints": [
+            "YES (4): Draw pictures, play games, help in homework, add numbers.",
+            "NO (4): Play football outside, ride a horse, swim, or cook food!"
+          ],
+          "steps": [
+            {
+              "t": "YES: #2, #4, #5, #6.   NO: #1, #3, #7, #8."
+            }
+          ]
+        },
+        {
+          "n": "7",
+          "type": "word-blanks",
+          "q": "Show Your Learning (Part C)! Tap the correct word to form a meaningful statement.",
+          "items": [
+            {
+              "parts": [
+                "Computer ",
+                " makes mistakes."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "always",
+                    "never"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "The speed of the computer is ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "fast",
+                    "slow"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computers have ",
+                " to remember its work."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "wire",
+                    "memory"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer can send ",
+                " to your friends."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "e-mails",
+                    "gifts"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer can play ",
+                " games with you."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "indoor",
+                    "outdoor"
+                  ],
+                  "a": 0
+                }
+              ]
+            }
+          ],
+          "okMsg": "✨ Brilliant! All 5 statements are completely right!",
+          "hints": [
+            "Computers NEVER make mistakes, work FAST, have MEMORY, send E-MAILS, and play INDOOR games!"
+          ],
+          "steps": [
+            {
+              "t": "1. never, 2. fast, 3. memory, 4. e-mails, 5. indoor."
+            }
+          ]
+        },
+        {
+          "n": "8",
+          "type": "word-blanks",
+          "q": "Show Your Learning (Part D)! Fill in the blanks with words from the help box (mistakes, music, print, draw, store).",
+          "items": [
+            {
+              "parts": [
+                "Computer works very fast and never makes ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "draw",
+                    "mistakes",
+                    "music",
+                    "print",
+                    "store"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer can ",
+                " and color pictures."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "draw",
+                    "mistakes",
+                    "music",
+                    "print",
+                    "store"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer can read and ",
+                " words."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "draw",
+                    "mistakes",
+                    "music",
+                    "print",
+                    "store"
+                  ],
+                  "a": 3
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer can ",
+                " and show our working."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "draw",
+                    "mistakes",
+                    "music",
+                    "print",
+                    "store"
+                  ],
+                  "a": 4
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer can play ",
+                " for you."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "draw",
+                    "mistakes",
+                    "music",
+                    "print",
+                    "store"
+                  ],
+                  "a": 2
+                }
+              ]
+            }
+          ],
+          "okMsg": "📝 Super! Mistakes, draw, print, store, and music — every blank is filled right!",
+          "hints": [
+            "Read each sentence carefully: never makes mistakes, draw pictures, print words, store working, play music!"
+          ],
+          "steps": [
+            {
+              "t": "1. mistakes, 2. draw, 3. print, 4. store, 5. music."
+            }
+          ]
+        },
+        {
+          "n": "9",
+          "type": "pic-choice",
+          "q": "Show Your Learning (Part E - 1): Which computer can you carry in your bag?",
+          "options": [
+            {
+              "img": "/assets/c2/laptop-blue.webp",
+              "label": "Laptop",
+              "sub": "Small, light & easy to carry in your bag"
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "label": "Desktop",
+              "sub": "Heavy & stays on a table"
+            },
+            {
+              "img": "/assets/c1/tv.webp",
+              "label": "Television",
+              "sub": "Stays mounted on a stand or wall"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🎒 Right! You can carry a Laptop in your bag!",
+          "hints": [
+            "A Desktop stays on a table, while a Laptop is light and portable."
+          ],
+          "steps": [
+            {
+              "t": "Answer: Laptop."
+            }
+          ]
+        },
+        {
+          "n": "10",
+          "type": "pic-choice",
+          "q": "Show Your Learning (Part E - 2): A small computer in your hand.",
+          "options": [
+            {
+              "img": "/assets/c1-ch3/tablet.webp",
+              "label": "Tablet",
+              "sub": "Smaller than a laptop — held right in your hand"
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "label": "Desktop",
+              "sub": "Sits on a desk"
+            },
+            {
+              "img": "/assets/c2/washer.webp",
+              "label": "Washing Machine",
+              "sub": "Washes clothes at home"
+            }
+          ],
+          "a": 0,
+          "okMsg": "📱 Great! A Tablet is a small computer you can hold in your hand!",
+          "hints": [
+            "Which computer is smaller than a laptop and fits in your hands?"
+          ],
+          "steps": [
+            {
+              "t": "Answer: Tablet."
+            }
+          ]
+        },
+        {
+          "n": "11",
+          "type": "tap-grid",
+          "badge": "✓",
+          "cols": 2,
+          "q": "Show Your Learning (Part E - 3): Tap two real functions of a computer!",
+          "cards": [
+            {
+              "img": "/assets/c1-ch3/hero-functions.webp",
+              "label": "Type and Print letters",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/kids-gaming.webp",
+              "label": "Play Games",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/coffee-maker.webp",
+              "label": "Cook Hot Food",
+              "ok": false
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "Swim in a Pool",
+              "ok": false
+            }
+          ],
+          "okMsg": "🖨️🎮 Yes! Typing & printing letters and playing games are computer functions!",
+          "hints": [
+            "Computers cannot cook food or swim!"
+          ],
+          "steps": [
+            {
+              "t": "Two functions: Type and Print letters, and Play Games."
+            }
+          ]
+        },
+        {
+          "n": "12",
+          "type": "word-blanks",
+          "q": "Decode The Code! Laptop number codes: Blue-Yellow = 5, Red-Orange = 4, Green-White = 3, Orange-Yellow = 6, Red-White = 2, Silver-Blue = 1. Solve the 4 sums!",
+          "items": [
+            {
+              "parts": [
+                "Orange-Yellow (6) + Red-Orange (4) = ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "9",
+                    "10",
+                    "11"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Green-White (3) + Red-White (2) = ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "4",
+                    "5",
+                    "6"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Silver-Blue (1) + Green-White (3) = ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "3",
+                    "4",
+                    "5"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Orange-Yellow (6) + Blue-Yellow (5) = ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "10",
+                    "11",
+                    "12"
+                  ],
+                  "a": 1
+                }
+              ]
+            }
+          ],
+          "okMsg": "🔢 Math Genius! 10, 5, 4, and 11 — you decoded every laptop sum!",
+          "hints": [
+            "Add the number code for each laptop carefully: 6+4=10, 3+2=5, 1+3=4, 6+5=11."
+          ],
+          "steps": [
+            {
+              "t": "6 + 4 = 10   |   3 + 2 = 5   |   1 + 3 = 4   |   6 + 5 = 11."
+            }
+          ]
+        },
+        {
+          "n": "13",
+          "type": "tap-grid",
+          "badge": "✓",
+          "cols": 3,
+          "q": "Subject Connect (Life Skills): Playing on a computer too long hurts eyes & posture! Tap the 4 advantages of playing in the playground.",
+          "cards": [
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "You make friends.",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "You feel happy.",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/kid-at-pc.webp",
+              "label": "You feel lazy.",
+              "ok": false
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "You feel active.",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "You stay healthy.",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/lab-kid-food.webp",
+              "label": "You put on weight.",
+              "ok": false
+            }
+          ],
+          "okMsg": "🏃‍♀️🌳 Healthy Champ! Outdoor play helps you make friends, feel happy, stay active & healthy!",
+          "hints": [
+            "Skip the unhealthy effects ('You feel lazy' and 'You put on weight')!"
+          ],
+          "steps": [
+            {
+              "t": "Advantages (4): Make friends, feel happy, feel active, stay healthy."
+            }
+          ]
+        },
+        {
+          "n": "14",
+          "type": "tf-cards",
+          "q": "Computer Etiquettes! Tap ✓ Smart Habit or ✗ Not Allowed for each lab rule.",
+          "items": [
+            {
+              "text": "Handle the school computer and other property with care.",
+              "a": true,
+              "img": "/assets/c2/lab-family-pc.webp"
+            },
+            {
+              "text": "Pull wires attached to the computer.",
+              "a": false
+            },
+            {
+              "text": "Take breaks and play outdoors to keep eyes & posture healthy.",
+              "a": true,
+              "img": "/assets/c1-ch3/playground.webp"
+            },
+            {
+              "text": "Sit on the computer for hours without taking a break.",
+              "a": false
+            }
+          ],
+          "okMsg": "🏅 Smart Computer Citizen! You care for computers and your health!",
+          "hints": [
+            "Never pull wires attached to a computer, and always handle school equipment with care."
+          ],
+          "steps": [
+            {
+              "t": "Smart Habits (✓): Handle computers with care & take outdoor breaks. Never pull wires!"
+            }
+          ]
+        }
+      ],
       "pages": "26–35",
       "topics": [
         "Our Smart Helper: Computer",
         "Types of Computers",
         "Functions of a Computer",
         "What Computer cannot do"
-      ],
-      "comingSoon": true
+      ]
     },
     {
       "id": 4,
       "icon": "🏫",
       "title": "Computers Are Everywhere",
+      "skill": "Places Using Computers, Smart Traffic Lights, ATM & Home Smart Devices",
+      "story": "<div class=\"eh-story\"><div class=\"eh-st-card eh-st-hero\"><img src=\"/assets/c1-ch4/hero-everywhere.webp\" alt=\"Computers used in a town\"><div><h4>Computers Are Everywhere!</h4><p style=\"margin:6px 0 0;line-height:1.5\">Computers are super helpers used in almost every place we visit! From <b>Schools</b> and <b>Homes</b> to <b>Offices</b>, <b>Hospitals</b>, <b>Banks</b>, <b>Airports</b>, <b>Malls</b>, and <b>Hotels</b>, computers make work fast and easy.</p></div></div><div class=\"eh-st-card\"><h4>🏫 School, Office &amp; Home</h4><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c2/kid-at-pc.webp\" alt=\"At School\"><b>At School</b><small>Teachers show animated lessons &amp; prepare test papers and report cards; students draw and learn.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/computer-desk.webp\" alt=\"At Office\"><b>At Office</b><small>Type &amp; print letters, keep records safe, and store information for many years.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/lab-family-pc.webp\" alt=\"At Home\"><b>At Home</b><small>Make projects, watch movies, play games, find recipes, shop &amp; learn on the Internet.</small></div></div></div><div class=\"eh-st-card\"><h4>🏥 Hospitals, Banks &amp; Smart Traffic Lights</h4><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch4/hospital-icu.webp\" alt=\"At Hospital\"><b>At Hospital</b><small>Helps doctors learn about sickness &amp; cures, assists in operations, and keeps patient records.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch4/atm-bank.webp\" alt=\"At Bank and ATM\"><b>At Bank &amp; ATM</b><small>Tracks deposits &amp; withdrawals. <b>ATM</b> (Automated Teller Machine) gives cash anytime!</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch4/traffic-light.webp\" alt=\"Smart Traffic Light\"><b>Smart Tech Time</b><small>Traffic lights have a computer inside to change red, yellow, and green lights automatically!</small></div></div></div><div class=\"eh-st-card\"><h4>✈️ Travel, Shopping &amp; Smart Home Devices</h4><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch4/airport-tickets.webp\" alt=\"Airport and Railway\"><b>Railway &amp; Airport</b><small>Reserve train &amp; flight tickets and share arrival or delay updates.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c2/calc-gray.webp\" alt=\"Shops and Hotels\"><b>Shops, Malls &amp; Hotels</b><small>Calculate shopping bills &amp; discount points; book hotel rooms, guest records &amp; food orders.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch4/smart-speaker-alexa.webp\" alt=\"Smart Home Devices\"><b>Smart Home Helpers</b><small><b>Smart TV</b>, <b>Alexa</b>, <b>Microwave Oven</b> &amp; <b>Washing Machine</b> use tiny computers!</small></div></div></div></div>",
+      "questions": [
+        {
+          "n": "1",
+          "type": "tap-grid",
+          "badge": "✓",
+          "cols": 3,
+          "q": "Boot Up! Tap the 2 pictures that show the RIGHT way of caring for ourselves and our computers.",
+          "cards": [
+            {
+              "img": "/assets/c2/lab-kid-food.webp",
+              "label": "Eating & drinking at computer",
+              "ok": false
+            },
+            {
+              "img": "/assets/c2/comp-says.webp",
+              "label": "Sleeping on the computer desk",
+              "ok": false
+            },
+            {
+              "img": "/assets/c2/kid-at-pc.webp",
+              "label": "Sitting straight with headphones",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/laptop-blue.webp",
+              "label": "Sitting properly with laptop",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "Pulling computer wires",
+              "ok": false
+            },
+            {
+              "img": "/assets/c2/kids-gaming.webp",
+              "label": "Lying on tummy with laptop",
+              "ok": false
+            }
+          ],
+          "okMsg": "🌟 Great posture and care! Sitting straight and handling devices gently keeps us and our computers safe!",
+          "hints": [
+            "Eating near a PC, sleeping on the desk, pulling wires, or lying on your tummy are unsafe habits.",
+            "Tap the 2 children sitting upright and using the computer/laptop properly!"
+          ],
+          "steps": [
+            {
+              "t": "Tap 'Sitting straight with headphones' and 'Sitting properly with laptop'."
+            }
+          ]
+        },
+        {
+          "n": "2",
+          "type": "pic-choice",
+          "q": "Creativity! Where might you see a computer doing something interesting like taking food orders?",
+          "options": [
+            {
+              "img": "/assets/c1-ch4/hero-everywhere.webp",
+              "label": "At McDonald’s / Restaurant",
+              "sub": "Taking orders for food"
+            },
+            {
+              "img": "/assets/c1-ch3/frog-island.webp",
+              "label": "Inside a Pond",
+              "sub": "Frogs do not use order screens"
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "On a Playground Slide",
+              "sub": "Slides do not take food orders"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🍔 Yummy! Computers at McDonald’s and restaurants take food orders quickly!",
+          "hints": [
+            "Think about a food place where screens show burgers, fries, and order numbers."
+          ],
+          "steps": [
+            {
+              "t": "Choose 'At McDonald’s / Restaurant — Taking orders for food'."
+            }
+          ]
+        },
+        {
+          "n": "3",
+          "type": "sort-baskets",
+          "q": "School or Office? Sort each computer job into the right place!",
+          "baskets": [
+            "🏫 At School",
+            "🏢 At Office"
+          ],
+          "items": [
+            {
+              "img": "/assets/c2/kid-at-pc.webp",
+              "label": "Show videos & explain lessons",
+              "b": 0
+            },
+            {
+              "img": "/assets/c1-ch3/hero-functions.webp",
+              "label": "Prepare test papers & report cards",
+              "b": 0
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "label": "Type & print office letters",
+              "b": 1
+            },
+            {
+              "img": "/assets/c2/calc-gray.webp",
+              "label": "Keep office records safe for years",
+              "b": 1
+            }
+          ],
+          "okMsg": "🎯 Spot on! Schools use computers for lessons and report cards; offices use them for letters and records.",
+          "hints": [
+            "Lessons and report cards belong to School; office letters and long-term records belong to Office."
+          ],
+          "steps": [
+            {
+              "t": "Sort lessons & report cards into School, and letters & records into Office."
+            }
+          ]
+        },
+        {
+          "n": "4",
+          "type": "pic-choice",
+          "q": "Let’s Discover! What does ATM stand for when we take out cash at a bank?",
+          "options": [
+            {
+              "img": "/assets/c1-ch4/atm-bank.webp",
+              "label": "Automated Teller Machine",
+              "sub": "Lets people withdraw cash anytime"
+            },
+            {
+              "img": "/assets/c2/music-sys.webp",
+              "label": "All Time Music",
+              "sub": "Music systems do not give cash"
+            },
+            {
+              "img": "/assets/c1-ch4/traffic-light.webp",
+              "label": "Automatic Traffic Machine",
+              "sub": "Traffic lights control cars on roads"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🏧 Correct! ATM stands for Automated Teller Machine!",
+          "hints": [
+            "An ATM is the bank machine that gives out cash — Automated Teller Machine."
+          ],
+          "steps": [
+            {
+              "t": "Tap 'Automated Teller Machine'."
+            }
+          ]
+        },
+        {
+          "n": "5",
+          "type": "match-pairs",
+          "q": "Now It’s Your Turn! Tap a computer device on the left, then tap the place where it is used on the right.",
+          "left": [
+            {
+              "img": "/assets/c1-ch4/atm-bank.webp",
+              "label": "ATM Machine",
+              "a": 3
+            },
+            {
+              "img": "/assets/c2/smartphone.webp",
+              "label": "Mobile / Cordless Phone",
+              "a": 2
+            },
+            {
+              "img": "/assets/c2/laptop-blue.webp",
+              "label": "Laptop",
+              "a": 0
+            },
+            {
+              "img": "/assets/c1-ch4/traffic-light.webp",
+              "label": "Traffic Light",
+              "a": 1
+            }
+          ],
+          "right": [
+            {
+              "label": "A. School"
+            },
+            {
+              "label": "B. Road"
+            },
+            {
+              "label": "C. Home"
+            },
+            {
+              "label": "D. Bank"
+            }
+          ],
+          "okMsg": "🔗 Awesome matching! ATM → Bank, Phone → Home, Laptop → School, Traffic Light → Road!",
+          "hints": [
+            "ATM gives cash at a Bank; Traffic Lights control cars on the Road.",
+            "Students use Laptops at School, and Cordless/Mobile Phones are used at Home."
+          ],
+          "steps": [
+            {
+              "t": "Match: ATM → D. Bank, Phone → C. Home, Laptop → A. School, Traffic Light → B. Road."
+            }
+          ]
+        },
+        {
+          "n": "6",
+          "type": "tap-grid",
+          "badge": "✗",
+          "cols": 3,
+          "q": "Now It’s Your Turn! Tap the 2 places where a computer CANNOT be used (marked ✗).",
+          "cards": [
+            {
+              "img": "/assets/c1/tv.webp",
+              "label": "Cinema Hall",
+              "ok": false
+            },
+            {
+              "img": "/assets/c1/schoolbus.webp",
+              "label": "Bus Stop",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1/microwave.webp",
+              "label": "Kitchen",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch4/traffic-light.webp",
+              "label": "Petrol Pump",
+              "ok": false
+            },
+            {
+              "img": "/assets/c1-ch4/airport-tickets.webp",
+              "label": "Metro Station Counter",
+              "ok": false
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "label": "Factory",
+              "ok": false
+            }
+          ],
+          "okMsg": "✗ Well done! Bus Stop and Kitchen are the 2 places marked ✗!",
+          "hints": [
+            "Cinema Halls, Petrol Pumps, Metro Counters, and Factories all use desktop computers!",
+            "Tap the 2 places without computer desks: Bus Stop and Kitchen."
+          ],
+          "steps": [
+            {
+              "t": "Tap 'Bus Stop' and 'Kitchen'."
+            }
+          ]
+        },
+        {
+          "n": "7",
+          "type": "word-blanks",
+          "q": "Show Your Learning (A)! Choose the right place for each job (Part 1):",
+          "items": [
+            {
+              "parts": [
+                "Reserves your tickets for holidays: ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Airports",
+                    "Hospitals",
+                    "Schools"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Prints your report cards: ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Supermarkets",
+                    "Schools",
+                    "Banks"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Calculates your shopping bills: ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Homes",
+                    "Airports",
+                    "Supermarkets"
+                  ],
+                  "a": 2
+                }
+              ]
+            }
+          ],
+          "okMsg": "✈️🏫🛒 Fantastic! Airports reserve tickets, Schools print report cards, and Supermarkets calculate bills!",
+          "hints": [
+            "Holiday flights = Airports; Report cards = Schools; Shopping bills = Supermarkets."
+          ],
+          "steps": [
+            {
+              "t": "Pick Airports, Schools, and Supermarkets."
+            }
+          ]
+        },
+        {
+          "n": "8",
+          "type": "word-blanks",
+          "q": "Show Your Learning (A)! Choose the right place for each job (Part 2):",
+          "items": [
+            {
+              "parts": [
+                "Helps doctors during operations: ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Hospitals",
+                    "Schools",
+                    "Banks"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "To watch videos and play games: ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Banks",
+                    "Homes",
+                    "Airports"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "To take out cash from your bank account with the help of ATM: ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Supermarkets",
+                    "Homes",
+                    "Banks"
+                  ],
+                  "a": 2
+                }
+              ]
+            }
+          ],
+          "okMsg": "🏥🏠🏦 Super! Hospitals help doctors, Homes are for games & videos, and Banks have ATMs for cash!",
+          "hints": [
+            "Doctors work in Hospitals; we relax at Homes; ATMs belong to Banks."
+          ],
+          "steps": [
+            {
+              "t": "Pick Hospitals, Homes, and Banks."
+            }
+          ]
+        },
+        {
+          "n": "9",
+          "type": "word-blanks",
+          "q": "Show Your Learning (B)! Find the missing alphabets to complete each sentence:",
+          "items": [
+            {
+              "parts": [
+                "Computer helps ",
+                " (_ _ _ T _ _ S) in hospitals."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "DOCTORS",
+                    "PILOTS",
+                    "CHEFS"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer types ",
+                " (L _ T _ _ _ _) in offices."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "TICKETS",
+                    "LETTERS",
+                    "NUMBERS"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computers ",
+                " (_ R _ _ _) your report cards."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "PAINT",
+                    "PLAY",
+                    "PRINT"
+                  ],
+                  "a": 2
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer tells us how much ",
+                " (_ O _ _ Y) is in your bank."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "MONEY",
+                    "CANDY",
+                    "WATER"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer reserves our ",
+                " (_ I _ _ _ T _) for the train."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "PAPERS",
+                    "TICKETS",
+                    "BOOKS"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Computer calculates our shopping ",
+                " (_ I _ _ S) in malls."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "GAMES",
+                    "SONGS",
+                    "BILLS"
+                  ],
+                  "a": 2
+                }
+              ]
+            }
+          ],
+          "okMsg": "🔤 Word wizard! DOCTORS, LETTERS, PRINT, MONEY, TICKETS, and BILLS are all complete!",
+          "hints": [
+            "Look at the letter clues: _ _ _ T _ _ S = DOCTORS, L _ T _ _ _ _ = LETTERS, _ R _ _ _ = PRINT.",
+            "_ O _ _ Y = MONEY, _ I _ _ _ T _ = TICKETS, _ I _ _ S = BILLS."
+          ],
+          "steps": [
+            {
+              "t": "Select DOCTORS, LETTERS, PRINT, MONEY, TICKETS, and BILLS."
+            }
+          ]
+        },
+        {
+          "n": "10",
+          "type": "pic-choice",
+          "q": "Show Your Learning (C): 1. What do computers help teachers to do?",
+          "options": [
+            {
+              "img": "/assets/c2/kid-at-pc.webp",
+              "label": "Prepare Question Papers & Report Cards",
+              "sub": "And show videos to explain lessons"
+            },
+            {
+              "img": "/assets/c1/microwave.webp",
+              "label": "Bake Cookies in the Classroom",
+              "sub": "Ovens bake food, not computers"
+            },
+            {
+              "img": "/assets/c1-ch4/traffic-light.webp",
+              "label": "Control Road Traffic Lights",
+              "sub": "Traffic computers work on roads"
+            }
+          ],
+          "a": 0,
+          "okMsg": "👩‍🏫 Yes! Computers help teachers prepare question papers and report cards!",
+          "hints": [
+            "Think about what teachers print for exams and marks."
+          ],
+          "steps": [
+            {
+              "t": "Choose 'Prepare Question Papers & Report Cards'."
+            }
+          ]
+        },
+        {
+          "n": "11",
+          "type": "pic-choice",
+          "q": "Show Your Learning (C): 2. Why do we use a computer at home?",
+          "options": [
+            {
+              "img": "/assets/c2/kids-gaming.webp",
+              "label": "Play Games and Watch Videos",
+              "sub": "Also listen to songs and do homework"
+            },
+            {
+              "img": "/assets/c1-ch4/hospital-icu.webp",
+              "label": "Perform Hospital Operations",
+              "sub": "Operations happen in hospitals"
+            },
+            {
+              "img": "/assets/c1-ch4/atm-bank.webp",
+              "label": "Give Out Bank Cash Notes",
+              "sub": "ATMs at banks give out cash"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🎮🎬 Right! At home we use computers to play games and watch videos!",
+          "hints": [
+            "What fun things do kids do on a computer at home?"
+          ],
+          "steps": [
+            {
+              "t": "Choose 'Play Games and Watch Videos'."
+            }
+          ]
+        },
+        {
+          "n": "12",
+          "type": "pic-choice",
+          "q": "Show Your Learning (C): 3. Are computers used at airports? If yes, what do they do?",
+          "options": [
+            {
+              "img": "/assets/c1-ch4/airport-tickets.webp",
+              "label": "Yes! Reserve Tickets & Check Flight Timings",
+              "sub": "Tells if flights are on time or delayed"
+            },
+            {
+              "img": "/assets/c2/washer.webp",
+              "label": "No, Airports Never Use Computers",
+              "sub": "Wait — airports use computers every day!"
+            },
+            {
+              "img": "/assets/c1/tv.webp",
+              "label": "Only to Wash Airplanes",
+              "sub": "Computers manage tickets and schedules"
+            }
+          ],
+          "a": 0,
+          "okMsg": "✈️ Correct! Yes, airports use computers to reserve tickets and inform about flight timings!",
+          "hints": [
+            "At an airport counter, computers book flight tickets and show flight times."
+          ],
+          "steps": [
+            {
+              "t": "Choose 'Yes! Reserve Tickets & Check Flight Timings'."
+            }
+          ]
+        },
+        {
+          "n": "13",
+          "type": "tap-grid",
+          "badge": "🔍",
+          "cols": 3,
+          "q": "Decode The Code! Using the letters S P H O L A N I E L T B C K F M H, tap the 4 places where computers are used!",
+          "cards": [
+            {
+              "img": "/assets/c2/lab-family-pc.webp",
+              "label": "HOME",
+              "ok": true
+            },
+            {
+              "img": "/assets/c2/kid-at-pc.webp",
+              "label": "SCHOOL",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch3/frog-island.webp",
+              "label": "ISLAND",
+              "ok": false
+            },
+            {
+              "img": "/assets/c2/computer-desk.webp",
+              "label": "OFFICE",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch4/atm-bank.webp",
+              "label": "SHOP",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch3/playground.webp",
+              "label": "PARK",
+              "ok": false
+            }
+          ],
+          "okMsg": "🕵️ Code cracked! HOME, SCHOOL, OFFICE, and SHOP are the 4 places!",
+          "hints": [
+            "Find the 4 real places from the chapter: HOME, SCHOOL, OFFICE, and SHOP."
+          ],
+          "steps": [
+            {
+              "t": "Tap HOME, SCHOOL, OFFICE, and SHOP."
+            }
+          ]
+        },
+        {
+          "n": "14",
+          "type": "pic-label",
+          "q": "Subject Connect (Life Skills): Name these 4 computer-controlled devices used at home!",
+          "cards": [
+            {
+              "img": "/assets/c1/tv.webp",
+              "a": "Smart TV"
+            },
+            {
+              "img": "/assets/c1-ch4/smart-speaker-alexa.webp",
+              "a": "Alexa"
+            },
+            {
+              "img": "/assets/c1/microwave.webp",
+              "a": "Microwave Oven"
+            },
+            {
+              "img": "/assets/c2/washer.webp",
+              "a": "Washing Machine"
+            }
+          ],
+          "words": [
+            "Washing Machine",
+            "Alexa",
+            "Smart TV",
+            "Microwave Oven"
+          ],
+          "okMsg": "🏠🎉 Smart Home Champion! Smart TV, Alexa, Microwave Oven, and Washing Machine all have tiny computers inside!",
+          "hints": [
+            "The glowing speaker is Alexa; the screen is Smart TV; the food warmer is Microwave Oven; the clothes cleaner is Washing Machine."
+          ],
+          "steps": [
+            {
+              "t": "Match Smart TV, Alexa, Microwave Oven, and Washing Machine to their pictures."
+            }
+          ]
+        }
+      ],
       "pages": "36–44",
       "topics": [
         "Understanding the different Places where Computers are used",
         "Schools, Homes, Offices, Hospitals",
         "Banks, Railway Stations & Airports",
         "Shopping Malls, Shops, Hotels"
-      ],
-      "comingSoon": true
+      ]
     },
     {
       "id": 5,
       "icon": "🧩",
       "title": "Parts Of A Computer",
+      "skill": "Main Parts (CPU, Monitor, Keyboard, Mouse), Helping Parts & Smart Habits",
+      "story": "<div class=\"eh-story\"><div class=\"eh-st-card eh-st-hero\"><img src=\"/assets/c2/computer-desk.webp\" alt=\"Desktop computer setup\"><div><h4>Parts Of A Computer!</h4><p style=\"margin:6px 0 0;line-height:1.5\">Just like our human body has eyes, ears, hands, mouth, and a brain, a computer also has <b>Main Parts</b> and <b>Helping Parts</b> that work together as a team!</p></div></div><div class=\"eh-st-card\"><h4>🖥️ Main Parts Of A Computer</h4><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/cpu.webp\" alt=\"System Unit CPU\"><b>System Unit (CPU)</b><small><b>Central Processing Unit</b> — the brain of the computer that thinks, works, and remembers.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/monitor.webp\" alt=\"Monitor VDU\"><b>Monitor (VDU)</b><small><b>Visual Display Unit</b> — looks like a TV and shows everything you type, draw, or watch.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/keyboard.webp\" alt=\"Keyboard\"><b>Keyboard</b><small>Has small buttons called <b>keys</b> to type letters and numbers.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/mouse.webp\" alt=\"Mouse\"><b>Mouse</b><small>Moves on a <b>mouse pad</b> to point, click, select, and draw pictures.</small></div></div></div><div class=\"eh-st-card\"><h4>🎧 Helping Parts Of A Computer</h4><div class=\"eh-st-grid\"><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/printer.webp\" alt=\"Printer\"><b>Printer &amp; Scanner</b><small><b>Printer</b> (Inkjet / Laser) prints onto paper. <b>Scanner</b> copies papers into the computer.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/headphones-mic.webp\" alt=\"Headphones and Speakers\"><b>Speakers &amp; Headphones</b><small><b>Speakers</b> play sound aloud. <b>Headphones with Mic</b> let you listen quietly and record voice.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/pendrive.webp\" alt=\"Pen Drive and DVD\"><b>Pen Drive &amp; DVD</b><small><b>Pen Drive</b> (also works in Smart TV, Music Player, Car Stereo!) &amp; <b>DVD</b> store files, movies &amp; songs.</small></div><div class=\"eh-st-mini\"><img src=\"/assets/c1-ch5/ups.webp\" alt=\"Modem and UPS\"><b>Modem &amp; UPS</b><small><b>Modem</b> connects to the Internet. <b>UPS</b> keeps the computer ON when electricity goes off!</small></div></div></div><div class=\"eh-st-card\"><h4>💡 Smart Habits &amp; Let’s Discover!</h4><p style=\"margin:6px 0 0;line-height:1.5\">Clean your hands before touching the computer, never touch with wet hands, and never pull wires. <b>Christopher Latham Sholes</b> invented the first practical keyboard, and <b>Douglas Engelbart</b> invented the first wooden computer mouse in the 1960s!</p></div></div>",
+      "questions": [
+        {
+          "n": "1",
+          "type": "match-pairs",
+          "q": "Boot Up! Just like a computer, our body is a wonderful machine. Match each body part to its special job!",
+          "left": [
+            {
+              "label": "👀 Eyes",
+              "a": 2
+            },
+            {
+              "label": "👂 Ears",
+              "a": 3
+            },
+            {
+              "label": "🧠 Brain",
+              "a": 0
+            },
+            {
+              "label": "✋ Hands",
+              "a": 1
+            }
+          ],
+          "right": [
+            {
+              "label": "Think and understand"
+            },
+            {
+              "label": "Hold and pick up things"
+            },
+            {
+              "label": "Look at things"
+            },
+            {
+              "label": "Hear sounds"
+            }
+          ],
+          "okMsg": "🌟 Awesome! Eyes look, Ears hear, Brain thinks, and Hands hold things!",
+          "hints": [
+            "Match Eyes → Look, Ears → Hear, Brain → Think, Hands → Hold."
+          ],
+          "steps": [
+            {
+              "t": "Pair each human body part with what it helps us do."
+            }
+          ]
+        },
+        {
+          "n": "2",
+          "type": "word-blanks",
+          "q": "Let’s Practice! Choose the complete full forms of CPU and VDU:",
+          "items": [
+            {
+              "parts": [
+                "CPU stands for ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Central Processing Unit",
+                    "Computer Power Unit",
+                    "Central Print Unit"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "VDU stands for ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Video Data Unit",
+                    "Visual Display Unit",
+                    "Very Deep Unit"
+                  ],
+                  "a": 1
+                }
+              ]
+            }
+          ],
+          "okMsg": "🧠🖥️ Spot on! CPU = Central Processing Unit, VDU = Visual Display Unit!",
+          "hints": [
+            "CPU is the Central Processing Unit; Monitor is the Visual Display Unit (VDU)."
+          ],
+          "steps": [
+            {
+              "t": "Pick Central Processing Unit and Visual Display Unit."
+            }
+          ]
+        },
+        {
+          "n": "3",
+          "type": "pic-label",
+          "q": "Now It’s Your Turn! Name the 4 Main Parts of a computer (Mouse, CPU, Keyboard, Monitor):",
+          "cards": [
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "a": "Mouse"
+            },
+            {
+              "img": "/assets/c1-ch5/cpu.webp",
+              "a": "CPU"
+            },
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "a": "Keyboard"
+            },
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "a": "Monitor"
+            }
+          ],
+          "words": [
+            "Mouse",
+            "CPU",
+            "Keyboard",
+            "Monitor"
+          ],
+          "okMsg": "💻 Fantastic! Mouse, CPU, Keyboard, and Monitor are the 4 main parts!",
+          "hints": [
+            "The tower is the CPU, the screen is the Monitor, the keys are the Keyboard, and the pointer is the Mouse."
+          ],
+          "steps": [
+            {
+              "t": "Match Mouse, CPU, Keyboard, and Monitor to their pictures."
+            }
+          ]
+        },
+        {
+          "n": "4",
+          "type": "match-pairs",
+          "q": "Now It’s Your Turn! Match each computer part with its correct use:",
+          "left": [
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "label": "Monitor",
+              "a": 2
+            },
+            {
+              "img": "/assets/c1-ch5/cpu.webp",
+              "label": "CPU",
+              "a": 3
+            },
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "label": "Keyboard",
+              "a": 1
+            },
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "label": "Mouse",
+              "a": 0
+            }
+          ],
+          "right": [
+            {
+              "label": "a. Helps us to draw pictures"
+            },
+            {
+              "label": "b. Helps us to type letters"
+            },
+            {
+              "label": "c. Shows our drawings"
+            },
+            {
+              "label": "d. Helps computer to think"
+            }
+          ],
+          "okMsg": "🔗 Perfect match! Monitor → c, CPU → d, Keyboard → b, Mouse → a!",
+          "hints": [
+            "Mouse draws pictures, Keyboard types letters, Monitor shows drawings, CPU helps computer think."
+          ],
+          "steps": [
+            {
+              "t": "Pair Monitor → c, CPU → d, Keyboard → b, Mouse → a."
+            }
+          ]
+        },
+        {
+          "n": "5",
+          "type": "match-pairs",
+          "q": "Computational Thinking! Match each computer part with the human body part it works like:",
+          "left": [
+            {
+              "img": "/assets/c1-ch5/cpu.webp",
+              "label": "a. CPU",
+              "a": 2
+            },
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "label": "b. Keyboard",
+              "a": 4
+            },
+            {
+              "img": "/assets/c1-ch5/speakers.webp",
+              "label": "c. Speakers",
+              "a": 3
+            },
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "label": "d. Mouse",
+              "a": 0
+            },
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "label": "e. Monitor",
+              "a": 1
+            }
+          ],
+          "right": [
+            {
+              "label": "☝️ Pointing Finger"
+            },
+            {
+              "label": "👀 Eyes"
+            },
+            {
+              "label": "🧠 Brain"
+            },
+            {
+              "label": "👄 Mouth"
+            },
+            {
+              "label": "🙌 Hands"
+            }
+          ],
+          "okMsg": "🧩 Brilliant! CPU = Brain, Keyboard = Hands, Speakers = Mouth, Mouse = Finger, Monitor = Eyes!",
+          "hints": [
+            "Mouse points like a Finger; Monitor shows like Eyes; CPU thinks like a Brain; Speakers talk like a Mouth; Keyboard types with Hands."
+          ],
+          "steps": [
+            {
+              "t": "Match CPU → Brain, Keyboard → Hands, Speakers → Mouth, Mouse → Finger, Monitor → Eyes."
+            }
+          ]
+        },
+        {
+          "n": "6",
+          "type": "pic-choice",
+          "q": "Show Your Learning (A): 1. We can record our voice with it.",
+          "options": [
+            {
+              "img": "/assets/c1-ch5/headphones-mic.webp",
+              "label": "Headphones with Microphone",
+              "sub": "Lets you talk & record your voice"
+            },
+            {
+              "img": "/assets/c1-ch5/speakers.webp",
+              "label": "Speakers",
+              "sub": "Speakers play sound out loud"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🎙️ Yes! Headphones with a microphone let us talk and record our voice!",
+          "hints": [
+            "Look for the device that has a small microphone attached."
+          ],
+          "steps": [
+            {
+              "t": "Tap Headphones with Microphone."
+            }
+          ]
+        },
+        {
+          "n": "7",
+          "type": "pic-choice",
+          "q": "Show Your Learning (A): 2. It connects the computer to the Internet.",
+          "options": [
+            {
+              "img": "/assets/c1-ch5/printer.webp",
+              "label": "Printer",
+              "sub": "Prints words and pictures onto paper"
+            },
+            {
+              "img": "/assets/c1-ch5/modem.webp",
+              "label": "Modem",
+              "sub": "Connects the computer to the Internet"
+            }
+          ],
+          "a": 1,
+          "okMsg": "🌐 Correct! A Modem connects our computer to the Internet!",
+          "hints": [
+            "A Modem has antennas/lights to connect to the Internet."
+          ],
+          "steps": [
+            {
+              "t": "Tap Modem."
+            }
+          ]
+        },
+        {
+          "n": "8",
+          "type": "pic-choice",
+          "q": "Show Your Learning (A): 3. It is the brain of the computer.",
+          "options": [
+            {
+              "img": "/assets/c1-ch5/speakers.webp",
+              "label": "Speakers",
+              "sub": "Plays music and sounds"
+            },
+            {
+              "img": "/assets/c1-ch5/cpu.webp",
+              "label": "CPU (System Unit)",
+              "sub": "The brain of the computer"
+            }
+          ],
+          "a": 1,
+          "okMsg": "🧠 Yes! The CPU is the brain of the computer!",
+          "hints": [
+            "Which box holds all the important parts and helps the computer think?"
+          ],
+          "steps": [
+            {
+              "t": "Tap CPU (System Unit)."
+            }
+          ]
+        },
+        {
+          "n": "9",
+          "type": "pic-choice",
+          "q": "Show Your Learning (A): 4. It shows whatever we type or draw.",
+          "options": [
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "label": "Monitor",
+              "sub": "Shows everything you type or draw"
+            },
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "label": "Mouse",
+              "sub": "Moves the pointer on the screen"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🖥️ Right! The Monitor shows everything we type or draw!",
+          "hints": [
+            "The Monitor looks like a TV screen and displays our work."
+          ],
+          "steps": [
+            {
+              "t": "Tap Monitor."
+            }
+          ]
+        },
+        {
+          "n": "10",
+          "type": "pic-choice",
+          "q": "Show Your Learning (A): 5. It is small in size but can store a large amount of data.",
+          "options": [
+            {
+              "img": "/assets/c1-ch5/pendrive.webp",
+              "label": "Pen Drive",
+              "sub": "Small & light; stores and transfers files"
+            },
+            {
+              "img": "/assets/c1-ch5/headphones-mic.webp",
+              "label": "Headphones",
+              "sub": "Used for listening to sound"
+            }
+          ],
+          "a": 0,
+          "okMsg": "💾 Spot on! A Pen Drive is tiny and stores lots of data!",
+          "hints": [
+            "You can carry a Pen Drive in your pocket to transfer files."
+          ],
+          "steps": [
+            {
+              "t": "Tap Pen Drive."
+            }
+          ]
+        },
+        {
+          "n": "11",
+          "type": "pic-choice",
+          "q": "Show Your Learning (A): 6. It keeps the computer ON when electricity goes off.",
+          "options": [
+            {
+              "img": "/assets/c1-ch5/modem.webp",
+              "label": "Modem",
+              "sub": "Connects to the Internet"
+            },
+            {
+              "img": "/assets/c1-ch5/ups.webp",
+              "label": "UPS",
+              "sub": "Keeps the computer ON when power goes off"
+            }
+          ],
+          "a": 1,
+          "okMsg": "🔋 Awesome! The UPS keeps the computer running without a break!",
+          "hints": [
+            "UPS acts like a battery backup for a desktop computer."
+          ],
+          "steps": [
+            {
+              "t": "Tap UPS."
+            }
+          ]
+        },
+        {
+          "n": "12",
+          "type": "word-blanks",
+          "q": "Show Your Learning (B)! Find the missing alphabets to form a meaningful answer:",
+          "items": [
+            {
+              "parts": [
+                "It helps to type: ",
+                " (_ E _ B _ _ _ D)"
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "KEYBOARD",
+                    "CUPBOARD",
+                    "BLACKBOARD"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "It always moves on pad: ",
+                " (M _ _ _ _)"
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "MONITOR",
+                    "MOUSE",
+                    "MODEM"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "You can hear sound with this: ",
+                " (S _ _ _ K E R _)"
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "SCANNER",
+                    "SYSTEM",
+                    "SPEAKERS"
+                  ],
+                  "a": 2
+                }
+              ]
+            },
+            {
+              "parts": [
+                "It stores so many games: ",
+                " (_ _)"
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "CD",
+                    "TV",
+                    "PC"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Buttons on the keyboard: ",
+                " (K _ _ _)"
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "KITES",
+                    "KEYS",
+                    "KIDS"
+                  ],
+                  "a": 1
+                }
+              ]
+            }
+          ],
+          "okMsg": "🔤 Word master! KEYBOARD, MOUSE, SPEAKERS, CD, and KEYS are all right!",
+          "hints": [
+            "KEYBOARD types, MOUSE moves on a pad, SPEAKERS play sound, CD stores games, and KEYS are keyboard buttons."
+          ],
+          "steps": [
+            {
+              "t": "Pick KEYBOARD, MOUSE, SPEAKERS, CD, and KEYS."
+            }
+          ]
+        },
+        {
+          "n": "13",
+          "type": "sort-baskets",
+          "q": "Show Your Learning (C)! Sort each picture into M (Main Part) or H (Helping Part):",
+          "baskets": [
+            "M — Main Part",
+            "H — Helping Part"
+          ],
+          "items": [
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "label": "Mouse",
+              "b": 0
+            },
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "label": "Monitor",
+              "b": 0
+            },
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "label": "Keyboard",
+              "b": 0
+            },
+            {
+              "img": "/assets/c1-ch5/headphones-mic.webp",
+              "label": "Headphones",
+              "b": 1
+            },
+            {
+              "img": "/assets/c1-ch5/printer.webp",
+              "label": "Printer",
+              "b": 1
+            },
+            {
+              "img": "/assets/c1-ch5/cpu.webp",
+              "label": "CPU",
+              "b": 0
+            }
+          ],
+          "okMsg": "🎯 Spot on! Mouse, Monitor, Keyboard & CPU are Main Parts (M); Headphones & Printer are Helping Parts (H)!",
+          "hints": [
+            "The 4 Main Parts (M) are Mouse, Monitor, Keyboard, and CPU.",
+            "Headphones and Printer are Helping Parts (H)."
+          ],
+          "steps": [
+            {
+              "t": "Put Mouse, Monitor, Keyboard & CPU in M; put Headphones & Printer in H."
+            }
+          ]
+        },
+        {
+          "n": "14",
+          "type": "word-blanks",
+          "q": "Show Your Learning (D)! Answer the following questions:",
+          "items": [
+            {
+              "parts": [
+                "1. What do we call the brain of the computer? ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "CPU",
+                    "UPS",
+                    "DVD"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "2. Which part of the computer looks like a TV? ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "PRINTER",
+                    "MONITOR",
+                    "SCANNER"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "3. Which part of the computer is used to type? ",
+                ""
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "MOUSE",
+                    "MODEM",
+                    "KEYBOARD"
+                  ],
+                  "a": 2
+                }
+              ]
+            }
+          ],
+          "okMsg": "🏆 Full marks! CPU, MONITOR, and KEYBOARD!",
+          "hints": [
+            "Brain = CPU, looks like TV = MONITOR, used to type = KEYBOARD."
+          ],
+          "steps": [
+            {
+              "t": "Select CPU, MONITOR, and KEYBOARD."
+            }
+          ]
+        },
+        {
+          "n": "15",
+          "type": "pic-label",
+          "q": "Decode The Code! Using 1=O, 2=M, 3=I, 4=N, 5=E, 6=A, 7=R, 8=T, 9=C, 10=U, 11=S, 12=B, 13=L, 14=P, match each secret code!",
+          "cards": [
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "a": "MOUSE (2-1-10-11-5)"
+            },
+            {
+              "img": "/assets/c2/ls-switch.webp",
+              "a": "CABLE (9-6-12-13-5)"
+            },
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "a": "MONITOR (2-1-4-3-8-1-7)"
+            },
+            {
+              "img": "/assets/c1-ch5/printer.webp",
+              "a": "PRINTER (14-7-3-4-8-5-7)"
+            }
+          ],
+          "words": [
+            "MOUSE (2-1-10-11-5)",
+            "CABLE (9-6-12-13-5)",
+            "MONITOR (2-1-4-3-8-1-7)",
+            "PRINTER (14-7-3-4-8-5-7)"
+          ],
+          "okMsg": "🕵️ Code cracked! MOUSE, CABLE, MONITOR, and PRINTER!",
+          "hints": [
+            "Match each decoded word (MOUSE, CABLE, MONITOR, PRINTER) to its picture."
+          ],
+          "steps": [
+            {
+              "t": "Match MOUSE, CABLE, MONITOR, and PRINTER."
+            }
+          ]
+        },
+        {
+          "n": "16",
+          "type": "word-blanks",
+          "q": "Subject Connect & Let’s Discover! Solve these real-life & history clues:",
+          "items": [
+            {
+              "parts": [
+                "Riya wants to enjoy music without disturbing others. She should use ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Headphones",
+                    "Speakers",
+                    "Printer"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Mayak made a picture and wants it on paper. He should use a ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Scanner",
+                    "Printer",
+                    "Modem"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "The first practical keyboard design was invented by ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Charles Babbage",
+                    "Douglas Engelbart",
+                    "Christopher Latham Sholes"
+                  ],
+                  "a": 2
+                }
+              ]
+            },
+            {
+              "parts": [
+                "The first wooden computer mouse was invented in the 1960s by ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Douglas Engelbart",
+                    "Christopher Latham Sholes",
+                    "Bill Gates"
+                  ],
+                  "a": 0
+                }
+              ]
+            }
+          ],
+          "okMsg": "🎉 Superstar! Headphones, Printer, Christopher Latham Sholes, and Douglas Engelbart!",
+          "hints": [
+            "Headphones keep music quiet; Printer puts pictures on paper; Sholes invented the keyboard; Engelbart invented the mouse."
+          ],
+          "steps": [
+            {
+              "t": "Select Headphones, Printer, Christopher Latham Sholes, and Douglas Engelbart."
+            }
+          ]
+        }
+      ],
       "pages": "45–56",
       "topics": [
         "Main Parts of a Computer",
         "Helping Parts of a Computer"
-      ],
-      "comingSoon": true
+      ]
     },
     {
       "id": 6,
       "icon": "⌨️",
       "title": "Meet Keyboard & Mouse",
+      "skill": "Typing, Special Keys & Mouse Actions",
+      "story": "<div class=\"story-scene\">\n  <div class=\"scene-hero\">\n    <img class=\"scene-hero-img\" src=\"/assets/c1-ch5/keyboard.webp\" alt=\"Computer Keyboard\" loading=\"lazy\" />\n    <div class=\"scene-hero-text\">\n      <h3>Meet Keyboard &amp; Mouse!</h3>\n      <p>Just like we use a <strong>pencil</strong> to write and an <strong>eraser</strong> to rub mistakes in a notebook, we use a <strong>Keyboard</strong> to type and a <strong>Mouse</strong> to point and click on a computer!</p>\n    </div>\n  </div>\n  <div class=\"scene-grid-2\">\n    <div class=\"scene-card\">\n      <h4>🔤 Alphabet &amp; Number Keys</h4>\n      <p>A keyboard has <strong>26 Alphabet Keys (A–Z)</strong> — not in A, B, C order (QWERTY layout) — and <strong>10 Number Keys (0–9)</strong> on the top row.</p>\n    </div>\n    <div class=\"scene-card\">\n      <h4>✨ Cursor &amp; Special Keys</h4>\n      <p>The blinking line <strong>|</strong> is the <strong>Cursor</strong>. <strong>Spacebar</strong> (longest key) adds spaces, <strong>Enter</strong> moves to a new line / sends work to CPU, <strong>Caps Lock</strong> turns CAPITAL letters ON/OFF, <strong>Backspace</strong> erases left of cursor, <strong>Delete</strong> erases right of cursor, and <strong>Arrow Keys</strong> move the cursor!</p>\n    </div>\n  </div>\n  <div class=\"scene-grid-2\">\n    <div class=\"scene-card\">\n      <img src=\"/assets/c1-ch6/mouse-single-click.webp\" alt=\"Wired computer mouse\" loading=\"lazy\" />\n      <h4>🖱️ Computer Mouse Parts</h4>\n      <p>A computer mouse has <strong>3 buttons</strong> (Left button, Right button, Scroll wheel). Like a real mouse: ears = buttons, tail = cable! A <strong>Wired Mouse</strong> has a cable; a <strong>Wireless Mouse</strong> has no cable.</p>\n    </div>\n    <div class=\"scene-card\">\n      <img src=\"/assets/c1-ch6/pointer-arrow.webp\" alt=\"Mouse pointer arrow\" loading=\"lazy\" />\n      <h4>👆 Pointer, Icons &amp; Clicks</h4>\n      <p>Moving the mouse moves the <strong>Pointer</strong> arrow over small screen pictures called <strong>Icons</strong>. <strong>Single-Click</strong> selects an icon, and <strong>Double-Click</strong> opens a file or program with a crisp <em>click</em> sound!</p>\n    </div>\n  </div>\n</div>",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "pic-choice",
+          "q": "Boot Up! (1/3) — Which device is used to type letters and numbers while working on a computer?",
+          "hint": "It has many small buttons called keys!",
+          "items": [
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "label": "Keyboard",
+              "correct": true
+            },
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "label": "Mouse",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch5/speakers.webp",
+              "label": "Speakers",
+              "correct": false
+            }
+          ],
+          "steps": [
+            {
+              "t": "We use the Keyboard to type letters, numbers, and words into the computer."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "type": "pic-choice",
+          "q": "Boot Up! (2/3) — Which device shows whatever we type or draw on the computer?",
+          "hint": "It looks like a TV screen!",
+          "items": [
+            {
+              "img": "/assets/c1-ch5/printer.webp",
+              "label": "Printer",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "label": "Monitor",
+              "correct": true
+            },
+            {
+              "img": "/assets/c1-ch5/pendrive.webp",
+              "label": "Pen Drive",
+              "correct": false
+            }
+          ],
+          "steps": [
+            {
+              "t": "The Monitor displays whatever we type or draw on its screen."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "type": "pic-choice",
+          "q": "Boot Up! (3/3) — Which device prints whatever we type or draw on a paper?",
+          "hint": "It puts our computer work onto paper sheets!",
+          "items": [
+            {
+              "img": "/assets/c1-ch5/headphones-mic.webp",
+              "label": "Headphones",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "label": "Keyboard",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch5/printer.webp",
+              "label": "Printer",
+              "correct": true
+            }
+          ],
+          "steps": [
+            {
+              "t": "A Printer prints our typed work or drawings onto paper."
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "type": "match-pairs",
+          "q": "Keyboard Keys — Match each key group to what it does!",
+          "hint": "Think of 26 letters, 10 digits, longest key, and next line.",
+          "pairs": [
+            {
+              "left": "Alphabet Keys",
+              "right": "26 keys (A–Z) to type words & names"
+            },
+            {
+              "left": "Number Keys",
+              "right": "10 keys (0–9) on the top row"
+            },
+            {
+              "left": "Space Bar",
+              "right": "Longest key that adds blank spaces"
+            },
+            {
+              "left": "Enter Key",
+              "right": "Moves cursor to a new line / CPU"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Alphabet Keys = 26 (A–Z), Number Keys = 10 (0–9), Space Bar = blank spaces, Enter = new line."
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "type": "match-pairs",
+          "q": "Special Keys — Match each special key to its job!",
+          "hint": "Caps Lock = CAPITAL, Backspace = left, Delete = right, Arrows = move cursor.",
+          "pairs": [
+            {
+              "left": "Caps Lock Key",
+              "right": "Types CAPITAL letters when ON"
+            },
+            {
+              "left": "Backspace Key",
+              "right": "Erases letter BEFORE (left of) cursor"
+            },
+            {
+              "left": "Delete Key",
+              "right": "Erases letter on RIGHT of cursor"
+            },
+            {
+              "left": "Arrow Keys",
+              "right": "Moves cursor up, down, left, right"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Caps Lock switches ABC/abc; Backspace erases left; Delete erases right; Arrow keys move the cursor."
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "type": "word-blanks",
+          "q": "Now It's Your Turn (p. 62) — Pick the exact word left after pressing Delete or Backspace at the cursor |!",
+          "hint": "Backspace erases the letter BEFORE |; Delete erases the letter AFTER |.",
+          "lines": [
+            {
+              "before": "Computer| + Delete =",
+              "answer": "Computer",
+              "after": ""
+            },
+            {
+              "before": "Keyboar|d + Backspace =",
+              "answer": "Keybord",
+              "after": ""
+            },
+            {
+              "before": "M|ouse + Delete =",
+              "answer": "Muse",
+              "after": ""
+            },
+            {
+              "before": "Prin|ter + Backspace =",
+              "answer": "Priter",
+              "after": ""
+            }
+          ],
+          "wordBank": [
+            "Computer",
+            "Keybord",
+            "Muse",
+            "Priter"
+          ],
+          "steps": [
+            {
+              "t": "Computer| + Delete = Computer; Keyboar|d + Backspace = Keybord; M|ouse + Delete = Muse; Prin|ter + Backspace = Priter."
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "type": "match-pairs",
+          "q": "Real Mouse vs Computer Mouse — Match the parts!",
+          "hint": "Ears are buttons, tail is cable, and a mouse has 3 buttons.",
+          "pairs": [
+            {
+              "left": "Real Mouse Ears",
+              "right": "Mouse Buttons"
+            },
+            {
+              "left": "Real Mouse Tail",
+              "right": "Mouse Cable"
+            },
+            {
+              "left": "3 Mouse Controls",
+              "right": "Left, Right & Scroll Wheel"
+            },
+            {
+              "left": "Wireless Mouse",
+              "right": "Works without a cable"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Ears = Buttons, Tail = Cable, 3 controls = Left, Right, Scroll Wheel, Wireless = no cable."
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "type": "tf-cards",
+          "q": "True or False — Keyboard & Mouse Facts!",
+          "hint": "Think about QWERTY order, cursor shape, wireless mouse, and click sound.",
+          "statements": [
+            {
+              "text": "Alphabet keys on a keyboard are arranged in A, B, C, D sequence.",
+              "answer": false
+            },
+            {
+              "text": "A cursor is a small blinking line (|) on the monitor.",
+              "answer": true
+            },
+            {
+              "text": "A wireless mouse connects to the CPU with a long cable.",
+              "answer": false
+            },
+            {
+              "text": "Pressing a mouse button makes a 'click' sound.",
+              "answer": true
+            }
+          ],
+          "steps": [
+            {
+              "t": "False (QWERTY layout), True (blinking line), False (wireless has no cable), True (click sound)."
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "type": "word-blanks",
+          "q": "Show Your Learning A (p. 67) — Count the total keys of each type on a standard keyboard!",
+          "hint": "26 letters, 2 erasers (Backspace & Delete), 10 digits, 2 Enter keys, 4 arrows.",
+          "lines": [
+            {
+              "before": "Total Alphabet Keys =",
+              "answer": "26",
+              "after": ""
+            },
+            {
+              "before": "Total Eraser Keys =",
+              "answer": "2",
+              "after": ""
+            },
+            {
+              "before": "Total Number Keys (top row) =",
+              "answer": "10",
+              "after": ""
+            },
+            {
+              "before": "Total Enter Keys =",
+              "answer": "2",
+              "after": ""
+            },
+            {
+              "before": "Total Arrow Keys =",
+              "answer": "4",
+              "after": ""
+            }
+          ],
+          "wordBank": [
+            "26",
+            "2",
+            "10",
+            "2",
+            "4"
+          ],
+          "steps": [
+            {
+              "t": "Alphabet: 26, Eraser: 2, Number: 10, Enter: 2, Arrow: 4."
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "type": "pic-choice",
+          "q": "Show Your Learning B (1/2) — Which key gives blank spaces between words?",
+          "hint": "It is the longest key on the keyboard!",
+          "items": [
+            {
+              "img": "/assets/c1-ch6/enter-key.webp",
+              "label": "Enter Key",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch6/spacebar-key.webp",
+              "label": "Spacebar",
+              "correct": true
+            },
+            {
+              "img": "/assets/c1-ch6/caps-lock-key.webp",
+              "label": "Caps Lock",
+              "correct": false
+            }
+          ],
+          "steps": [
+            {
+              "t": "Spacebar is the longest key and gives blank spaces between words."
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "type": "pic-choice",
+          "q": "Show Your Learning B (2/2) — Which key works as an eraser to remove a letter before the cursor?",
+          "hint": "It has a backward arrow pointing left!",
+          "items": [
+            {
+              "img": "/assets/c1-ch6/backspace-key.webp",
+              "label": "Backspace",
+              "correct": true
+            },
+            {
+              "img": "/assets/c1-ch6/arrow-keys.webp",
+              "label": "Arrow Keys",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch6/enter-key.webp",
+              "label": "Enter Key",
+              "correct": false
+            }
+          ],
+          "steps": [
+            {
+              "t": "Backspace works as an eraser and removes the letter before the cursor."
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "type": "word-blanks",
+          "q": "Show Your Learning C (p. 68) — Name each in one word using the Help Box!",
+          "hint": "Words: Pointer, Three, Icons, Spacebar, Cursor, Click.",
+          "lines": [
+            {
+              "before": "An arrow moving on the screen:",
+              "answer": "Pointer",
+              "after": ""
+            },
+            {
+              "before": "Number of buttons on a computer mouse:",
+              "answer": "Three",
+              "after": ""
+            },
+            {
+              "before": "Small pictures on the monitor screen:",
+              "answer": "Icons",
+              "after": ""
+            },
+            {
+              "before": "The longest key on the keyboard:",
+              "answer": "Spacebar",
+              "after": ""
+            },
+            {
+              "before": "Small blinking line on the monitor:",
+              "answer": "Cursor",
+              "after": ""
+            },
+            {
+              "before": "Sound heard when pressing a mouse button:",
+              "answer": "Click",
+              "after": ""
+            }
+          ],
+          "wordBank": [
+            "Pointer",
+            "Three",
+            "Icons",
+            "Spacebar",
+            "Cursor",
+            "Click"
+          ],
+          "steps": [
+            {
+              "t": "1. Pointer, 2. Three, 3. Icons, 4. Spacebar, 5. Cursor, 6. Click."
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "type": "match-pairs",
+          "q": "Show Your Learning D (p. 69) — Match each mouse action to its meaning!",
+          "hint": "1 click selects, 2 clicks open, arrow is pointer.",
+          "pairs": [
+            {
+              "left": "Plain Mouse",
+              "right": "Pointing device with 3 buttons"
+            },
+            {
+              "left": "Single-Click (1 click)",
+              "right": "Selects an icon or picture"
+            },
+            {
+              "left": "Double-Click (2 clicks)",
+              "right": "Opens a file or program"
+            },
+            {
+              "left": "Mouse Pointer",
+              "right": "Small arrow moving on screen"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Mouse = pointing device; Single-Click = selects; Double-Click = opens; Mouse Pointer = arrow."
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "type": "match-pairs",
+          "q": "Show Your Learning E & Life Skills (p. 69) — Match each question to the right answer!",
+          "hint": "Think about Riya choosing a colour and Chirag erasing wrong letters.",
+          "pairs": [
+            {
+              "left": "Why do we use a keyboard?",
+              "right": "To type letters, numbers & symbols"
+            },
+            {
+              "left": "Why do we use a mouse?",
+              "right": "To move pointer & click to choose"
+            },
+            {
+              "left": "Riya wants to choose a colour",
+              "right": "Use the Mouse"
+            },
+            {
+              "left": "Chirag typed wrong letters",
+              "right": "Use Delete and Backspace keys"
+            }
+          ],
+          "steps": [
+            {
+              "t": "Keyboard types text; Mouse points and clicks; Riya uses Mouse; Chirag uses Delete and Backspace keys."
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "type": "tap-grid",
+          "q": "Decode The Code (p. 70) — Tap the 3 devices that have a ✓ for Monika in the table!",
+          "hint": "Check Monika's row: Monitor, Printer, and Mouse!",
+          "items": [
+            {
+              "img": "/assets/c1-ch5/monitor.webp",
+              "label": "Monitor",
+              "correct": true
+            },
+            {
+              "img": "/assets/c1-ch5/printer.webp",
+              "label": "Printer",
+              "correct": true
+            },
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "label": "Mouse",
+              "correct": true
+            },
+            {
+              "img": "/assets/c1-ch5/headphones-mic.webp",
+              "label": "Headphones",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch5/pendrive.webp",
+              "label": "Pen Drive",
+              "correct": false
+            },
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "label": "Keyboard",
+              "correct": false
+            }
+          ],
+          "steps": [
+            {
+              "t": "Monika uses Monitor, Printer, and Mouse."
+            }
+          ]
+        }
+      ],
       "pages": "57–71",
       "topics": [
         "Knowing Computer Keyboard",
@@ -2509,8 +5163,7 @@
         "Knowing Computer Mouse",
         "Types and Parts of the Mouse",
         "How to hold and use a Mouse?"
-      ],
-      "comingSoon": true
+      ]
     },
     {
       "id": 7,
@@ -2525,7 +5178,654 @@
         "Draw a Line and a Circle",
         "Erasing a Drawing"
       ],
-      "comingSoon": true
+      "skill": "Explore MS Paint to draw freehand, add colors, draw straight lines and circles, erase mistakes, and save paper!",
+      "story": "<div class=\"c1-story-card\"><h3>🎨 Welcome to MS Paint!</h3><p><strong>MS Paint</strong> is a fun computer program that lets you draw and color right on the screen—just like using crayons and pencils on a drawing sheet!</p><p><strong>Two ways to open MS Paint:</strong><br>1. <strong>Search Box:</strong> Type <em>Paint</em> in the Search Box at the bottom and click the Paint icon.<br>2. <strong>Start Menu:</strong> Start the computer → Click <strong>Start</strong> → Click <strong>Windows Accessories</strong> → Click <strong>Paint</strong>.</p></div><div class=\"c1-story-card\"><h3>🪟 Exploring the Paint Window</h3><div class=\"c1-parts-grid\"><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/paint-window.webp\" alt=\"MS Paint Window\" loading=\"lazy\"><div><strong>Paint Window</strong><span>Ribbon + Drawing Area</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/pencil-tool.webp\" alt=\"Tools Group\" loading=\"lazy\"><div><strong>Tools Group</strong><span>Geometry box: Pencil, Brushes, Eraser &amp; Fill</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/colored-pencils.webp\" alt=\"Colors Group\" loading=\"lazy\"><div><strong>Colors Group</strong><span>20 filled colors—like a rainbow box of crayons!</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/oval-tool.webp\" alt=\"Shapes Group\" loading=\"lazy\"><div><strong>Shapes Group</strong><span>Draw Line, Rectangle &amp; Oval shapes</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/size-tool.webp\" alt=\"Size Group\" loading=\"lazy\"><div><strong>Size Group</strong><span>Pick Thin or Thick lines</span></div></div></div></div><div class=\"c1-story-card\"><h3>🖌️ Magic Paint Tools &amp; Smart Tip</h3><div class=\"c1-parts-grid\"><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/pencil-tool.webp\" alt=\"Pencil Tool\" loading=\"lazy\"><div><strong>Pencil Tool</strong><span>Draw anything freely on the Drawing Area</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/fill-color-tool.webp\" alt=\"Fill with Color\" loading=\"lazy\"><div><strong>Fill with Color</strong><span>Pours color inside a closed shape</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/brushes-tool.webp\" alt=\"Brushes Tool\" loading=\"lazy\"><div><strong>Brushes</strong><span>Round, Calligraphy &amp; Airbrush styles</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/line-tool.webp\" alt=\"Line Tool\" loading=\"lazy\"><div><strong>Line &amp; Oval Tools</strong><span>Hold <strong>Shift</strong> for a straight line or perfect circle!</span></div></div><div class=\"c1-part-chip\"><img src=\"/assets/c1-ch7/eraser-tool.webp\" alt=\"Eraser Tool\" loading=\"lazy\"><div><strong>Eraser Tool</strong><span>Rubs out mistakes; use Size to make it big or small</span></div></div></div><p>🌱 <strong>Life Skills:</strong> Paper comes from trees. Drawing in MS Paint needs no paper, so it helps save trees!</p></div>",
+      "questions": [
+        {
+          "n": "1",
+          "type": "tap-grid",
+          "badge": "🖍️",
+          "cols": 3,
+          "q": "Boot Up! Tap the things we need to draw and color on a paper drawing sheet.",
+          "cards": [
+            {
+              "img": "/assets/c1-ch7/drawing-pencil.webp",
+              "label": "Pencil",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch7/colored-pencils.webp",
+              "label": "Colored Pencils",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch7/eraser-tool.webp",
+              "label": "Eraser",
+              "ok": false
+            }
+          ],
+          "okMsg": "🖍️ Yay! We use a Pencil and Colored Pencils to draw and color on a drawing sheet!",
+          "hints": [
+            "Pick the two items used specifically to draw and color on paper (not rub out)."
+          ]
+        },
+        {
+          "n": "2",
+          "type": "tap-grid",
+          "badge": "🖱️",
+          "cols": 3,
+          "q": "Boot Up! Tap the computer devices used to draw on a computer.",
+          "cards": [
+            {
+              "img": "/assets/c1-ch5/mouse.webp",
+              "label": "Mouse",
+              "ok": true
+            },
+            {
+              "img": "/assets/c1-ch5/printer.webp",
+              "label": "Printer",
+              "ok": false
+            },
+            {
+              "img": "/assets/c1-ch5/keyboard.webp",
+              "label": "Keyboard",
+              "ok": true
+            }
+          ],
+          "okMsg": "🖱️ Great job! You use the Mouse and Keyboard to draw and type in MS Paint!",
+          "hints": [
+            "A Printer prints on paper; pick the two devices you use on the computer to draw and hold keys like Shift."
+          ]
+        },
+        {
+          "n": "3",
+          "type": "word-blanks",
+          "q": "Now It’s Your Turn! Put the 5 steps in the right order to open the Paint program.",
+          "items": [
+            {
+              "parts": [
+                "Step 1: ",
+                " → Step 2: ",
+                " → Step 3: ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Start the Computer",
+                    "Click Paint",
+                    "Click Windows Accessories"
+                  ],
+                  "a": 0
+                },
+                {
+                  "opts": [
+                    "The Start Menu appears",
+                    "Click the Start button",
+                    "Click Paint"
+                  ],
+                  "a": 1
+                },
+                {
+                  "opts": [
+                    "The Start Menu appears",
+                    "Start the Computer",
+                    "Click Paint"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "Step 4: ",
+                " → Step 5: ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Click Paint",
+                    "Click Windows Accessories",
+                    "Start the Computer"
+                  ],
+                  "a": 1
+                },
+                {
+                  "opts": [
+                    "Click the Start button",
+                    "Click Windows Accessories",
+                    "Click Paint"
+                  ],
+                  "a": 2
+                }
+              ]
+            }
+          ],
+          "okMsg": "🪟 Awesome! You opened MS Paint step by step!",
+          "hints": [
+            "First start the computer, click Start, wait for the Start Menu, open Windows Accessories, then click Paint."
+          ]
+        },
+        {
+          "n": "4",
+          "type": "pic-choice",
+          "q": "Count the Colors! How many filled colors are shown in the Colors Group of the Paint window?",
+          "options": [
+            {
+              "img": "/assets/c1-ch7/colored-pencils.webp",
+              "label": "20 Colors"
+            },
+            {
+              "img": "/assets/c1-ch7/colored-pencils.webp",
+              "label": "10 Colors"
+            },
+            {
+              "img": "/assets/c1-ch7/colored-pencils.webp",
+              "label": "30 Colors"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🌈 Right! There are 2 rows of 10 filled color boxes—that makes 20 colors!",
+          "hints": [
+            "The Colors Group has 2 full rows of 10 colors each (2 × 10 = 20)."
+          ]
+        },
+        {
+          "n": "5",
+          "type": "pic-choice",
+          "q": "Now It’s Your Turn (1a): To draw a thin line in MS Paint, which size should you pick?",
+          "options": [
+            {
+              "img": "/assets/c1-ch7/size-tool.webp",
+              "label": "Large"
+            },
+            {
+              "img": "/assets/c1-ch7/size-tool.webp",
+              "label": "Small"
+            },
+            {
+              "img": "/assets/c1-ch7/size-tool.webp",
+              "label": "Thickest"
+            }
+          ],
+          "a": 1,
+          "okMsg": "✏️ Correct! Pick the Small size (top line) to draw a thin line!",
+          "hints": [
+            "The top line in the Size menu is the thinnest—that is Small."
+          ]
+        },
+        {
+          "n": "6",
+          "type": "pic-choice",
+          "q": "Now It’s Your Turn (1b): Which icon is the Pencil tool in MS Paint?",
+          "options": [
+            {
+              "img": "/assets/c1-ch7/fill-color-tool.webp",
+              "label": "Paint Bucket"
+            },
+            {
+              "img": "/assets/c1-ch7/pencil-tool.webp",
+              "label": "Pencil Tool"
+            },
+            {
+              "img": "/assets/c1-ch7/eraser-tool.webp",
+              "label": "Eraser Tool"
+            }
+          ],
+          "a": 1,
+          "okMsg": "✏️ Spot on! That is the Pencil tool!",
+          "hints": [
+            "Look for the yellow pencil icon."
+          ]
+        },
+        {
+          "n": "7",
+          "type": "pic-choice",
+          "q": "Now It’s Your Turn (1d): Which tool is used to add color inside a closed shape?",
+          "options": [
+            {
+              "img": "/assets/c1-ch7/line-tool.webp",
+              "label": "Line Tool"
+            },
+            {
+              "img": "/assets/c1-ch7/eraser-tool.webp",
+              "label": "Eraser Tool"
+            },
+            {
+              "img": "/assets/c1-ch7/fill-color-tool.webp",
+              "label": "Fill with Color"
+            }
+          ],
+          "a": 2,
+          "okMsg": "🪣 Splash! The Fill with Color (Paint Bucket) tool fills closed shapes with color!",
+          "hints": [
+            "Look for the tipping Paint Bucket icon."
+          ]
+        },
+        {
+          "n": "8",
+          "type": "tf-cards",
+          "q": "Now It’s Your Turn & Smart Tips! Tap ✓ Yes/True or ✗ No/False for each statement.",
+          "items": [
+            {
+              "text": "Can you change the color of the Pencil in MS Paint?",
+              "a": true,
+              "img": "/assets/c1-ch7/pencil-tool.webp"
+            },
+            {
+              "text": "The Paint Bucket can only use the color Black.",
+              "a": false,
+              "img": "/assets/c1-ch7/fill-color-tool.webp"
+            },
+            {
+              "text": "Hold the Shift key while dragging to draw a straight line or perfect circle.",
+              "a": true,
+              "img": "/assets/c1-ch7/line-tool.webp"
+            },
+            {
+              "text": "The Eraser tool rubs and corrects mistakes in your drawing.",
+              "a": true,
+              "img": "/assets/c1-ch7/eraser-tool.webp"
+            }
+          ],
+          "okMsg": "✅ Brilliant! You know all the MS Paint rules!",
+          "hints": [
+            "You can pick any color from the Colors Group for both Pencil and Paint Bucket!"
+          ]
+        },
+        {
+          "n": "9",
+          "type": "pic-classify",
+          "q": "Creativity! Which MS Paint shape matches each food item?",
+          "cards": [
+            {
+              "img": "/assets/c1-ch7/pizza-circle.webp",
+              "label": "Pizza",
+              "opts": [
+                "Circle",
+                "Oval"
+              ],
+              "a": 0
+            },
+            {
+              "img": "/assets/c1-ch7/egg-oval.webp",
+              "label": "Egg",
+              "opts": [
+                "Circle",
+                "Oval"
+              ],
+              "a": 1
+            }
+          ],
+          "okMsg": "🍕🥚 Yummy! A Pizza is a Circle and an Egg is an Oval!",
+          "hints": [
+            "An egg is stretched like an Oval; a pizza is round like a Circle."
+          ]
+        },
+        {
+          "n": "10",
+          "type": "word-blanks",
+          "q": "Show Your Learning (A): Fill in the blanks using the Help Box to label the MS Paint window!",
+          "items": [
+            {
+              "parts": [
+                "1. Draw anything with this tool: ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Pencil tool",
+                    "Eraser tool",
+                    "Shapes Group"
+                  ],
+                  "a": 0
+                }
+              ]
+            },
+            {
+              "parts": [
+                "2. Area where you draw and color: ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Shapes Group",
+                    "Drawing Area",
+                    "Fill with Color tool"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "3. Group to draw a circle or line: ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Pencil tool",
+                    "Drawing Area",
+                    "Shapes Group"
+                  ],
+                  "a": 2
+                }
+              ]
+            },
+            {
+              "parts": [
+                "4. Tool to color your drawings: ",
+                ". 5. Used to make corrections: ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Fill with Color tool",
+                    "Eraser tool",
+                    "Pencil tool"
+                  ],
+                  "a": 0
+                },
+                {
+                  "opts": [
+                    "Drawing Area",
+                    "Eraser tool",
+                    "Shapes Group"
+                  ],
+                  "a": 1
+                }
+              ]
+            }
+          ],
+          "okMsg": "🪟 Perfect! You labeled all 5 parts of the Paint window!",
+          "hints": [
+            "Use the Help Box: Pencil tool, Drawing Area, Shapes Group, Fill with Color tool, Eraser tool."
+          ]
+        },
+        {
+          "n": "11",
+          "type": "pic-label",
+          "q": "Show Your Learning (B): Recognize these 6 MS Paint tools and pick the right name for each!",
+          "cards": [
+            {
+              "img": "/assets/c1-ch7/pencil-tool.webp",
+              "a": "Pencil Tool"
+            },
+            {
+              "img": "/assets/c1-ch7/fill-color-tool.webp",
+              "a": "Fill With Color Tool"
+            },
+            {
+              "img": "/assets/c1-ch7/brushes-tool.webp",
+              "a": "Brushes"
+            },
+            {
+              "img": "/assets/c1-ch7/line-tool.webp",
+              "a": "Line Tool"
+            },
+            {
+              "img": "/assets/c1-ch7/oval-tool.webp",
+              "a": "Oval"
+            },
+            {
+              "img": "/assets/c1-ch7/eraser-tool.webp",
+              "a": "Eraser"
+            }
+          ],
+          "words": [
+            "Oval",
+            "Pencil Tool",
+            "Eraser",
+            "Brushes",
+            "Fill With Color Tool",
+            "Line Tool"
+          ],
+          "okMsg": "🎨 Amazing! You recognized all 6 MS Paint tools!",
+          "hints": [
+            "Tap a tool name below, then tap the matching tool picture."
+          ]
+        },
+        {
+          "n": "12",
+          "type": "match-pairs",
+          "q": "Show Your Learning (C): Match each clue on the left to the correct MS Paint tool on the right!",
+          "left": [
+            {
+              "img": "/assets/c1-ch7/fill-color-tool.webp",
+              "label": "Filling colors",
+              "a": 2
+            },
+            {
+              "img": "/assets/c1-ch7/oval-tool.webp",
+              "label": "Draw egg-shaped objects",
+              "a": 4
+            },
+            {
+              "img": "/assets/c1-ch7/eraser-tool.webp",
+              "label": "Erasing the drawing",
+              "a": 0
+            },
+            {
+              "img": "/assets/c1-ch7/pencil-tool.webp",
+              "label": "Freehand drawings",
+              "a": 5
+            },
+            {
+              "img": "/assets/c1-ch7/line-tool.webp",
+              "label": "Draw straight lines",
+              "a": 1
+            },
+            {
+              "img": "/assets/c1-ch7/size-tool.webp",
+              "label": "Change line thickness",
+              "a": 3
+            }
+          ],
+          "right": [
+            {
+              "img": "/assets/c1-ch7/eraser-tool.webp",
+              "label": "Eraser"
+            },
+            {
+              "img": "/assets/c1-ch7/line-tool.webp",
+              "label": "Line"
+            },
+            {
+              "img": "/assets/c1-ch7/fill-color-tool.webp",
+              "label": "Fill with Color"
+            },
+            {
+              "img": "/assets/c1-ch7/size-tool.webp",
+              "label": "Size"
+            },
+            {
+              "img": "/assets/c1-ch7/oval-tool.webp",
+              "label": "Oval"
+            },
+            {
+              "img": "/assets/c1-ch7/pencil-tool.webp",
+              "label": "Pencil"
+            }
+          ],
+          "okMsg": "🔗 Super matching! Every MS Paint tool is in its right place!",
+          "hints": [
+            "Oval draws egg shapes, Size changes thickness, and Fill with Color pours paint!"
+          ]
+        },
+        {
+          "n": "13",
+          "type": "word-blanks",
+          "q": "Show Your Learning (D): Complete the two short answers!",
+          "items": [
+            {
+              "parts": [
+                "1. MS Paint is a computer program used to ",
+                " and ",
+                "."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "draw",
+                    "cook",
+                    "sleep"
+                  ],
+                  "a": 0
+                },
+                {
+                  "opts": [
+                    "wash",
+                    "color",
+                    "drive"
+                  ],
+                  "a": 1
+                }
+              ]
+            },
+            {
+              "parts": [
+                "2. Press the ",
+                " key to draw a straight line and a perfect circle."
+              ],
+              "blanks": [
+                {
+                  "opts": [
+                    "Enter",
+                    "Shift",
+                    "Spacebar"
+                  ],
+                  "a": 1
+                }
+              ]
+            }
+          ],
+          "okMsg": "⌨️ Well done! MS Paint lets us draw and color, and Shift makes straight lines and circles!",
+          "hints": [
+            "Remember the Smart Tip: hold Shift while dragging the mouse!"
+          ]
+        },
+        {
+          "n": "14",
+          "type": "crossword",
+          "q": "Decode The Code! Complete the 5 computer words to reveal the secret computer part going down column 7!",
+          "cw": {
+            "rows": 5,
+            "cols": 13,
+            "clues": [
+              {
+                "id": 1,
+                "dir": "Across",
+                "img": "/assets/c1-ch5/monitor.webp",
+                "cells": [
+                  [0, 6],
+                  [0, 7],
+                  [0, 8],
+                  [0, 9],
+                  [0, 10],
+                  [0, 11],
+                  [0, 12]
+                ]
+              },
+              {
+                "id": 2,
+                "dir": "Across",
+                "img": "/assets/c1-ch5/headphones-mic.webp",
+                "cells": [
+                  [1, 0],
+                  [1, 1],
+                  [1, 2],
+                  [1, 3],
+                  [1, 4],
+                  [1, 5],
+                  [1, 6],
+                  [1, 7],
+                  [1, 8],
+                  [1, 9]
+                ]
+              },
+              {
+                "id": 3,
+                "dir": "Across",
+                "img": "/assets/c1-ch5/cpu.webp",
+                "cells": [
+                  [2, 4],
+                  [2, 5],
+                  [2, 6]
+                ]
+              },
+              {
+                "id": 4,
+                "dir": "Across",
+                "img": "/assets/c1-ch7/scanner.webp",
+                "cells": [
+                  [3, 6],
+                  [3, 7],
+                  [3, 8],
+                  [3, 9],
+                  [3, 10],
+                  [3, 11],
+                  [3, 12]
+                ]
+              },
+              {
+                "id": 5,
+                "dir": "Across",
+                "img": "/assets/c1-ch5/keyboard.webp",
+                "cells": [
+                  [4, 5],
+                  [4, 6],
+                  [4, 7],
+                  [4, 8],
+                  [4, 9],
+                  [4, 10],
+                  [4, 11],
+                  [4, 12]
+                ]
+              }
+            ],
+            "grid": [
+              [null, null, null, null, null, null, "M", "O", "N", "I", "T", "O", "R"],
+              ["H", "E", "A", "D", "P", "H", "O", "N", "E", "S", null, null, null],
+              [null, null, null, null, "C", "P", "U", null, null, null, null, null, null],
+              [null, null, null, null, null, null, "S", "C", "A", "N", "N", "E", "R"],
+              [null, null, null, null, null, "K", "E", "Y", "B", "O", "A", "R", "D"]
+            ]
+          },
+          "okMsg": "🖱️ Secret Code Unlocked! Going down column 7 spells MOUSE!",
+          "hints": [
+            "1: MONITOR, 2: HEADPHONES, 3: CPU, 4: SCANNER, 5: KEYBOARD. Column 7 spells MOUSE!"
+          ]
+        },
+        {
+          "n": "15",
+          "type": "pic-choice",
+          "q": "Life Skills! How does drawing in MS Paint help save trees?",
+          "options": [
+            {
+              "img": "/assets/c1-ch7/paint-window.webp",
+              "label": "Needs no paper sheets"
+            },
+            {
+              "img": "/assets/c1-ch7/colored-pencils.webp",
+              "label": "Uses lots of paper"
+            },
+            {
+              "img": "/assets/c1-ch7/eraser-tool.webp",
+              "label": "Cuts down trees"
+            }
+          ],
+          "a": 0,
+          "okMsg": "🌳 Hooray! Paper is made from trees, so drawing in MS Paint saves paper and trees!",
+          "hints": [
+            "MS Paint lets you draw on the computer screen without using paper."
+          ]
+        }
+      ]
     },
     {
       "id": 8,
